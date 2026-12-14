@@ -110,11 +110,11 @@ function RiverItem({ post }: { post: Post }) {
         {section.format !== 'brief' && <p>{summary}</p>}
         {review && (
           <>
-            <div className="metric"><ChartNoAxesColumn size={16} />{detail}</div>
-            <div className="flex flex-wrap items-center justify-between gap-x-3">
-              <Tags tags={post.tags} />
+            <div className="metric">
+              {detail && <span><ChartNoAxesColumn size={16} />{detail}</span>}
               <span className="read-time"><Clock3 size={14} />{post.minutes} 分钟</span>
             </div>
+            <Tags tags={post.tags} />
           </>
         )}
         {tool && <span className="tool-type">{detail}</span>}
