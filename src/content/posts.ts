@@ -1,10 +1,13 @@
 import { sections, type Section } from './sections'
 
 export type Block =
-  | { type: 'h2' | 'h3' | 'p' | 'quote' | 'callout', text: string }
+  | { type: 'h2' | 'h3' | 'p' | 'quote', text: string }
+  | { type: 'callout', text: string, title?: string }
   | { type: 'code', language: string, text: string }
   | { type: 'table', caption: string, headers: string[], rows: string[][] }
   | { type: 'list', items: string[] }
+  | { type: 'image', src: string, alt: string, caption?: string }
+  | { type: 'divider' | 'signature', src: string, alt: string }
 
 type Entry = {
   slug: string
@@ -15,13 +18,241 @@ type Entry = {
   tags: string[]
   minutes: number
   detail?: string
+  sample?: boolean
   blocks: Block[]
 }
 
-// 全部为版式样文。日期、耗时、样本与比较结果均为演示数据，不代表实际测试。
+// hoonify 一篇为真实内容；其余为版式样文（sample: true），日期、耗时与比较结果均为演示数据。
 const entries: Entry[] = [
   {
-    slug: 'agent-log-review', section: 'tests', date: '2026-12-13',
+    "slug": "hoonify-glm-free-credit",
+    "section": "tests",
+    "date": "2026-12-14",
+    "title": "免绑卡领了 hoonify $10 赠金，我直接定了 GLM 5.3，顺手接进了 Hermes",
+    "summary": "Google 账号登录直接到账 $10 赠金、不用绑卡。算完四个模型的价差，我只订了 GLM 5.3 这一块（$5.98），钱包剩 $4.02；顺手把接进 Hermes Cloud Agent 的三步截图和两个容易翻车的细节记下来。",
+    "tags": [
+      "AI 实测",
+      "免费额度",
+      "GLM"
+    ],
+    "minutes": 4,
+    "detail": "4 个模型 · $10 赠金 · 剩 $4.02",
+    "blocks": [
+      {
+        "type": "callout",
+        "title": "先看省流版**",
+        "text": "Google 账号登录 hoonify，新号直接到账 $10 赠金，不用绑卡也不用先充钱。目录里四个模型算完账，我只订了 GLM 5.3 一块（扣 $5.98），还剩 $4.02 留着备用。接口走标准 OpenAI 兼容格式，接进 Cherry Studio 或 Hermes Cloud Agent 都能直接跑；上手前盯紧两件事，API key 只亮一次，下单记得顺手把手动管理额度打开。"
+      },
+      {
+        "type": "divider",
+        "src": "images/visual-kit/01_divider_streamline.png",
+        "alt": ""
+      },
+      {
+        "type": "h2",
+        "text": "01 不用绑卡的十美元，拿起来挺干脆"
+      },
+      {
+        "type": "p",
+        "text": "网上打着送免费额度旗号的 AI 平台我见过不少，点进去动不动先让你绑信用卡，或者填一长串问卷才给几毛钱，折腾半天还没摸到模型。"
+      },
+      {
+        "type": "p",
+        "text": "hoonify 这回干脆得多。直接用 Google 账号登录，注册完账上就躺着 $10 赠金，卡号不用填，一分钱也没先充（对不想随便绑外币卡的人非常友好）。"
+      },
+      {
+        "type": "image",
+        "src": "images/hoonify/hoonify-balance.svg",
+        "alt": "hoonify 余额页数据：钱包余额 $4.02，已用 $5.98，GLM-5.3 已激活",
+        "caption": "hoonify 余额页数据卡（脱敏截图数据整理）"
+      },
+      {
+        "type": "p",
+        "text": "进了后台先别急着瞎点。"
+      },
+      {
+        "type": "p",
+        "text": "它家卖额度按模型整块打包，单块固定装进 1M 输入、1M 输出和 1M 缓存 token。要是对 token 没概念，粗略换算一下，1M 大概是 150 万个中文字，拿来日常问答或者写点长稿，一块够折腾好一阵子。"
+      },
+      {
+        "type": "divider",
+        "src": "images/visual-kit/02_divider_mesh_dot.png",
+        "alt": ""
+      },
+      {
+        "type": "h2",
+        "text": "02 四个模型怎么标价，为什么我只挑了一块"
+      },
+      {
+        "type": "p",
+        "text": "目录页上写的是每 1M 输入和输出的目录单价，把 1M 缓存一起算进套餐，就是下单时实际扣的一口价。四个模型排开看，价差还挺明显的。"
+      },
+      {
+        "type": "table",
+        "caption": "hoonify 四个模型的目录单价与打包价",
+        "headers": [
+          "模型",
+          "目录单价（每 1M 输入/输出）",
+          "打包价（含 1M 输入+输出+缓存）",
+          "这次怎么选"
+        ],
+        "rows": [
+          [
+            "GLM 5.3",
+            "$1.40 / $4.40",
+            "$5.98",
+            "已订"
+          ],
+          [
+            "Qwen3.6 27B",
+            "$0.32 / $3.20",
+            "$3.67",
+            "留着再看"
+          ],
+          [
+            "Inkling Small",
+            "$0.50 / $1.20",
+            "$1.82",
+            "留着再看"
+          ],
+          [
+            "Gemma 4 31B",
+            "$0.12 / $0.38",
+            "$0.59",
+            "留着再看"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "src": "images/hoonify/hoonify-catalog.svg",
+        "alt": "hoonify 四模型目录价",
+        "caption": "hoonify 四模型目录价数据卡（脱敏截图数据整理）"
+      },
+      {
+        "type": "p",
+        "text": "看着兜里有十美元免费额度，手确实容易痒。我按计算器加了一下，马上老实了。"
+      },
+      {
+        "type": "p",
+        "text": "四个模型各扣各的账。要是手快把最贵的 GLM 5.3（$5.98）和 Qwen3.6 27B（$3.67）一起勾上，当场扣掉 $9.65，账上就只剩 $0.35。"
+      },
+      {
+        "type": "p",
+        "text": "这三毛五有多尴尬呢，连全场最便宜的 Gemma 4 31B（$0.59）都买不起，留着买啥都不够，纯属卡在账户里跟你大眼瞪小眼。"
+      },
+      {
+        "type": "p",
+        "text": "我本来就冲着试 GLM 5.3 来的，干脆只订这一块，另外三个先留着不动。"
+      },
+      {
+        "type": "p",
+        "text": "扣完 $5.98，手里还稳稳剩着 $4.02。往后想单补一块 Qwen3.6 27B（$3.67）刚好够花；或者哪天想把 Inkling Small（$1.82）和 Gemma 4 31B（$0.59）一块收来尝鲜，两个加起来也就 $2.41，照样有找零，进退都宽裕。"
+      },
+      {
+        "type": "divider",
+        "src": "images/visual-kit/01_divider_streamline.png",
+        "alt": ""
+      },
+      {
+        "type": "h2",
+        "text": "03 三步接进 Hermes Cloud Agent，跟图走少绕弯"
+      },
+      {
+        "type": "p",
+        "text": "订完模型，后台会给一套标准 OpenAI 兼容参数。不管你平时用 Cherry Studio 还是别的自定义客户端，照下面填就能连上。"
+      },
+      {
+        "type": "code",
+        "language": "text",
+        "text": "接口类型: OpenAI 兼容\nBase URL: https://api.hoonify.ai/v1\nModel ID: zai-org/GLM-5.3\nAPI Key: <后台生成后立刻保存，切勿外泄>"
+      },
+      {
+        "type": "p",
+        "text": "权限规则顺手提一句，免得回头报错挠头。同一个 API key 可以挂账号下多个订阅，但它只放行你真付过额度的模型。只订了 GLM 5.3 的时候，拿这个 key 去叫另外三个模型会直接失败，等哪天补订了再把对应 Model ID 加进去就行。"
+      },
+      {
+        "type": "p",
+        "text": "我这次直接接进了 Hermes Cloud Agent，全程三步，跟图走很快就能通。"
+      },
+      {
+        "type": "p",
+        "text": "第一步，点软件左下角的 `Settings`，往下滑找到 `Models`，点进 `Providers & Keys`。"
+      },
+      {
+        "type": "image",
+        "src": "images/hoonify/01_hermes_settings_providers.png",
+        "alt": "在 Hermes Agent 的 Settings 中进入 Providers & Keys",
+        "caption": "在 Hermes Agent 的 Settings 中进入 Providers & Keys"
+      },
+      {
+        "type": "p",
+        "text": "第二步容易绕远路，稍微留点神。进来往下拉能看到一栏 `Local / custom endpoint`，一般人第一反应会直奔那边（别钻进去，绕远了）。"
+      },
+      {
+        "type": "p",
+        "text": "直接在上面的 `API keys` 列表里找到 `OpenAI API` 点开，底下会露出 `OpenAI API base URL override`。上面粘刚生成的 hoonify API Key，下面填 `https://api.hoonify.ai/v1`，这两行填完就齐活。"
+      },
+      {
+        "type": "image",
+        "src": "images/hoonify/03_hermes_openai_base_url_override.png",
+        "alt": "展开 OpenAI API 填入 Key 并在 base URL override 中填写 hoonify 接口地址",
+        "caption": "展开 OpenAI API 填入 Key 并在 base URL override 中填写 hoonify 接口地址"
+      },
+      {
+        "type": "p",
+        "text": "第三步，回到聊天窗口点右下角模型选择器，供应商切到 `OpenAI API`，列表里就能看到 `GLM 5.3`。旁边的 `Thinking` 开关也能顺手拨亮，`Effort` 档位从 `Minimal` 到 `Ultra` 自己挑。"
+      },
+      {
+        "type": "image",
+        "src": "images/hoonify/04_hermes_glm53_thinking_success.png",
+        "alt": "切换至 OpenAI API 下的 GLM 5.3 并开启 Thinking 中档思考",
+        "caption": "切换至 OpenAI API 下的 GLM 5.3 并开启 Thinking 中档思考"
+      },
+      {
+        "type": "p",
+        "text": "我挂了个 `Medium` 档，接通后跑了几轮对话，顺手回后台扫了一眼订阅详情页。输入、输出和缓存各自还剩多少 token 都标得明明白白，没玩糊涂账。"
+      },
+      {
+        "type": "image",
+        "src": "images/hoonify/hoonify-subscription.svg",
+        "alt": "hoonify 订阅详情：手动管理开启，剩余 token 计数",
+        "caption": "hoonify 订阅详情数据卡（脱敏截图数据整理）"
+      },
+      {
+        "type": "divider",
+        "src": "images/visual-kit/02_divider_mesh_dot.png",
+        "alt": ""
+      },
+      {
+        "type": "h2",
+        "text": "04 上手前盯紧两个容易拍大腿的细节"
+      },
+      {
+        "type": "p",
+        "text": "整套流程很短，但这俩细节要是不小心跳过去了，确实挺膈应人。"
+      },
+      {
+        "type": "p",
+        "text": "第一个，API key 只在生成那一刻亮一次完整明文，跟阅后即焚差不多。手一快把弹窗关了，后台就再也翻不出原样，只能删掉重造（别问，问就是习惯性顺手点叉的人太容易中招）。生成出来第一时间存进密码管理器或者本地备忘，千万别截张图往聊天窗口里随手丢。"
+      },
+      {
+        "type": "p",
+        "text": "第二个藏在下单页。订阅模型时记得打开 `MANUAL TOKEN MANAGEMENT`，把额度改成手动管理、不自动续费。再配合全程没绑卡也没充值，免费额度烧完就原地停表，完全不用提心吊胆猜后台哪天悄悄扣钱。"
+      },
+      {
+        "type": "p",
+        "text": "至于剩下的 $4.02，先让它在钱包里躺着，等哪天手痒想试 Qwen3.6 27B 或者 Gemma 4 31B，再回头去目录里挑就行。"
+      },
+      {
+        "type": "signature",
+        "src": "images/visual-kit/05_footer_signature.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    slug: 'agent-log-review', section: 'tests', date: '2026-12-13', sample: true,
     title: '把同一份报错日志交给三个 AI Agent',
     summary: '谁能找到第一处错误，谁只会复述最后一行？把定位、修复和复查拆开打分，最快交卷的模型反而漏掉了两处关键线索。',
     tags: ['AI Agent', '工作流', '调试'], minutes: 3, detail: '3 个模型 · 12 组日志 · 36 次回放',
@@ -48,7 +279,7 @@ const entries: Entry[] = [
     ],
   },
   {
-    slug: 'context-handoff', section: 'notes', date: '2026-12-11',
+    slug: 'context-handoff', section: 'notes', date: '2026-12-11', sample: true,
     title: '长对话结束前，给下一个窗口留三行字',
     summary: '写下目标、已验证的事实和仍待回答的问题。',
     tags: ['AI Agent', '工作流'], minutes: 1,
@@ -60,7 +291,7 @@ const entries: Entry[] = [
     ],
   },
   {
-    slug: 'obsidian-lab', section: 'tools', date: '2026-12-08',
+    slug: 'obsidian-lab', section: 'tools', date: '2026-12-08', sample: true,
     title: 'Obsidian', summary: '用一页实验索引，把参数、截图和复盘串起来。',
     tags: ['笔记', '工作流', 'CFD'], minutes: 2, detail: '知识管理 · 本地笔记',
     blocks: [
@@ -72,7 +303,7 @@ const entries: Entry[] = [
     ],
   },
   {
-    slug: 'waiting-for-convergence', section: 'essays', date: '2026-12-03',
+    slug: 'waiting-for-convergence', section: 'essays', date: '2026-12-03', sample: true,
     title: '等残差下降的那个下午', summary: '风扇还在转，窗边的光已经挪过了半张桌子。',
     tags: ['研究日常', 'CFD'], minutes: 1,
     blocks: [
@@ -83,7 +314,7 @@ const entries: Entry[] = [
     ],
   },
   {
-    slug: 'mesh-comparison', section: 'tests', date: '2026-11-24',
+    slug: 'mesh-comparison', section: 'tests', date: '2026-11-24', sample: true,
     title: '加密网格之后，先看哪一条曲线？',
     summary: '两套网格的残差都降下来了，监测面的流量却没对齐。固定采样位置和时间窗后，才能看清变化发生在哪一段。',
     tags: ['CFD', '网格'], minutes: 2, detail: '2 套网格 · 1 个监测面 · 固定时间窗',
@@ -97,7 +328,7 @@ const entries: Entry[] = [
     ],
   },
   {
-    slug: 'release-notes', section: 'notes', date: '2026-11-16',
+    slug: 'release-notes', section: 'notes', date: '2026-11-16', sample: true,
     title: '读 AI 更新日志时，先找一个旧问题', summary: '让新版重做一道上次答错的题。',
     tags: ['AI Agent', '调试'], minutes: 1,
     blocks: [
@@ -107,7 +338,7 @@ const entries: Entry[] = [
     ],
   },
   {
-    slug: 'subscription-ledger', section: 'tools', date: '2026-10-09',
+    slug: 'subscription-ledger', section: 'tools', date: '2026-10-09', sample: true,
     title: '订阅台账', summary: '续费前回看一个月里真正省下的步骤。',
     tags: ['订阅', '工作流'], minutes: 1, detail: '效率管理 · 自建清单',
     blocks: [
@@ -117,7 +348,7 @@ const entries: Entry[] = [
     ],
   },
   {
-    slug: 'paper-notebook', section: 'essays', date: '2025-12-28',
+    slug: 'paper-notebook', section: 'essays', date: '2025-12-28', sample: true,
     title: '一本写到最后一页的实验本', summary: '回头翻的时候，页边的小问号比结论更耐看。',
     tags: ['笔记', '研究日常'], minutes: 1,
     blocks: [

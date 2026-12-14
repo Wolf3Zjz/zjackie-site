@@ -26,6 +26,13 @@ function Code({ language, text }: { language: string, text: string }) {
   )
 }
 
+function inline(text: string) {
+  return text.split(/(`[^`]+`)/g).map((part, i) =>
+    part.startsWith('`') && part.endsWith('`')
+      ? <code key={i} className="inline-code">{part.slice(1, -1)}</code>
+      : part)
+}
+
 function ArticleBlock({ block, index }: { block: Block, index: number }) {
   switch (block.type) {
     case 'h2':
@@ -33,8 +40,18 @@ function ArticleBlock({ block, index }: { block: Block, index: number }) {
       const Heading = block.type
       return <Heading tabIndex={-1} id={'part-' + index}>{block.text}</Heading>
     }
-    case 'p': return <p>{block.text}</p>
-    case 'callout': return <div className="callout"><strong>核心结论</strong>{block.text}</div>
+    case 'p': return <p>{inline(block.text)}</p>
+    case 'callout': return <div className="callout"><strong>{block.title ?? '核心结论'}</strong>{inline(block.text)}</div>
+    case 'image':
+      return (
+        <figure className="article-figure">
+          <img src={import.meta.env.BASE_URL + block.src} alt={block.alt} loading="lazy" />
+          {block.caption && <figcaption>{block.caption}</figcaption>}
+        </figure>
+      )
+    case 'divider':
+    case 'signature':
+      return <img className={block.type} src={import.meta.env.BASE_URL + block.src} alt={block.alt} loading="lazy" aria-hidden={block.alt === ''} />
     case 'quote': return <blockquote>{block.text}</blockquote>
     case 'code': return <Code language={block.language} text={block.text} />
     case 'list': return <ul>{block.items.map(item => <li key={item}>{item}</li>)}</ul>
@@ -93,7 +110,7 @@ export function Article({ post }: { post: Post }) {
       </nav>
       <h1>{post.title}</h1>
       <div className="meta">
-        <time dateTime={post.date}>{post.date}</time> · {post.minutes} 分钟 · 示例占位内容
+        <time dateTime={post.date}>{post.date}</time> · {post.minutes} 分钟{post.sample ? ' · 示例占位内容' : ''}
       </div>
       <Tags tags={post.tags} />
       <Contents post={post} />
