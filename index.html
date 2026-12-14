@@ -1,10 +1,16 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>zjackie-site</title>
+    <meta name="description" content="ZJackie 的个人博客。记录 AI 实测、CFD 工程实践、效率工具与日常随笔。" />
+    <title>ZJackie</title>
+    <script>
+      try {
+        document.documentElement.classList.toggle('dark', localStorage.getItem('zjackie-theme') === 'dark')
+      } catch { /* 禁用本地存储时使用默认浅色 */ }
+    </script>
   </head>
   <body>
     <div id="root"></div>

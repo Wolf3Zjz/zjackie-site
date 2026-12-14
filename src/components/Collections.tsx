@@ -1,0 +1,207 @@
+import { useState } from 'react'
+import { ArrowDown, ArrowRight, ArrowUpRight, ChartNoAxesColumn, Clock3, Hash, CalendarDays, X } from 'lucide-react'
+import { GlassButton } from './liquid-glass'
+import { Flow } from './Flow'
+import { posts, tagsOf, byDate, type Post } from '@/content/posts'
+import { sections, sectionPath, type Section } from '@/content/sections'
+
+function Hero() {
+  const [expanded, setExpanded] = useState(false)
+  const latest = posts.find(p => p.section.format === 'review')
+  return (
+    <section className="hero">
+      <Flow />
+      <div className="flex items-center gap-5">
+        <h1>ZJackie</h1>
+        <div className="bio-toggle" role="group" aria-label="简介长度">
+          {['简短', '详细'].map((label, i) => (
+            <button key={label} aria-pressed={expanded === Boolean(i)} onClick={() => setExpanded(Boolean(i))}>{label}</button>
+          ))}
+        </div>
+      </div>
+      <p>记录 AI 实测、<span className="whitespace-nowrap">CFD 工程实践、</span><span className="whitespace-nowrap">效率工具与日常随笔。</span></p>
+      {expanded && <p className="bio">我在读流体机械方向的研究生，研究水轮机轴承里的油雾。这里也记录我怎样用 AI 读日志、写脚本，给每次试验留下一份可复查的笔记。</p>}
+      <div className="flex items-center gap-5">
+        {latest && (
+          <GlassButton size="lg" material="tinted" asChild className="bg-primary text-primary-foreground" icon={<ArrowRight />}>
+            <a href={latest.href}>浏览最新{latest.section.name}</a>
+          </GlassButton>
+        )}
+        <a className="text-link" href="#/archive">标签归档 <ArrowUpRight size={16} /></a>
+      </div>
+    </section>
+  )
+}
+
+function Shortcuts() {
+  return (
+    <nav className="shortcuts grid grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-3" aria-label="按板块浏览">
+      {sections.map(section => (
+        <a key={section.id} className="rounded-xl border px-3.5 py-3" href={sectionPath(section)} data-format={section.format}>
+          <span className="flex items-center gap-2">
+            <section.icon size={19} strokeWidth={1.7} />
+            <strong>{section.name}</strong>
+            <span className="count ml-auto">{posts.filter(p => p.section === section).length} 篇</span>
+          </span>
+          <span className="muted">{section.description}</span>
+        </a>
+      ))}
+    </nav>
+  )
+}
+
+function indexPath(tag = '', year = '', path = '#/archive') {
+  const query = new URLSearchParams()
+  if (tag) query.set('tag', tag)
+  if (year) query.set('year', year)
+  return path + (query.size ? '?' + query : '')
+}
+
+export function Tags({ tags }: { tags: string[] }) {
+  return (
+    <div className="tags">
+      {tags.map(tag => <a href={indexPath(tag)} key={tag}><span>{tag}</span></a>)}
+    </div>
+  )
+}
+
+function Filters({ entries, active, link }: {
+  entries: [string, number][], active: string, link: (value: string) => string
+}) {
+  return (
+    <div className="tags filters">
+      {entries.map(([label, count]) => (
+        <a href={link(active === label ? '' : label)} key={label} aria-current={active === label ? 'true' : undefined}>
+          <span>{label} <small>{count}</small></span>
+        </a>
+      ))}
+    </div>
+  )
+}
+
+function Index() {
+  return (
+    <aside className="index">
+      <h2><Hash size={17} />热门标签</h2>
+      <Filters entries={tagsOf(posts).slice(0, 8)} active="" link={tag => indexPath(tag)} />
+      <h2><CalendarDays size={17} />按年份</h2>
+      {byDate(posts, 4).map(([year, items]) => (
+        <a className="year" key={year} href={indexPath('', year)}>{year}<span className="muted">{items.length} 篇</span></a>
+      ))}
+      <a className="text-link" href="#/archive">全部归档 <ArrowRight size={16} /></a>
+    </aside>
+  )
+}
+
+function RiverItem({ post }: { post: Post }) {
+  const { section, title, href, date, summary, detail } = post
+  const review = section.format === 'review'
+  const tool = section.format === 'tool'
+  return (
+    <article className="river-item" data-format={section.format}>
+      <time dateTime={date}>{date.slice(5).replace('-', '.')}</time>
+      <div className="entry">
+        <a className="entry-link" href={href}>
+          <span className="badge">{section.name}</span>
+          <h3>{title}</h3>
+          {tool && <ArrowUpRight size={16} />}
+          {section.format === 'brief' && <span className="muted">{summary}</span>}
+        </a>
+        {section.format !== 'brief' && <p>{summary}</p>}
+        {review && (
+          <>
+            <div className="metric"><ChartNoAxesColumn size={16} />{detail}</div>
+            <div className="flex flex-wrap items-center justify-between gap-x-3">
+              <Tags tags={post.tags} />
+              <span className="read-time"><Clock3 size={14} />{post.minutes} 分钟</span>
+            </div>
+          </>
+        )}
+        {tool && <span className="tool-type">{detail}</span>}
+      </div>
+    </article>
+  )
+}
+
+function River({ items }: { items: Post[] }) {
+  return (
+    <div>
+      {byDate(items, 7).map(([month, group], i) => (
+        <section className="month" key={month}>
+          <h2>{i === 0 && '最近更新'}<span>{month.replace('-', ' · ')}</span></h2>
+          {group.map(post => <RiverItem post={post} key={post.slug} />)}
+        </section>
+      ))}
+    </div>
+  )
+}
+
+export function Home() {
+  return (
+    <>
+      <Hero />
+      <Shortcuts />
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_236px]">
+        <River items={posts} />
+        <Index />
+      </div>
+    </>
+  )
+}
+
+function Clear({ href }: { href: string }) {
+  return <a className="text-link" href={href}><X size={15} />清除筛选</a>
+}
+
+export function SectionPage({ section, tag }: { section: Section, tag: string }) {
+  const all = posts.filter(post => post.section === section)
+  const items = all.filter(post => !tag || post.tags.includes(tag))
+  const path = sectionPath(section)
+  return (
+    <div className="collection">
+      <div className="page-intro">
+        <h1>{section.name}</h1>
+        <p>{section.description} · {items.length} 篇</p>
+        <Filters entries={tagsOf(all)} active={tag} link={value => indexPath(value, '', path)} />
+        {tag && <Clear href={path} />}
+      </div>
+      {items.length ? <River items={items} /> : <p>当前筛选下没有文章。</p>}
+    </div>
+  )
+}
+
+export function Archive({ year, tag }: { year: string, tag: string }) {
+  const tagged = posts.filter(post => !tag || post.tags.includes(tag))
+  const dated = posts.filter(post => !year || post.date.startsWith(year + '-'))
+  const items = tagged.filter(post => dated.includes(post))
+  return (
+    <div className="collection">
+      <div className="page-intro">
+        <h1>标签归档</h1>
+        <div className="filter-row">
+          <h2>标签</h2>
+          <Filters entries={tagsOf(dated)} active={tag} link={value => indexPath(value, year)} />
+        </div>
+        <div className="filter-row">
+          <h2>年份</h2>
+          <Filters entries={byDate(tagged, 4).map(([y, group]) => [y, group.length])}
+            active={year} link={value => indexPath(tag, value)} />
+        </div>
+        <div className="flex gap-5 items-center muted min-h-11">共 {items.length} 篇 {(tag || year) && <Clear href="#/archive" />}</div>
+      </div>
+      {!items.length && <p>当前筛选下没有文章。</p>}
+      {byDate(items, 4).map(([y, group]) => (
+        <section className="archive-group" key={y}>
+          <h2>{y}<ArrowDown size={15} /></h2>
+          {group.map(post => (
+            <a key={post.slug} href={post.href} data-format={post.section.format}>
+              <time dateTime={post.date}>{post.date.slice(5).replace('-', '.')}</time>
+              <span className="badge">{post.section.name}</span>
+              <strong>{post.title}</strong><span className="muted">{post.minutes} 分钟</span>
+            </a>
+          ))}
+        </section>
+      ))}
+    </div>
+  )
+}

@@ -1,0 +1,119 @@
+import { useState } from 'react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, Copy, List } from 'lucide-react'
+import { posts, type Post, type Block } from '@/content/posts'
+import { sectionPath } from '@/content/sections'
+import { GlassButton } from './liquid-glass'
+import { Tags } from './Collections'
+
+function Code({ language, text }: { language: string, text: string }) {
+  const [message, setMessage] = useState('复制')
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(text)
+      setMessage('已复制')
+    } catch {
+      setMessage('请手动复制')
+    }
+  }
+  return (
+    <div className="code">
+      <div className="flex items-center justify-between border-b px-4">
+        {language}
+        <button onClick={copy} aria-live="polite"><Copy size={15} />{message}</button>
+      </div>
+      <pre tabIndex={0}><code>{text}</code></pre>
+    </div>
+  )
+}
+
+function ArticleBlock({ block, index }: { block: Block, index: number }) {
+  switch (block.type) {
+    case 'h2':
+    case 'h3': {
+      const Heading = block.type
+      return <Heading tabIndex={-1} id={'part-' + index}>{block.text}</Heading>
+    }
+    case 'p': return <p>{block.text}</p>
+    case 'callout': return <div className="callout"><strong>核心结论</strong>{block.text}</div>
+    case 'quote': return <blockquote>{block.text}</blockquote>
+    case 'code': return <Code language={block.language} text={block.text} />
+    case 'list': return <ul>{block.items.map(item => <li key={item}>{item}</li>)}</ul>
+    case 'table':
+      return (
+        <div className="table-scroll" tabIndex={0}>
+          <table>
+            <caption>{block.caption}</caption>
+            <thead><tr>{block.headers.map(cell => <th scope="col" key={cell}>{cell}</th>)}</tr></thead>
+            <tbody>
+              {block.rows.map(row => (
+                <tr key={row[0]}>{row.map((cell, i) => <td key={block.headers[i]}>{cell}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )
+  }
+}
+
+function Contents({ post }: { post: Post }) {
+  const links = post.blocks.map((block, i) => {
+    if (block.type !== 'h2' && block.type !== 'h3') return null
+    return (
+      <button className={block.type === 'h3' ? 'pl-4' : ''} key={i} onClick={() => {
+        const heading = document.getElementById('part-' + i)
+        heading?.focus({ preventScroll: true })
+        heading?.scrollIntoView()
+      }}>{block.text}</button>
+    )
+  })
+  return (
+    <>
+      <aside className="toc hidden xl:block">
+        <nav aria-label="文章目录"><strong><List size={16} />目录</strong>{links}</nav>
+      </aside>
+      <details className="xl:hidden">
+        <summary>文章目录</summary>
+        <nav aria-label="文章目录">{links}</nav>
+      </details>
+    </>
+  )
+}
+
+export function Article({ post }: { post: Post }) {
+  const position = posts.indexOf(post)
+  const older = posts[position + 1]
+  const newer = posts[position - 1]
+  const score = (p: Post) => Number(p.section === post.section) + p.tags.filter(t => post.tags.includes(t)).length
+  const related = posts.filter(p => p !== post && p !== older && p !== newer)
+    .sort((a, b) => score(b) - score(a)).slice(0, 3)
+  return (
+    <article className="reading">
+      <nav className="crumbs" aria-label="面包屑">
+        <a href="#/">ZJackie</a> / <a href={sectionPath(post.section)}>{post.section.name}</a>
+      </nav>
+      <h1>{post.title}</h1>
+      <div className="meta">
+        <time dateTime={post.date}>{post.date}</time> · {post.minutes} 分钟 · 示例占位内容
+      </div>
+      <Tags tags={post.tags} />
+      <Contents post={post} />
+      <div className="prose">
+        <p>{post.summary}</p>
+        {post.blocks.map((block, i) => <ArticleBlock key={i} index={i} block={block} />)}
+      </div>
+      <Tags tags={post.tags} />
+      <nav className="siblings" aria-label="相邻文章">
+        {older && <a href={older.href}><span><ArrowLeft size={14} />上一篇</span>{older.title}</a>}
+        {newer && <a className="col-start-2 text-right" href={newer.href}><span className="justify-end">下一篇<ArrowRight size={14} /></span>{newer.title}</a>}
+      </nav>
+      <section className="related">
+        <h2>延伸阅读</h2>
+        {related.map(item => <a href={item.href} key={item.slug}>{item.title}<ArrowUpRight size={15} /></a>)}
+      </section>
+      <GlassButton size="lg" material="tinted" className="bg-primary text-primary-foreground"
+        asChild iconPosition="start" icon={<ArrowLeft />}>
+        <a href={sectionPath(post.section)}>返回{post.section.name}</a>
+      </GlassButton>
+    </article>
+  )
+}
