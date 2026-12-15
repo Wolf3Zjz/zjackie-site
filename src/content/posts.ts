@@ -25,6 +25,221 @@ type Entry = {
 // hoonify 一篇为真实内容；其余为版式样文（sample: true），日期、耗时与比较结果均为演示数据。
 const entries: Entry[] = [
   {
+    "slug": "ios-27-3-apple-intelligence",
+    "section": "tests",
+    "date": "2026-12-15",
+    "title": "国行 Apple 智能终于来了，我升完 iOS 27.3 试了一圈",
+    "summary": "升完 iOS 27.3 把国行 Apple 智能试了一圈：相册消除、千问看屏总结和智绘表情能打，就是入口全藏在二级页面；问 Siri「你是什么模型」，它甩了我一页百度。",
+    "tags": [
+      "AI 实测",
+      "iOS",
+      "Apple 智能",
+      "千问"
+    ],
+    "minutes": 4,
+    "detail": "iOS 27.3 · 国行首批 · 千问",
+    "blocks": [
+      {
+        "type": "image",
+        "src": "images/ios273/cover.svg",
+        "alt": "iOS 27.3 国行 Apple 智能封面",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "等了快两年，国行 Apple 智能总算跟着 iOS 27.3 正式版上线了。苹果 12 月 14 日发完版本，15 日我这边就收到了推送。"
+      },
+      {
+        "type": "p",
+        "text": "有意思的是，苹果官网自己都没来得及改干净。新的中文支持页写着国行首批功能已开放，旁边旧指南还挂着“目前无法使用”，产品页顶上甚至留着“今年稍晚推出”（店都开门了，门口围挡忘拆了）。"
+      },
+      {
+        "type": "p",
+        "text": "更新包本身 5.43 GB，装完还要再下最多 7 GB 的设备端模型，Siri 更新也得在后台等一阵。全部就绪之后，我把能试的功能挨个走了一遍。"
+      },
+      {
+        "type": "p",
+        "text": "整体用下来，相册消除、千问看屏总结和智绘表情确实能打，只是入口几乎全塞在二级页面里，不看攻略很难撞见。另外千万别拿“你是什么模型”去考 Siri。"
+      },
+      {
+        "type": "callout",
+        "title": "开启方式",
+        "text": "长按锁屏键召唤彩色边框形态，长按拍照键召唤视觉 AI。"
+      },
+      {
+        "type": "divider",
+        "src": "images/visual-kit/01_divider_streamline.png",
+        "alt": ""
+      },
+      {
+        "type": "h2",
+        "text": "01 先下模型，再手动开千问"
+      },
+      {
+        "type": "p",
+        "text": "升级前先确认机型和剩余空间。iPhone 15 Pro、16 系列及更新的机型才支持，设备端模型最多占 7 GB，而且一旦把开关关掉，下好的模型会直接清掉，再开还得重新下。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/01-update.svg",
+        "alt": "iOS 27.3 软件更新",
+        "caption": "软件更新"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/02-settings.svg",
+        "alt": "设置中的 Apple 智能与 Siri 入口",
+        "caption": "Apple 智能与 Siri 入口"
+      },
+      {
+        "type": "p",
+        "text": "进设置就能看到“Apple 智能与 Siri”，点获取等资源下完。这套国行方案里没有海外版宣传的新一代 Siri AI，本地能处理的由苹果自家模型兜底，复杂请求才走阿里千问，视觉搜索则接了百度识图。"
+      },
+      {
+        "type": "p",
+        "text": "千问得等待下载完，再点进扩展手动打开，登录千问账号或通过 Apple 登录。之后每次真要发问题或截屏过去，系统都会先弹窗征得同意。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/03-qwen.svg",
+        "alt": "千问扩展开关",
+        "caption": "千问扩展"
+      },
+      {
+        "type": "p",
+        "text": "记住这套分工，后面所有惊喜和槽点基本都从这里长出来。"
+      },
+      {
+        "type": "divider",
+        "src": "images/visual-kit/02_divider_mesh_dot.png",
+        "alt": ""
+      },
+      {
+        "type": "h2",
+        "text": "02 Siri 甩百度，看屏找千问才算打开方式"
+      },
+      {
+        "type": "p",
+        "text": "先拿日常问题试了试 Siri。问天气回答很干脆，这本来就是它的老本行。"
+      },
+      {
+        "type": "p",
+        "text": "我接着顺口问了一句“你是什么模型”。结果它直接甩回来一整页百度搜索，百度知道、知乎和 B 站视频排得整整齐齐，根本没往千问那边转。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/04-siri-baidu.svg",
+        "alt": "问 Siri 你是什么模型，它甩出百度搜索",
+        "caption": "问 Siri「你是什么模型」"
+      },
+      {
+        "type": "p",
+        "text": "转折来得很快。我点开一篇讲全球地震带分布的长文，直接唤起 Siri 让它帮忙看，屏幕马上弹出询问，“若要回答，我需要使用千问。可以发送这个截屏吗？”"
+      },
+      {
+        "type": "p",
+        "text": "点完发送，顶部显示“正在通过千问处理”，几秒钟后一份结构完整的总结直接浮在原文上面。我核对了一下，环太平洋地震带和地中海与喜马拉雅地震带的占比和排序都对得上。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/05-screen-summary.svg",
+        "alt": "Siri 看屏，千问总结浮在原文上",
+        "caption": "千问看屏总结"
+      },
+      {
+        "type": "p",
+        "text": "识别当前屏幕内容这一步确实顺手。Siri 负责看懂屏幕上是什么，千问负责动脑整理，你只需要点一下同意，这才是这套组合真正该用的地方。"
+      },
+      {
+        "type": "p",
+        "text": "视觉智能走的也是同一套双路。拿镜头对着眼前的东西拍一下，一边接百度图像搜索找同款和出处，另一边可以点“询问千问”要文字解释。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/06-visual.svg",
+        "alt": "视觉智能双路结果",
+        "caption": "视觉智能"
+      },
+      {
+        "type": "divider",
+        "src": "images/visual-kit/01_divider_streamline.png",
+        "alt": ""
+      },
+      {
+        "type": "h2",
+        "text": "03 相册消除最实用，写作工具偏稳"
+      },
+      {
+        "type": "p",
+        "text": "相册里的消除功能是这一轮最直接能用上的。点开照片进编辑，往里翻到消除工具，用手指把背景路人圈出来，抹掉以后边缘过渡挺自然，不放大看几乎找不到修补痕迹。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/07-cleanup.svg",
+        "alt": "照片消除前后对照",
+        "caption": "照片消除前后"
+      },
+      {
+        "type": "p",
+        "text": "唯一的槽点就是藏得太深。它在编辑页面的二级菜单里，备忘录里的写作工具也一样，选中文字后还得再点开一级才能看见（苹果这排布，像生怕你随手点到似的）。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/08-writing-entry.svg",
+        "alt": "写作工具藏在二级菜单",
+        "caption": "写作工具入口"
+      },
+      {
+        "type": "p",
+        "text": "写作工具我分别拿中英文试了一遍。先塞了一段没加标点的中文流水账点改写，它基本只帮我把标点补齐了，用词几乎没动，稳重得像个老编辑。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/09-chinese-rewrite.svg",
+        "alt": "中文改写结果",
+        "caption": "中文改写"
+      },
+      {
+        "type": "p",
+        "text": "换成英文再点“友好”，差别一下就出来了。原句 “The food was amazing but the queue was insane, totally worth the drive though.” 改成了 “The food was incredible, but the line was crazy! It was totally worth the drive.”，意思没跑偏，语气活了不少。这一套就在翻译 App 里完成：英文翻成中文意思基本准确，还带拼音，顺手就能用写作工具改语气，比单翻译顺手。平时写英文邮件或回消息，这个真能省点心。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/10-english-friendly.svg",
+        "alt": "空白翻译、原句、友好改后三联图",
+        "caption": "英文友好改写与翻译"
+      },
+      {
+        "type": "divider",
+        "src": "images/visual-kit/02_divider_mesh_dot.png",
+        "alt": ""
+      },
+      {
+        "type": "h2",
+        "text": "04 智绘表情很上头"
+      },
+      {
+        "type": "p",
+        "text": "全场最容易刷停不下来的是智绘表情。我只试了吃汉堡，人物是根据我图库里的自拍自己生成的，而且只有选择用自拍来智绘表情时，才会一直重复生成不同的样式和场景。挑一个顺眼的直接发进信息里，和朋友斗图完全够用。"
+      },
+      {
+        "type": "image",
+        "src": "images/ios273/11-genmoji.svg",
+        "alt": "智绘表情",
+        "caption": "智绘表情"
+      },
+      {
+        "type": "p",
+        "text": "总体算下来，首批国行功能里确实没有新一代 Siri AI，日常问答碰壁还是会甩百度。但相册消除、Siri 看屏叫千问总结和智绘表情这三样已经撑得起这次升级，7 GB 空间腾得不算亏。只是下次更新真该把入口往前挪挪，藏这么深，很多人升完可能压根不知道自己已经有了。"
+      },
+      {
+        "type": "signature",
+        "src": "images/visual-kit/05_footer_signature.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
     "slug": "hoonify-glm-free-credit",
     "section": "tests",
     "date": "2026-12-14",
