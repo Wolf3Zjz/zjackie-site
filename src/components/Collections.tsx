@@ -162,10 +162,10 @@ export function SectionPage({ section, tag }: { section: Section, tag: string })
       <div className="page-intro">
         <h1>{section.name}</h1>
         <p>{section.description} · {items.length} 篇</p>
-        <Filters entries={tagsOf(all)} active={tag} link={value => indexPath(value, '', path)} />
+        {all.length > 0 && <Filters entries={tagsOf(all)} active={tag} link={value => indexPath(value, '', path)} />}
         {tag && <Clear href={path} />}
       </div>
-      {items.length ? <River items={items} /> : <p>当前筛选下没有文章。</p>}
+      {items.length ? <River items={items} /> : <p>{tag ? '当前筛选下没有文章。' : '这个板块暂时还没有文章。'}</p>}
     </div>
   )
 }

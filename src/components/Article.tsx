@@ -123,10 +123,12 @@ export function Article({ post }: { post: Post }) {
         {older && <a href={older.href}><span><ArrowLeft size={14} />上一篇</span>{older.title}</a>}
         {newer && <a className="col-start-2 text-right" href={newer.href}><span className="justify-end">下一篇<ArrowRight size={14} /></span>{newer.title}</a>}
       </nav>
-      <section className="related">
-        <h2>延伸阅读</h2>
-        {related.map(item => <a href={item.href} key={item.slug}>{item.title}<ArrowUpRight size={15} /></a>)}
-      </section>
+      {related.length > 0 && (
+        <section className="related">
+          <h2>延伸阅读</h2>
+          {related.map(item => <a href={item.href} key={item.slug}>{item.title}<ArrowUpRight size={15} /></a>)}
+        </section>
+      )}
       <GlassButton size="lg" material="tinted" className="bg-primary text-primary-foreground"
         asChild iconPosition="start" icon={<ArrowLeft />}>
         <a href={sectionPath(post.section)}>返回{post.section.name}</a>
