@@ -1,7 +1,12 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { Archive, ArrowUpRight, Menu, Moon, Search, Sun, X } from 'lucide-react'
 import { GlassButtonGroup, GlassButtonGroupItem, GlassTabs } from './liquid-glass'
-import { GlassMenu, GlassMenuContent, GlassMenuItem, GlassMenuTrigger } from './liquid-glass/glass-menu'
+import {
+  GlassDropdownMenu,
+  GlassDropdownMenuContent,
+  GlassDropdownMenuItem,
+  GlassDropdownMenuTrigger,
+} from './liquid-glass/glass-dropdown-menu'
 import { navigation } from '@/content/sections'
 import { posts } from '@/content/posts'
 
@@ -14,7 +19,7 @@ function listen(update: () => void) {
 export function Backdrop() {
   return (
     <div className="backdrop" aria-hidden="true">
-      <svg width="100%" height="100%">
+      <svg width="100%" height="100%" data-glass-skip="">
         <defs>
           <pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse">
             <path d="M32 0H0V32" stroke="currentColor" strokeWidth=".8" fill="none" />
@@ -123,6 +128,7 @@ export function Header({ tab }: { tab: string | null }) {
     }
   }, [])
 
+  const currentHash = (location.hash || '#/').split('?')[0]
   const actions = (
     <GlassButtonGroup size="lg" material="clear" tint={0.42} className="actions" aria-label="站点工具">
       <GlassButtonGroupItem aria-label="站内搜索" title="搜索 (Ctrl + K)" onClick={() => setSearch(true)}><Search /></GlassButtonGroupItem>
@@ -130,11 +136,6 @@ export function Header({ tab }: { tab: string | null }) {
       <GlassButtonGroupItem aria-label={dark ? '切换浅色模式' : '切换深色模式'} title="切换主题" onClick={toggleTheme}>
         {dark ? <Sun /> : <Moon />}
       </GlassButtonGroupItem>
-      {!wide && (
-        <GlassMenuTrigger asChild>
-          <GlassButtonGroupItem aria-label="导航菜单"><Menu /></GlassButtonGroupItem>
-        </GlassMenuTrigger>
-      )}
     </GlassButtonGroup>
   )
 
@@ -150,16 +151,30 @@ export function Header({ tab }: { tab: string | null }) {
               {actions}
             </>
           ) : (
-            <GlassMenu tempo="quick">
+            <div className="mobile-actions">
               {actions}
-              <GlassMenuContent align="end" className="site-menu">
-                {[...navigation, { label: '归档', value: '#/archive' }].map(item => (
-                  <GlassMenuItem key={item.value} className="min-h-11" onSelect={() => go(item.value)}>
-                    {item.label}
-                  </GlassMenuItem>
-                ))}
-              </GlassMenuContent>
-            </GlassMenu>
+              <GlassDropdownMenu tempo="quick">
+                <GlassDropdownMenuTrigger aria-label="导航菜单" className="menu-trigger">
+                  <Menu size={18} />
+                </GlassDropdownMenuTrigger>
+                <GlassDropdownMenuContent align="end" sideOffset={10} className="site-menu">
+                  {[...navigation, { label: '归档', value: '#/archive' }].map(item => {
+                    const active = item.value === '#/archive' ? currentHash === '#/archive' : tab === item.value
+                    return (
+                      <GlassDropdownMenuItem
+                        key={item.value}
+                        className="min-h-11"
+                        data-active={active ? '' : undefined}
+                        onSelect={() => go(item.value)}
+                      >
+                        <span>{item.label}</span>
+                        {active && <span className="menu-dot" aria-hidden="true" />}
+                      </GlassDropdownMenuItem>
+                    )
+                  })}
+                </GlassDropdownMenuContent>
+              </GlassDropdownMenu>
+            </div>
           )}
         </nav>
       </header>

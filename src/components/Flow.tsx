@@ -8,7 +8,7 @@ const streamlines = Array.from({ length: 16 }, (_, i) => {
 
 export function Flow() {
   return (
-    <svg className="flow" viewBox="0 0 470 228" fill="none" aria-hidden="true">
+    <svg className="flow" viewBox="0 0 470 228" fill="none" aria-hidden="true" data-glass-skip="">
       <defs>
         <linearGradient id="stream">
           <stop stopColor="currentColor" stopOpacity="0" />

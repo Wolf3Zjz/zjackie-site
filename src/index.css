@@ -136,9 +136,48 @@ body:has(.reading) .backdrop { height: 104px; }
   box-shadow: inset 0 0 0 1px var(--line);
 }
 .actions button { padding: 0 13px; }
-.actions button:hover, .site-menu [data-highlighted] { background: var(--tag); color: var(--link); }
-.site-menu { background-color: var(--paper); color: var(--ink); }
-.site-menu [role="menuitem"]:not([data-highlighted]) { color: var(--ink); background-color: color-mix(in srgb, var(--paper) 92%, transparent); }
+@media (hover: hover) and (pointer: fine) {
+  .actions button:hover { background: var(--tag); color: var(--link); }
+}
+.mobile-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.menu-trigger {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  color: var(--ink);
+  border-width: 0;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.menu-trigger svg { width: 18px; height: 18px; }
+.site-menu { color: var(--ink); }
+.site-menu [role="menuitem"] {
+  color: var(--ink);
+  background-color: transparent;
+  justify-content: space-between;
+  transition: background-color 120ms ease-out, color 120ms ease-out;
+}
+.site-menu [role="menuitem"][data-highlighted] {
+  background-color: color-mix(in srgb, var(--blue) 18%, transparent);
+  color: var(--link);
+}
+.dark .site-menu [role="menuitem"][data-highlighted] {
+  background-color: color-mix(in srgb, var(--blue) 24%, transparent);
+}
+.site-menu [role="menuitem"][data-active] {
+  color: var(--link);
+  font-weight: 600;
+}
+.menu-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+  flex-shrink: 0;
+}
 
 /* 首屏 */
 .hero, .page-intro, .reading { position: relative; }
@@ -392,7 +431,7 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .shortcuts a > span { gap: 3px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  a, button, summary, .entry::before { transition: none; }
+  a, button, summary, .entry::before, .site-menu [role="menuitem"] { transition: none; }
 }
 
 .prose figure { margin: 1.4em 0; }
