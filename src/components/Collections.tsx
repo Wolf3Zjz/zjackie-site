@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, type CSSProperties } from 'react'
 import { ArrowDown, ArrowRight, ArrowUpRight, ChartNoAxesColumn, Clock3, Hash, CalendarDays, X } from 'lucide-react'
 import { GlassButton } from './liquid-glass'
 import { Flow } from './Flow'
@@ -125,7 +125,8 @@ function RiverItem({ post }: { post: Post }) {
         ) : (
           <>
             {post.cover && (
-              <a className="entry-cover" href={href} tabIndex={-1} aria-hidden="true">
+              <a className="entry-cover" href={href} tabIndex={-1} aria-hidden="true"
+                style={{ '--cover': `url(${import.meta.env.BASE_URL + post.cover})` } as CSSProperties}>
                 <img src={import.meta.env.BASE_URL + post.cover} alt="" loading="lazy" />
               </a>
             )}

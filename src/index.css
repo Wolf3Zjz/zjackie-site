@@ -441,10 +441,23 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 .prose img.signature { display: block; width: min(260px, 60%); height: auto; margin: 2em auto 0; }
 .inline-code { font-family: ui-monospace, monospace; font-size: .92em; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; overflow-wrap: anywhere; }
 
-/* 首页封面卡：限高完整显示封面（不裁字），标题摘要在其下 */
+/* 首页封面卡：满卡片宽度，封面按原比例完整显示，同图模糊背景补齐两侧不留白边 */
 .entry { overflow: hidden; }
-.entry-cover { display: block; margin: -8px calc(-1 * var(--inset)) 12px; min-height: 0; background: var(--surface); }
-.entry-cover img { display: block; width: 100%; height: clamp(110px, 20vw, 160px); object-fit: contain; object-position: center; }
+.entry-cover {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: block; margin: -8px calc(-1 * var(--inset)) 12px;
+  height: clamp(120px, 26vw, 220px); background: var(--surface);
+}
+.entry-cover::before {
+  content: ""; position: absolute; inset: -24px; z-index: -1;
+  background: var(--cover) center / cover no-repeat;
+  filter: blur(18px) saturate(1.15); transform: scale(1.08);
+}
+.entry-cover img {
+  display: block; width: 100%; height: 100%;
+  object-fit: contain; object-position: center;
+  filter: drop-shadow(0 6px 18px rgb(34 48 58 / .22));
+}
 /* 快讯小卡：三图扇形叠加在右侧，板块不放大 */
 [data-format="brief"] .entry { padding-block: 10px; }
 .brief-row { display: flex; align-items: center; gap: 14px; }
