@@ -100,6 +100,10 @@ function Index() {
 function EntryCover({ href, cover }: { href: string, cover: string }) {
   const [edges, setEdges] = useState<[string, string] | null>(COVER_EDGES[cover] ?? null)
   const sample = (img: HTMLImageElement) => {
+    // 只取样一次：ref 回调每次渲染都会重跑，若每次都 setEdges 会无限渲染循环
+    // （刷新走缓存时图片立即 complete，页面直接冻住白屏、点不动）。
+    if (img.dataset.sampled) return
+    img.dataset.sampled = '1'
     try {
       const w = img.naturalWidth, h = img.naturalHeight
       if (!w || !h) return
@@ -120,7 +124,8 @@ function EntryCover({ href, cover }: { href: string, cover: string }) {
         }
         return `rgb(${Math.round(r / n)} ${Math.round(g / n)} ${Math.round(b / n)})`
       }
-      setEdges([avg(0), avg(strip)])
+      const next: [string, string] = [avg(0), avg(strip)]
+      setEdges(prev => (prev && prev[0] === next[0] && prev[1] === next[1] ? prev : next))
     } catch { /* 取色失败就用默认底色 */ }
   }
   return (
