@@ -449,10 +449,10 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   display: block; margin: 0 0 12px; border-radius: 12px;
   height: clamp(120px, 26vw, 220px);
   background: linear-gradient(90deg,
-    color-mix(in srgb, var(--cover-left, var(--surface)) 68%, black) 0%,
-    var(--cover-left, var(--surface)) 24%,
-    var(--cover-right, var(--surface)) 76%,
-    color-mix(in srgb, var(--cover-right, var(--surface)) 82%, white) 100%);
+    color-mix(in srgb, var(--cover-left, #2e5f87) 72%, black) 0%,
+    var(--cover-left, #2e5f87) 30%,
+    var(--cover-right, #6fa8cf) 70%,
+    color-mix(in srgb, var(--cover-right, #6fa8cf) 85%, white) 100%);
 }
 .entry-cover img {
   display: block; width: 100%; height: 100%;
