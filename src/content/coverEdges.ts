@@ -1,0 +1,7 @@
+// 封面左右边缘平均色：首页/详情页渐变填充预置色，首帧即渲染不依赖 onLoad
+export const COVER_EDGES: Record<string, [string, string]> = {
+  'images/ios273/cover.svg': ['rgb(28 30 67)', 'rgb(44 52 101)'],
+  'images/hoonify/hoonify-balance.png': ['rgb(22 34 37)', 'rgb(19 30 33)'],
+  'images/personalagent-manual/cover.webp': ['rgb(14 45 82)', 'rgb(210 231 245)'],
+  'images/muse-windows/cover.webp': ['rgb(27 56 98)', 'rgb(90 109 130)'],
+}

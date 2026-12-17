@@ -4,6 +4,7 @@ import { GlassButton } from './liquid-glass'
 import { Flow } from './Flow'
 import { posts, tagsOf, byDate, type Post } from '@/content/posts'
 import { sections, sectionPath, type Section } from '@/content/sections'
+import { COVER_EDGES } from '@/content/coverEdges'
 
 function Hero() {
   const [expanded, setExpanded] = useState(false)
@@ -96,12 +97,6 @@ function Index() {
 // 首页封面：两侧按封面左右边缘色渐变填充（不用模糊图）。
 // 边缘色预置、首帧即渲染，不依赖图片 onLoad（缓存命中时 onLoad 可能漏触发，
 // 之前就是这样回退成近白底色、看着像没填充）；canvas 取样只作新封面的兜底修正。
-const COVER_EDGES: Record<string, [string, string]> = {
-  'images/ios273/cover.svg': ['rgb(28 30 67)', 'rgb(44 52 101)'],
-  'images/hoonify/hoonify-balance.png': ['rgb(22 34 37)', 'rgb(19 30 33)'],
-  'images/personalagent-manual/cover.webp': ['rgb(14 45 82)', 'rgb(210 231 245)'],
-  'images/muse-windows/cover.webp': ['rgb(27 56 98)', 'rgb(90 109 130)'],
-}
 function EntryCover({ href, cover }: { href: string, cover: string }) {
   const [edges, setEdges] = useState<[string, string] | null>(COVER_EDGES[cover] ?? null)
   const sample = (img: HTMLImageElement) => {

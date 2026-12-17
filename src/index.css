@@ -488,9 +488,80 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .brief-stack img:nth-child(3) { left: 48px; }
 }
 /* 详情页封面：限高完整显示，不裁字 */
-.article-cover { display: block; width: 100%; height: clamp(140px, 28vw, 220px); object-fit: contain; object-position: center; background: var(--surface); border-radius: 16px; border: 1px solid var(--line); margin-top: 14px; }
+.article-cover { display: block; width: 100%; height: clamp(140px, 28vw, 220px); object-fit: contain; object-position: center; border-radius: 16px; border: 1px solid var(--line); margin-top: 14px;
+  background: linear-gradient(90deg,
+    color-mix(in srgb, var(--cover-left, #2e5f87) 72%, black) 0%,
+    var(--cover-left, #2e5f87) 30%,
+    var(--cover-right, #6fa8cf) 70%,
+    color-mix(in srgb, var(--cover-right, #6fa8cf) 85%, white) 100%); }
 /* 快讯详情：三卡并排小图，点开看原图 */
 .brief-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 1.2em 0; }
 .brief-cards a { display: block; }
 .brief-cards img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--surface); border-radius: 10px; border: 1px solid var(--line); }
 @media (width < 640px) { .brief-cards { gap: 6px; } }
+
+/* 手机端适配（375px 基准）：无横向溢出，封面/叠卡/详情页收紧 */
+@media (width < 640px) {
+  html, body { overflow-x: clip; }
+  .wrap { width: calc(100% - 32px); }
+  img, svg, video, table, pre { max-width: 100%; }
+  .masthead { gap: 8px; }
+  .hero { padding: 12px 0 16px; }
+  .hero h1 { font-size: 36px; }
+  .hero p { font-size: 15px; max-width: 100%; }
+  .hero > div { flex-wrap: wrap; }
+  .flow { right: 0; }
+  .shortcuts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .shortcuts a { min-width: 0; }
+  .shortcuts strong, .shortcuts .muted { overflow-wrap: anywhere; }
+  .month h2 { flex-wrap: wrap; }
+  .entry { padding: 8px 12px; }
+  .entry h3 { font-size: 17px; overflow-wrap: anywhere; }
+  [data-format="review"] h3 { font-size: 18px; }
+  .entry > p {
+    font-size: 14px; line-height: 1.75;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .entry-cover { height: clamp(104px, 32vw, 140px); margin-bottom: 10px; border-radius: 10px; }
+  .entry-cover img { mask-image: linear-gradient(90deg, transparent, black 5%, black 95%, transparent); }
+  .brief-row { gap: 10px; }
+  .brief-stack { width: 88px; height: 72px; }
+  .brief-stack img { width: 46px; border-radius: 7px; }
+  .brief-stack img:nth-child(2) { left: 21px; }
+  .brief-stack img:nth-child(3) { left: 42px; }
+  [data-format="brief"] .entry-link h3 { font-size: 15px; }
+  .brief-summary { font-size: 13px; }
+  .reading { padding: 12px 0 8px; }
+  .reading h1 { font-size: clamp(25px, 7.2vw, 32px); line-height: 1.35; overflow-wrap: anywhere; }
+  .article-cover { height: clamp(118px, 38vw, 170px); border-radius: 12px; margin-top: 10px; }
+  .prose { font-size: 16px; line-height: 1.85; }
+  .prose h2 { font-size: 20px; }
+  .prose h3 { font-size: 18px; }
+  .prose figure { margin: 1.1em 0; }
+  .prose figure img { border-radius: 10px; }
+  .callout, blockquote { padding: 10px 14px; }
+  .brief-cards { gap: 6px; }
+  .brief-cards img { border-radius: 8px; }
+  .siblings { grid-template-columns: 1fr; gap: 12px; }
+  .siblings a { overflow-wrap: anywhere; }
+  .siblings .col-start-2 { grid-column: auto; text-align: left; }
+  .siblings .justify-end { justify-content: flex-start; }
+  .related a { gap: 10px; overflow-wrap: anywhere; }
+  .archive-group a { grid-template-columns: 38px 52px minmax(0, 1fr); }
+  .filter-row { flex-wrap: wrap; }
+  dialog { width: calc(100% - 24px); margin-top: 8svh; }
+  .results a { overflow-wrap: anywhere; }
+  footer { margin-top: 40px; }
+}
+@media (width < 360px) {
+  .wrap { width: calc(100% - 24px); }
+  .hero h1 { font-size: 32px; }
+  .brief-stack { width: 76px; height: 64px; }
+  .brief-stack img { width: 40px; }
+  .brief-stack img:nth-child(2) { left: 18px; }
+  .brief-stack img:nth-child(3) { left: 36px; }
+}
+@media (width < 640px) {
+  .entry-link { align-items: flex-start; }
+  .entry-link h3 { flex: 1; min-width: 0; text-align: left; }
+}

@@ -1,9 +1,10 @@
-import { useState } from 'react'
+import { useState, type CSSProperties } from 'react'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Copy, List } from 'lucide-react'
 import { posts, type Post, type Block } from '@/content/posts'
 import { sectionPath } from '@/content/sections'
 import { GlassButton } from './liquid-glass'
 import { Tags } from './Collections'
+import { COVER_EDGES } from '@/content/coverEdges'
 
 function Code({ language, text }: { language: string, text: string }) {
   const [message, setMessage] = useState('复制')
@@ -125,7 +126,8 @@ export function Article({ post }: { post: Post }) {
       <nav className="crumbs" aria-label="面包屑">
         <a href="#/">ZJackie</a> / <a href={sectionPath(post.section)}>{post.section.name}</a>
       </nav>
-      {!brief && post.cover && <img className="article-cover" src={import.meta.env.BASE_URL + post.cover} alt="" />}
+      {!brief && post.cover && <img className="article-cover" src={import.meta.env.BASE_URL + post.cover} alt=""
+        style={COVER_EDGES[post.cover] ? { '--cover-left': COVER_EDGES[post.cover][0], '--cover-right': COVER_EDGES[post.cover][1] } as CSSProperties : undefined} />}
       <h1>{post.title}</h1>
       <div className="meta">
         <time dateTime={post.date}>{post.date}</time> · {post.minutes} 分钟{post.sample ? ' · 示例占位内容' : ''}
