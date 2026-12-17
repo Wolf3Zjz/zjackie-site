@@ -96,7 +96,24 @@ function Contents({ post }: { post: Post }) {
   )
 }
 
+function BriefCards({ blocks }: { blocks: Block[] }) {
+  const images = blocks.filter(b => b.type === 'image')
+  if (!images.length) return null
+  return (
+    <div className="brief-cards">
+      {images.map((block, i) => block.type === 'image' && (
+        <a key={i} href={import.meta.env.BASE_URL + block.src} target="_blank" rel="noreferrer">
+          <img src={import.meta.env.BASE_URL + block.src} alt={block.alt} loading="lazy" />
+        </a>
+      ))}
+    </div>
+  )
+}
+
 export function Article({ post }: { post: Post }) {
+  const brief = post.section.format === 'brief'
+  const blocks = post.blocks.filter((block, i) =>
+    !(i === 0 && block.type === 'image' && block.src === post.cover))
   const position = posts.indexOf(post)
   const older = posts[position + 1]
   const newer = posts[position - 1]
@@ -108,7 +125,7 @@ export function Article({ post }: { post: Post }) {
       <nav className="crumbs" aria-label="面包屑">
         <a href="#/">ZJackie</a> / <a href={sectionPath(post.section)}>{post.section.name}</a>
       </nav>
-      {post.cover && <img className="article-cover" src={import.meta.env.BASE_URL + post.cover} alt="" />}
+      {!brief && post.cover && <img className="article-cover" src={import.meta.env.BASE_URL + post.cover} alt="" />}
       <h1>{post.title}</h1>
       <div className="meta">
         <time dateTime={post.date}>{post.date}</time> · {post.minutes} 分钟{post.sample ? ' · 示例占位内容' : ''}
@@ -117,7 +134,9 @@ export function Article({ post }: { post: Post }) {
       <Contents post={post} />
       <div className="prose">
         <p>{post.summary}</p>
-        {post.blocks.map((block, i) => <ArticleBlock key={i} index={i} block={block} />)}
+        {brief
+          ? <>{blocks.filter(b => b.type !== 'image').map((block, i) => <ArticleBlock key={i} index={i} block={block} />)}<BriefCards blocks={blocks} /></>
+          : blocks.map((block, i) => <ArticleBlock key={i} index={i} block={block} />)}
       </div>
       <Tags tags={post.tags} />
       <nav className="siblings" aria-label="相邻文章">

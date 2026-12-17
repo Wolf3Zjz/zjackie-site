@@ -472,4 +472,10 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .brief-stack img:nth-child(2) { left: 24px; }
   .brief-stack img:nth-child(3) { left: 48px; }
 }
-.article-cover { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 16px; border: 1px solid var(--line); margin-top: 14px; }
+/* 详情页封面：限高完整显示，不裁字 */
+.article-cover { display: block; width: 100%; height: clamp(140px, 28vw, 220px); object-fit: contain; object-position: center; background: var(--surface); border-radius: 16px; border: 1px solid var(--line); margin-top: 14px; }
+/* 快讯详情：三卡并排小图，点开看原图 */
+.brief-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 1.2em 0; }
+.brief-cards a { display: block; }
+.brief-cards img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--surface); border-radius: 10px; border: 1px solid var(--line); }
+@media (width < 640px) { .brief-cards { gap: 6px; } }
