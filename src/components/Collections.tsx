@@ -97,22 +97,46 @@ function RiverItem({ post }: { post: Post }) {
   const { section, title, href, date, summary, detail } = post
   const review = section.format === 'review'
   const tool = section.format === 'tool'
+  const brief = section.format === 'brief'
+  const stack = brief
+    ? post.blocks.filter(block => block.type === 'image').slice(0, 3)
+    : []
   return (
     <article className="river-item" data-format={section.format}>
       <time dateTime={date}>{date.slice(5).replace('-', '.')}</time>
       <div className="entry">
-        {post.cover && (
-          <a className="entry-cover" href={href} tabIndex={-1} aria-hidden="true">
-            <img src={import.meta.env.BASE_URL + post.cover} alt="" loading="lazy" />
-          </a>
+        {brief ? (
+          <div className="brief-row">
+            <div className="brief-text">
+              <a className="entry-link" href={href}>
+                <span className="badge">{section.name}</span>
+                <h3>{title}</h3>
+              </a>
+              <p className="brief-summary">{summary}</p>
+            </div>
+            {stack.length > 0 && (
+              <span className="brief-stack" aria-hidden="true">
+                {stack.map(block => block.type === 'image' && (
+                  <img key={block.src} src={import.meta.env.BASE_URL + block.src} alt="" loading="lazy" />
+                ))}
+              </span>
+            )}
+          </div>
+        ) : (
+          <>
+            {post.cover && (
+              <a className="entry-cover" href={href} tabIndex={-1} aria-hidden="true">
+                <img src={import.meta.env.BASE_URL + post.cover} alt="" loading="lazy" />
+              </a>
+            )}
+            <a className="entry-link" href={href}>
+              <span className="badge">{section.name}</span>
+              <h3>{title}</h3>
+              {tool && <ArrowUpRight size={16} />}
+            </a>
+            <p>{summary}</p>
+          </>
         )}
-        <a className="entry-link" href={href}>
-          <span className="badge">{section.name}</span>
-          <h3>{title}</h3>
-          {tool && <ArrowUpRight size={16} />}
-          {section.format === 'brief' && <span className="muted">{summary}</span>}
-        </a>
-        {section.format !== 'brief' && <p>{summary}</p>}
         {review && (
           <>
             <div className="metric">
