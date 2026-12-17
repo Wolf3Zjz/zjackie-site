@@ -440,3 +440,10 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 .prose img.divider { display: block; width: min(420px, 80%); height: auto; margin: 1.6em auto; }
 .prose img.signature { display: block; width: min(260px, 60%); height: auto; margin: 2em auto 0; }
 .inline-code { font-family: ui-monospace, monospace; font-size: .92em; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; overflow-wrap: anywhere; }
+
+/* X 式大封面卡：封面图置顶满宽，标题摘要在其下 */
+.entry { overflow: hidden; }
+.entry-cover { display: block; margin: -8px calc(-1 * var(--inset)) 12px; min-height: 0; }
+.entry-cover img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+[data-format="brief"] .entry-cover { margin: 0 calc(-1 * var(--inset)) 10px calc(2px - var(--inset)); }
+.article-cover { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 16px; border: 1px solid var(--line); margin-top: 14px; }

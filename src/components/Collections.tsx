@@ -101,6 +101,11 @@ function RiverItem({ post }: { post: Post }) {
     <article className="river-item" data-format={section.format}>
       <time dateTime={date}>{date.slice(5).replace('-', '.')}</time>
       <div className="entry">
+        {post.cover && (
+          <a className="entry-cover" href={href} tabIndex={-1} aria-hidden="true">
+            <img src={import.meta.env.BASE_URL + post.cover} alt="" loading="lazy" />
+          </a>
+        )}
         <a className="entry-link" href={href}>
           <span className="badge">{section.name}</span>
           <h3>{title}</h3>

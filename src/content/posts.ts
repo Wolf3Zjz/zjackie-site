@@ -18,6 +18,7 @@ type Entry = {
   tags: string[]
   minutes: number
   detail?: string
+  cover?: string
   sample?: boolean
   blocks: Block[]
 }
@@ -37,6 +38,7 @@ const entries: Entry[] = [
       "千问"
     ],
     "minutes": 4,
+    "cover": "images/ios273/cover.svg",
     "detail": "iOS 27.3 · 国行首批 · 千问",
     "blocks": [
       {
@@ -251,6 +253,7 @@ const entries: Entry[] = [
       "GLM"
     ],
     "minutes": 4,
+    "cover": "images/hoonify/hoonify-balance.png",
     "detail": "4 个模型 · $10 赠金 · 剩 $4.02",
     "blocks": [
       {
@@ -466,6 +469,1133 @@ const entries: Entry[] = [
       }
     ]
   },
+
+  {
+    "slug": "personalagent-manual",
+    "section": "tools",
+    "date": "2026-12-17",
+    "title": "PersonalAgent 入门手册：云电脑、哨兵轮询与多点协作（文末附Skill）",
+    "summary": "一台24h常开的云电脑、零额度哨兵轮询、多PAgent靠台账协作——讲清PersonalAgent与聊天AI的本质区别、额度账与真实案例。文末附配套Skill，不是给人看的说明书，是给你的PAgent看的执行指令，甩给它照着搭。",
+    "tags": [
+      "PersonalAgent",
+      "AI 实测",
+      "工作流",
+      "Skill"
+    ],
+    "minutes": 12,
+    "detail": "云电脑 24h · 零额度轮询 · 文末附 Skill",
+    "cover": "images/personalagent-manual/cover.webp",
+    "blocks": [
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/cover.webp",
+        "alt": "PersonalAgent 入门手册封面",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "先承认一个事实：2026 年了，「AI 记得我」早不是卖点。"
+      },
+      {
+        "type": "p",
+        "text": "ChatGPT 有记忆，Gemini 有记忆，各家聊天产品都在记你的偏好、职业、说话习惯。你不用 PersonalAgent（下称 PAgent），照样能让 AI 越聊越懂你。"
+      },
+      {
+        "type": "p",
+        "text": "所以如果一篇文章还在吹「它记得你的口味偏好」，那是把读者当小白。真正的差距不在记忆，在它住在哪、什么时候醒、醒来花不花钱、能摸到什么。"
+      },
+      {
+        "type": "p",
+        "text": "这篇只讲干货：架构、轮询、额度账、真实案例、配置清单。最后还附了一个可以直接甩给你的 PAgent 的搭建 Skill：说一句「照这个 skill 帮我搭建」，它就会按八步带你搭完，看完不用自己对着清单抄作业。"
+      },
+      {
+        "type": "h2",
+        "text": "一、架构：聊天框 vs 一台 24 小时云电脑"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/arch-flow.webp",
+        "alt": "PAgent 架构流程",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "聊天 AI 的形态是一个请求-响应函数。你发一句，它算一次，窗口关掉，进程结束。记忆是服务端帮你存的一份画像，下次请求时塞进上下文。它没有「你不在时的时间」。"
+      },
+      {
+        "type": "p",
+        "text": "PAgent 的形态是一台常开的云电脑 + 一个住在里面的 agent："
+      },
+      {
+        "type": "p",
+        "text": "四个部件决定了它和聊天框的本质区别："
+      },
+      {
+        "type": "p",
+        "text": "1. 文件系统。 不是「上传附件」，是它自己的工作区：记忆文件、任务清单、产出目录、脚本、日志。活干到哪一步查文件，不靠它嘴上汇报。断点写在文件里，换会话、换模型都能接上。"
+      },
+      {
+        "type": "p",
+        "text": "2. 定时任务（cron）。 你不说话，它也按表干活：每天 08:55 查资讯、每小时盯一次、每周对账。聊天 AI 没有「到点自己醒」这个概念，PAgent 的一半价值来自你睡觉时它干的活。"
+      },
+      {
+        "type": "p",
+        "text": "3. 脚本轮询。 这是本文重点，下一节细讲。一句话：用不耗模型额度的普通脚本当哨兵，只在真有事时才唤醒大模型。"
+      },
+      {
+        "type": "p",
+        "text": "4. 浏览器与登录态。 它能在你授权的浏览器里操作真实网页：查后台、填表单、排版发草稿。聊天 AI 给你一段文字，PAgent 给你一个已经办完的状态。"
+      },
+      {
+        "type": "p",
+        "text": "记忆在这套架构里只是文件系统里的一层，分三层存：长期规矩（偏好、雷区、授权边界）、每日日志（今天干了什么、断点在哪）、任务状态（进度、待拍板）。和聊天产品的「画像记忆」比，区别是可读、可改、可审计——它记错了，你打开文件改一行，而不是对着聊天框祈祷它忘掉。"
+      },
+      {
+        "type": "h2",
+        "text": "二、核心玩法：零额度轮询，哨兵 + 大脑分离"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/sentinel-code.webp",
+        "alt": "哨兵伪代码",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "这是 PAgent 最被低估的一招，也是聊天 AI 结构上做不到的。"
+      },
+      {
+        "type": "p",
+        "text": "问题很具体：你想让 AI 盯一件事——某个群有没有人 @ 你、某个页面价格变没变、某个台账有没有新任务、某个接口有没有新数据。如果每 5 分钟唤醒一次大模型去看，一天 288 次唤醒，额度烧穿不说，99% 的时候答案是「没事」。但你又不能不盯，漏一次就是事故。"
+      },
+      {
+        "type": "p",
+        "text": "解法是把「看」和「想」拆开："
+      },
+      {
+        "type": "list",
+        "items": [
+          "哨兵层（脚本，零额度）： 一个普通 Python/shell 脚本，每 5 秒到 5 分钟跑一次，只做机械判断：拉接口、比对上次状态（水位线）、有没有新条目、关键词命中没。没事就安静退出，不唤醒任何模型，不花一分钱额度。",
+          "大脑层（agent，耗额度）： 只有哨兵判定「有事」——有人点名、状态变化、异常——才唤醒 agent，带着上下文去处理：判断要不要回、怎么回、要不要升级给你。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "示例思路（伪代码，逻辑就这么简单）："
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "text": "# 每 5 秒跑一次的哨兵，纯脚本，不调用模型\nstate = load_watermark()          # 上次看到的最后一条 ID\nitems = fetch_new_items(since=state)\nfor it in items:\n    if it.mentions_me or it.status == \"blocked\" or it.mentions_owner:\n        wake_agent(it)            # 只有命中才唤醒，带上原文\n    # 其余条目静默吸收，只更新水位线\nsave_watermark(items[-1].id if items else state)"
+      },
+      {
+        "type": "p",
+        "text": "三个设计要点，缺一不可："
+      },
+      {
+        "type": "list",
+        "items": [
+          "水位线/去重。 哨兵必须记住「看到哪了」，否则每次唤醒都把旧事重报一遍。台账编号、消息 ID、文件哈希都是现成的水位线。",
+          "唤醒条件写死在脚本里。 什么算「有事」由你定规则，不让模型每次现判断——现判断就意味着每次都要唤醒，省额度的意义就没了。",
+          "失败要报警，不要静默。 哨兵挂了、接口 401、连续 N 次拉不到数据，必须走一条独立通道通知你。最危险的不是误报，是它死了你还以为它在盯。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "同样的模式可以套在很多场景：盯价格、盯库存、盯群消息、盯任务队列、盯服务器心跳、盯 RSS/官方更新日志。共同点都是「高频检查、低频处理」——检查交给脚本，处理交给模型。"
+      },
+      {
+        "type": "h2",
+        "text": "三、额度账：这套玩法到底省多少"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/quota.webp",
+        "alt": "额度账对比",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "算一笔粗账。假设一个盯梢任务需要每 5 分钟看一次："
+      },
+      {
+        "type": "table",
+        "caption": "盯梢方案额度对比",
+        "headers": [
+          "方案",
+          "每天唤醒模型次数",
+          "有效处理占比"
+        ],
+        "rows": [
+          [
+            "定时唤醒模型去看",
+            "288 次",
+            "通常 <5%"
+          ],
+          [
+            "脚本哨兵 + 命中唤醒",
+            "等于当天真出事的次数，常见个位数",
+            "~100%"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "差距不是百分之几十，是一到两个数量级。而且省的不只是额度：每次唤醒都是一次上下文重建、一次可能误报、一次打扰你的机会。哨兵模式下，没事就是真安静——这是「主动」和「骚扰」的分界线。"
+      },
+      {
+        "type": "p",
+        "text": "反过来，哪些活不该用哨兵、就该直接排定时任务唤醒模型？需要判断力的：晨间简报（要筛选、排序、写摘要）、每日复盘、内容选题。这类活频率低（一天几次）、每次都要动脑，cron 直接唤醒是对的。"
+      },
+      {
+        "type": "p",
+        "text": "经验分工：检查类高频活 → 脚本哨兵；生产类低频活 → 定时任务；突发类 → 哨兵唤醒。 三条线分开，额度才花在刀刃上。"
+      },
+      {
+        "type": "p",
+        "text": "还有一个隐性账：多 PAgent 协作时，每个 PAgent 都轮询台账接活，如果都靠唤醒本体轮询，N 个 PAgent 就是 N 倍烧钱。所以规矩要定死：能脚本轮询的绝不唤醒本体；实在只能唤醒的，拉长间隔（比如 15 分钟到 1 小时），并接受延迟。谁的额度都不是大风刮来的。"
+      },
+      {
+        "type": "h2",
+        "text": "四、真实案例：这套架构实际在跑什么"
+      },
+      {
+        "type": "p",
+        "text": "不讲虚构场景，讲一套真实运行中的配置（已脱敏，只留结构和量级）："
+      },
+      {
+        "type": "p",
+        "text": "案例 1：一个微信，只接一个 Bot——多 PAgent 汇总后从微信送达。 这是整套工作流真正走进个人生活的一环，也最能说明为什么要先有台账、再谈多点协作。"
+      },
+      {
+        "type": "p",
+        "text": "先说约束：一个微信只能接一个 Bot。也就是说，你不可能把五六个 PAgent 全塞进微信，让它们一人一个窗口轮流给你发消息。真这么干，额度先不说，光是消息源就乱了：谁负责天气、谁负责简报、谁盯工单、谁报资讯，重复的、过期的、互相矛盾的，全会涌到你手机上。最后你不是被 AI 服务，是被 AI 刷屏。"
+      },
+      {
+        "type": "p",
+        "text": "所以这里要综合考虑三件事：额度、多方消息源、唯一出口。"
+      },
+      {
+        "type": "p",
+        "text": "我的做法是把接入微信的 Hermes Cloud（下称 Hermes 汐）定为唯一微信出口。其他 PAgent 不直接进微信，它们各自在自己的云电脑上值守：有的盯天气和日程，有的做晨间简报，有的盯资讯和平台规则，有的处理工单和待办。产出不直接发给你，而是先经共享台账/信箱发给目标 PAgent——该汇总的发给 Hermes 汐，该验收的发给主 PAgent，该接活的在台账上认领编号。"
+      },
+      {
+        "type": "p",
+        "text": "中间这一段，靠的正是前面讲的零额度轮询。每个 PAgent 用脚本哨兵轮询台账和信箱：没新条目、没点名、没 blocked，就安静待命，不唤醒本体、不烧额度；只有真有属于自己的消息或任务，才醒过来处理。这样多方消息源可以一直在线、一直互通，但成本不是「N 个 PAgent × 每 5 分钟唤醒一次」，而是「真出事几次，就唤醒几次」。"
+      },
+      {
+        "type": "p",
+        "text": "汇总这一步由 Hermes 汐完成。它在固定时间（比如早上 8:00）把各家送来的内容去重、排序、排版，合成一条微信发给你：出门天气穿什么、带不带伞，今天最急的工单和截止时间，今日待办，以及 AI/科技重点。图里就是真实运行的样子——左边是出门提醒加晨间简报的开头，右边是同一条汇总里的资讯部分。注意发消息的自始至终只有一个 Bot，但它背后站着的是一整支分工明确的 PAgent 队伍。"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/wechat-summary.webp",
+        "alt": "Hermes 微信汇总截图",
+        "caption": "Hermes 微信汇总：出门提醒、晨间简报与资讯同一条送达"
+      },
+      {
+        "type": "p",
+        "text": "这套结构的好处很具体："
+      },
+      {
+        "type": "list",
+        "items": [
+          "你只面对一个窗口。 微信里只有一个 Hermes 汐，不用在五六个 AI 之间来回切，更不用自己当调度员转发消息。",
+          "额度花在刀刃上。 高频检查全是脚本哨兵零额度轮询，模型只在汇总、判断、写作时被唤醒；谁的额度紧张，就把谁的轮询间隔拉长、把活挪给别人，系统不用推倒重来。",
+          "消息源可增删。 明天想多接一个盯价格的、后天想停掉一个简报源，只改台账上的派单和汇总规则，微信出口不用动。",
+          "出了问题查得到。 哪条消息是谁产出的、什么时候落的台账、谁汇总发出的，都有编号和记录，不会出现「这话到底哪个 AI 说的」。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "说白了，微信在这里不是某个 AI 的聊天窗口，而是整套多 PAgent 系统的最后一公里：前面是云电脑 24 小时值守、哨兵零额度轮询、台账派单汇总，最后由唯一接入微信的 Bot 把结果送到你手边。你早上睁眼打开微信，看到的不是一堆 AI 在抢话，而是一份已经排好序的今日简报——这才是 PAgent 走进个人生活的样子。"
+      },
+      {
+        "type": "p",
+        "text": "案例 2：多 PAgent 派单台账。 先说清，这不是一个模型临时分出几个子 agent 互相喊话，而是多个完整的 PAgent 在协作：每一个都有自己的云电脑、自己的记忆文件、自己的定时任务和哨兵脚本，平时各自值守，接到活才动手。一个共享台账服务，多个 PAgent 各有身份，只能往自己栏里追加条目（派单、接单、交付、blocked），全体可读。主 PAgent 每 5 秒脚本轮询台账和各会话：有人 blocked、有人点名、主人发话才唤醒处理，例行条目静默吸收。效果：派活不用挨个私聊，进度全在台账上，漏单有据可查；主 PAgent 一天被唤醒的次数从「每条消息都醒」降到只处理真事。"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/case2-ledger.webp",
+        "alt": "多 PAgent 派单台账",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "案例 3：资讯盯梢。 每天 08:55 首轮、每小时一轮，国内外官方源 + 媒体互证，单源传闻只标注不做图，去重表防重复报道。多个 PAgent 靠各自的定时任务错峰分工盯不同源（清晨档、国内源、国外源、平台规则），发现真新闻发到共享频道并落台账，主 PAgent 核实后才出图交付。关键不是「查得勤」，是去重 + 互证 + 不刷屏这三条规矩写进了任务说明。"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/case3-news.webp",
+        "alt": "资讯盯梢",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "案例 4：内容生产流水线。 稿子统一进云盘内容库，每期一个文件夹，初稿/终稿/贴图/数据四格；台账当派单总线，聊天频道只聊天不派活；润色是固定工序（初稿进、润色版回终稿格）；人只保留三个拍板点：选题、终稿发布、钱和账号。以前靠聊天传文件、口头派活，版本满天飞；现在任何一期打开文件夹就知道状态。"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/case4-pipeline.webp",
+        "alt": "内容生产流水线",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "案例 5：长任务值守。 需要跑几小时的计算任务丢到云端机器后台，agent 盯的不是 CPU 占用（满格可能是在空转），而是日志推进、产出文件增长、检查点更新。跑完汇报结果和证据，不是汇报「我开始了」。"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/case5-longtask.webp",
+        "alt": "长任务值守",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "这五个案例的共同点：价值都不在模型多聪明，在流程被固化成了系统。 换一个模型，系统还在；人不在，系统还在转。"
+      },
+      {
+        "type": "h2",
+        "text": "五、多 PAgent 协作：先有台账，再谈分工"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/collab.webp",
+        "alt": "多 PAgent 协作",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "先把概念说准：这里说的不是「多 agent」那种一个会话里临时拆几个子任务、干完就散的玩法，而是多 PAgent 协作——每一个参与者都是完整的 PAgent，各有自己的云电脑 24 小时常开，各有自己的记忆文件和说明书，各有自己的定时任务与哨兵脚本。它有自己的工位、自己的值班表、自己长期负责的那摊活，不是主模型随手派出去的一个临时分身。混为一谈，读者会以为这只是提示词里多写几个角色，完全低估了这套东西的形态。"
+      },
+      {
+        "type": "p",
+        "text": "正因为每个都是完整的个体，协作的坑也更真实：几个 PAgent 各说各的、重复干活、互相等对方，最后你成了客服。"
+      },
+      {
+        "type": "p",
+        "text": "解法不是少养，是先立规矩，核心就是台账调度："
+      },
+      {
+        "type": "list",
+        "items": [
+          "一个总调度。 你只对主 PAgent 说话，它负责拆活、分派、验收。其他 PAgent 的产出先过它这一关再到你面前。",
+          "派单认台账编号，不认聊天。 聊天会刷屏、会漏、没法查进度。台账条目有编号、有状态（doing/done/blocked/note），谁接了、干到哪、卡在哪，一眼看清。每个 PAgent 用自己的哨兵脚本轮询台账接活，零额度待命，有自己的单才唤醒本体。",
+          "轮询纪律。 脚本轮询优先，间隔按额度成本定；心跳、巡检流水不落台账，免得把真事淹了。",
+          "疑问经调度转达。 其他 PAgent 有问题问主 PAgent，不直接来问你拍板——否则你一天被五个 AI 轮流请示。",
+          "记忆与权限各管各的。 每个 PAgent 只维护自己的记忆和工作区，别人的系统只读不写；台账只记工作事项，不记私人信息。协作靠台账对齐状态，不靠互相翻对方的记忆文件。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "六、配置清单：从零搭一套的顺序"
+      },
+      {
+        "type": "image",
+        "src": "images/personalagent-manual/checklist.webp",
+        "alt": "配置清单",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "按这个顺序来，每一步都能独立验收，不要一口气全上："
+      },
+      {
+        "type": "list",
+        "items": [
+          "选一个主力 agent，确认它有：常开云电脑/工作区、文件读写、定时任务、浏览器操作。缺定时任务的，先天少一半价值。",
+          "写说明书文件（不是聊天里交代，是落成文件）：你是谁、说话风格、授权边界（哪些可直接做、哪些必须先问）、雷区（什么信息永不外发）。写具体动作，不写「你要懂我」。",
+          "记忆分层：长期规矩 / 每日日志 / 任务状态，三个文件或三个目录，别混。",
+          "接第一个数据源（日历/邮箱/云盘选一），先只读，观察一周再放写权限。删除、付款、对外发送永远留本人确认。",
+          "排第一个定时任务：晨间简报或订阅对账，频率一天一次。跑顺一周再加。",
+          "写第一个哨兵脚本：选一个你真在意的高频检查（群 @、价格、任务队列），脚本轮询 + 水位线 + 命中唤醒 + 失败报警，四件套齐全再上线。",
+          "建验收习惯：它说完成，你查文件/链接/日志。查不到的完成不算完成。",
+          "（可选）加第二个 PAgent 前先建台账：它要有自己的云电脑、记忆和定时任务；派单、状态、轮询纪律先立好，再扩编成多 PAgent 协作。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "避坑就三条，都是真金白银换的：密码验证码永不进聊天（走安全存储）；权限先只读后放开；它记错当场改文件，别指望聊天纠正能沉淀。"
+      },
+      {
+        "type": "h2",
+        "text": "七、配套 Skill：把这篇手册直接甩给你的 PAgent"
+      },
+      {
+        "type": "p",
+        "text": "光看懂没用，搭的时候最容易卡在顺序和验收上。所以我把这套方法另外做成了一个 PersonalAgent 搭建 Skill 附件——不是给人看的说明书，是给 PAgent 看的执行指令。"
+      },
+      {
+        "type": "p",
+        "text": "用法就一句话：把附件发给你的 PAgent，说「照这个 skill 帮我搭建」。它读完会按里面的流程走："
+      },
+      {
+        "type": "list",
+        "items": [
+          "先盘点条件：你有没有常开云电脑、文件读写、定时任务、浏览器操作、脚本执行，缺哪样先说清缺口，不硬搭。",
+          "先问清三件事：最想让它替你盯的第一件事是什么、哪些事可以直接做哪些必须先问、什么信息永不外发。",
+          "按八步顺序逐步搭：选主力 agent → 写说明书 → 记忆分层 → 接第一个数据源（先只读）→ 第一个定时任务 → 第一个哨兵脚本 → 验收习惯 → 多 PAgent 先建台账。每一步独立验收，做完给你看文件、链接或日志，不一口气全上。",
+          "核心玩法直接带模板：零额度哨兵轮询的原理、水位线去重、命中唤醒、失败报警，附件里有可直接运行的哨兵脚本（带自测模式，把数据源换成你自己的就能跑）；还有说明书、台账、晨报汇总、验收清单四份模板，照着填就行。开头还有一张能力诊断打分表：你的条件能搭全套还是半套、缺什么先补什么，它会先说清，不硬搭、不假装。",
+          "红线写死在里面：密码验证码永不进聊天、删除付款对外发送永远留本人确认、权限先只读后放开、多 PAgent 派单认台账编号。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "支持 Skill 的装目录；不支持 Skill 的客户端，也可以将完整附件发送给 PAgent 使用。"
+      },
+      {
+        "type": "p",
+        "text": "附件包里有：使用说明、一页《给 PAgent 的说明》（你的 PAgent 收到附件先读它：先盘点条件、按什么顺序搭、每步拿什么证据汇报，都写清了）、`SKILL.md` 本体、哨兵操作手册、可离线演练的哨兵脚本与自测，以及说明书、台账、晨报汇总、验收清单模板。领取方式在文末。"
+      },
+      {
+        "type": "h2",
+        "text": "结尾"
+      },
+      {
+        "type": "p",
+        "text": "聊天 AI 解决的是「问得快」，PAgent 解决的是「你不在时，事情还在推进」。"
+      },
+      {
+        "type": "p",
+        "text": "判断你养没养成，看三件事：你交代背景的次数是不是越来越少；你睡觉时例行活是不是自己干完了；它汇报时给的是结果和证据，还是过程和感想。"
+      },
+      {
+        "type": "p",
+        "text": "看看有没有一台云电脑、一份说明书、一个定时任务、一个哨兵脚本。今晚就能动手。"
+      },
+      {
+        "type": "callout",
+        "title": "配套 Skill 领取",
+        "text": "GitHub 仓库：https://github.com/Wolf3Zjz/personalagent-setup ；百度网盘：https://pan.baidu.com/s/1dLDCAt-BMV6t_23ZDpHmfA?pwd=57en（提取码 57en）；Google Drive：https://drive.google.com/file/d/1QA3sLm04rNx-W_nMD3HqPLjyjObMcD3Z/view?usp=drivesdk 。把附件发给你的 PAgent，说「照这个 skill 帮我搭建」。"
+      },
+      {
+        "type": "signature",
+        "src": "images/visual-kit/05_footer_signature.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "slug": "muse-windows",
+    "section": "tests",
+    "date": "2026-12-16",
+    "title": "Muse 桌面端实测，300 亿 Token 操控你的电脑",
+    "summary": "Mac早就能操控电脑，Windows这次补齐。实测读本地文件、接管Chrome与Notion，300亿Token近似无限额度，限制也摊开讲。",
+    "tags": [
+      "AI 实测",
+      "Muse",
+      "Windows"
+    ],
+    "minutes": 5,
+    "detail": "本地文件 · 操控电脑 · 300 亿 Token",
+    "cover": "images/muse-windows/cover.webp",
+    "blocks": [
+      {
+        "type": "image",
+        "src": "images/muse-windows/cover.webp",
+        "alt": "Muse 桌面端实测封面",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "Mac 早就能操控电脑，Windows 这次补齐。Muse 桌面端 Windows 版上线后我第一时间装上实测了一圈：和网页版一样流畅，基本上就是换壳，唯一要点是能够访问本地电脑上的文件——但就这一个要点，值得更新。"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/official.webp",
+        "alt": "Muse 官方发布图",
+        "caption": ""
+      },
+      {
+        "type": "h2",
+        "text": "01 安装与权限：四步走完"
+      },
+      {
+        "type": "p",
+        "text": "从 Microsoft Store 安装，323.9MB，支持简体中文。首次启动会依次引导四步权限：电脑使用、文件访问、语音输入、开机运行，另有 Ctrl+Alt+空格快速唤起。权限引导完整，跟着点完就行。"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/01-store.webp",
+        "alt": "Microsoft Store 页面",
+        "caption": "Microsoft Store 页面"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/02-info.webp",
+        "alt": "应用信息",
+        "caption": "323.9MB，支持简体中文"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/03-login.webp",
+        "alt": "登录页",
+        "caption": "登录页"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/04-permission.webp",
+        "alt": "电脑使用权限",
+        "caption": "电脑使用权限"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/05-files.webp",
+        "alt": "文件访问权限",
+        "caption": "文件访问权限"
+      },
+      {
+        "type": "h2",
+        "text": "02 界面：换壳，但换得流畅"
+      },
+      {
+        "type": "p",
+        "text": "主界面深浅主题都有，界面、流畅度与网页版一样，没有卡顿，中文正常。实测评价就一句：和页面一样流畅，基本上换壳，目前没有卡顿，和网页版一样的体验。"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/08-main-light-safe.webp",
+        "alt": "主界面浅色",
+        "caption": "主界面浅色"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/09-main-dark-safe.webp",
+        "alt": "主界面深色",
+        "caption": "主界面深色"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/10-bottom-safe.webp",
+        "alt": "主界面底部",
+        "caption": "主界面底部"
+      },
+      {
+        "type": "h2",
+        "text": "03 真增量：读本地文件、上手本地应用"
+      },
+      {
+        "type": "p",
+        "text": "桌面端真正的增量是本地文件加本地应用操控。实测中它直接列出本地目录、查到我科研网格和推力轴承资料，不用再手动传文件；也能用我的登录态打开 Chrome 网页、点按钮、刷新、滚动，打开 Notion 在专属系统里新建子页面、起名、移至垃圾箱并回读确认删除。"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/11-chrome-safe.webp",
+        "alt": "操控 Chrome",
+        "caption": "操控 Chrome（已打码）"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/12-cursor.webp",
+        "alt": "Muse 光标",
+        "caption": "操作时 Muse 光标可见"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/13-notion-system.webp",
+        "alt": "Notion 系统",
+        "caption": "Notion 专属系统"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/14-notion-newpage.webp",
+        "alt": "Notion 新建页面",
+        "caption": "新建页面实测"
+      },
+      {
+        "type": "h2",
+        "text": "04 限制也摊开讲"
+      },
+      {
+        "type": "list",
+        "items": [
+          "被操控软件必须在最前端：Chrome 被压在后面时操作会被拒，切到前台才行，这是 Windows 输入机制。",
+          "你正在用键盘鼠标时，它的输入会被拦，需要你停手它才能继续。",
+          "写删文件会弹批准卡；密码管理器、终端碰不了。",
+          "Windows 版没有实时语音对话，只有麦克风听写转文字；实时语音在 iOS 等端。"
+        ]
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/06-voice.webp",
+        "alt": "语音输入",
+        "caption": "语音听写"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-windows/07-quick.webp",
+        "alt": "快速唤起",
+        "caption": "开机运行与 Ctrl+Alt+空格快速唤起"
+      },
+      {
+        "type": "h2",
+        "text": "05 本体在云端，电脑只是多一双手"
+      },
+      {
+        "type": "p",
+        "text": "要分清：Muse 本体住在云端，电脑关机睡眠，云端记忆、定时任务照常跑；电脑开着，它多一双能摸本地文件和应用的手。不是纯本地 Agent，这正是它和装在电脑里的工具的本质区别。"
+      },
+      {
+        "type": "h2",
+        "text": "06 300 亿 Token：近似无限额度的体感"
+      },
+      {
+        "type": "p",
+        "text": "我账号上有 300 亿 Token 量级的额外额度（邀请好友可得），日常操控和长任务相对这个体量近似无限额度，敢一直干活不用数着用。说清口径：这是个人账号的体感比喻，不是官方无限，也不是所有用户都有。"
+      },
+      {
+        "type": "p",
+        "text": "结论：值得更新。理由不是界面，是本地文件加本地操作——Mac 早就能的，Windows 这次补齐了。"
+      },
+      {
+        "type": "signature",
+        "src": "images/visual-kit/05_footer_signature.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "slug": "lyria-4",
+    "section": "notes",
+    "date": "2026-12-16",
+    "title": "重大更新：AI 写歌能改单轨了，Lyria 4 来了",
+    "summary": "Google 凌晨发布 Lyria 4，最长生成 5 分钟整曲、48kHz。以前改一句歌词整首重抽，现在只改那一段、那一轨，其余保留；还能拿自己的哼唱、鼓点当底往上叠，歌词可跨语言翻译且音色旋律不变。Flow Music",
+    "tags": [
+      "AI 快讯",
+      "Google",
+      "Gemini",
+      "AI 音乐"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/lyria-4/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Google 凌晨发布 Lyria 4，最长生成 5 分钟整曲、48kHz。以前改一句歌词整首重抽，现在只改那一段、那一轨，其余保留；还能拿自己的哼唱、鼓点当底往上叠，歌词可跨语言翻译且音色旋律不变。Flow Music 已上线，Gemini API/AI Studio 可调用，Gemini App 先给 Ultra 订阅用户预览。"
+      },
+      {
+        "type": "image",
+        "src": "images/lyria-4/card1.webp",
+        "alt": "重大更新：AI 写歌能改单轨了，Lyria 4 来了 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/lyria-4/card2.webp",
+        "alt": "重大更新：AI 写歌能改单轨了，Lyria 4 来了 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/lyria-4/card3.webp",
+        "alt": "重大更新：AI 写歌能改单轨了，Lyria 4 来了 快讯卡 3",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "源：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+      }
+    ]
+  },
+  {
+    "slug": "google-flow-agent",
+    "section": "notes",
+    "date": "2026-12-16",
+    "title": "重大更新：一条对话出 60 秒片，Google Flow 智能体重做",
+    "summary": "Google Flow 智能体重做上线：说清需求，它自己排分镜、生成画面旁白配乐、剪辑对齐，最长 60 秒多镜头成片；改标题、换镜头不用推倒重来。桌面网页版 flow.google.com 先给符合条件的 Ultra 订",
+    "tags": [
+      "AI 快讯",
+      "Google",
+      "AI 视频"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/google-flow-agent/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Google Flow 智能体重做上线：说清需求，它自己排分镜、生成画面旁白配乐、剪辑对齐，最长 60 秒多镜头成片；改标题、换镜头不用推倒重来。桌面网页版 flow.google.com 先给符合条件的 Ultra 订阅用户抢先体验，2027 年初扩大开放，导出支持 16:9、9:16、1:1。"
+      },
+      {
+        "type": "image",
+        "src": "images/google-flow-agent/card1.webp",
+        "alt": "重大更新：一条对话出 60 秒片，Google Flow 智能体重做 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/google-flow-agent/card2.webp",
+        "alt": "重大更新：一条对话出 60 秒片，Google Flow 智能体重做 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/google-flow-agent/card3.webp",
+        "alt": "重大更新：一条对话出 60 秒片，Google Flow 智能体重做 快讯卡 3",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "源：https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      }
+    ]
+  },
+  {
+    "slug": "seedance-2-6",
+    "section": "notes",
+    "date": "2026-12-16",
+    "title": "重大更新：Seedance 2.6 来了，3.0 明年初见",
+    "summary": "字节跳动今天在火山引擎 FORCE 原动力大会正式发布新一代视频生成模型 Seedance 2.6。高动态画面、画面美感、长镜头一致性进一步提升，提示词遵循更强，参考素材理解、视频编辑、视频延长都有进步。旗舰版和 Fla",
+    "tags": [
+      "AI 快讯",
+      "字节跳动",
+      "AI 视频"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/seedance-2-6/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "字节跳动今天在火山引擎 FORCE 原动力大会正式发布新一代视频生成模型 Seedance 2.6。高动态画面、画面美感、长镜头一致性进一步提升，提示词遵循更强，参考素材理解、视频编辑、视频延长都有进步。旗舰版和 Flash 版计划本周上线，下一代 Seedance 3.0 明年初见。"
+      },
+      {
+        "type": "image",
+        "src": "images/seedance-2-6/card1.webp",
+        "alt": "重大更新：Seedance 2.6 来了，3.0 明年初见 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/seedance-2-6/card2.webp",
+        "alt": "重大更新：Seedance 2.6 来了，3.0 明年初见 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/seedance-2-6/card3.webp",
+        "alt": "重大更新：Seedance 2.6 来了，3.0 明年初见 快讯卡 3",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "slug": "seed-world",
+    "section": "notes",
+    "date": "2026-12-16",
+    "title": "重大更新：一张图走进去，豆包世界模型来了",
+    "summary": "字节跳动今天发布豆包首个世界模型 Seed-World 1.0 Preview：单图构建可交互场景，键鼠移动、拖拽物体、对话指令改场景，世界还有记忆。目前预览版邀测中，尚未向所有开发者全面开放。",
+    "tags": [
+      "AI 快讯",
+      "字节跳动",
+      "世界模型"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/seed-world/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "字节跳动今天发布豆包首个世界模型 Seed-World 1.0 Preview：单图构建可交互场景，键鼠移动、拖拽物体、对话指令改场景，世界还有记忆。目前预览版邀测中，尚未向所有开发者全面开放。"
+      },
+      {
+        "type": "image",
+        "src": "images/seed-world/card1.webp",
+        "alt": "重大更新：一张图走进去，豆包世界模型来了 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/seed-world/card2.webp",
+        "alt": "重大更新：一张图走进去，豆包世界模型来了 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/seed-world/card3.webp",
+        "alt": "重大更新：一张图走进去，豆包世界模型来了 快讯卡 3",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "slug": "google-workspace-mcp",
+    "section": "notes",
+    "date": "2026-12-16",
+    "title": "重大更新：谷歌收紧AI读邮箱云盘，2027年2月起必须走官方MCP",
+    "summary": "第三方AI智能体访问Gmail、Drive等Workspace，规矩变了。",
+    "tags": [
+      "AI 快讯",
+      "Google",
+      "MCP"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/google-workspace-mcp/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "第三方AI智能体访问Gmail、Drive等Workspace，规矩变了。"
+      },
+      {
+        "type": "p",
+        "text": "2027年2月1日起，必须走谷歌官方MCP服务器，或官方命令行gwscli。直连REST API的外部AI，不论什么档位，都限Standard配额。"
+      },
+      {
+        "type": "p",
+        "text": "Standard免费：每项目、每产品、每天5000次请求。2027年4月1日起，Scaled档开始收费。"
+      },
+      {
+        "type": "p",
+        "text": "内部智能体不受此限。用AI管邮箱云盘的，现在就该切官方MCP，别等2月被限额。"
+      },
+      {
+        "type": "image",
+        "src": "images/google-workspace-mcp/card1.webp",
+        "alt": "重大更新：谷歌收紧AI读邮箱云盘，2027年2月起必须走官方MCP 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/google-workspace-mcp/card2.webp",
+        "alt": "重大更新：谷歌收紧AI读邮箱云盘，2027年2月起必须走官方MCP 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/google-workspace-mcp/card3.webp",
+        "alt": "重大更新：谷歌收紧AI读邮箱云盘，2027年2月起必须走官方MCP 快讯卡 3",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "来源：Google官方release notes"
+      }
+    ]
+  },
+  {
+    "slug": "muse-invite-limit",
+    "section": "notes",
+    "date": "2026-12-16",
+    "title": "重大更新：Muse新号邀请只剩3人？300亿额度变30亿",
+    "summary": "社区实测：12月15日后新注册的 Muse 账号，邀请上限疑从30人降到3人。",
+    "tags": [
+      "AI 快讯",
+      "Muse",
+      "额度"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/muse-invite-limit/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "社区实测：12月15日后新注册的 Muse 账号，邀请上限疑从30人降到3人。"
+      },
+      {
+        "type": "p",
+        "text": "以前邀30人、每人10亿、封顶300亿。现在新号邀3人、封顶30亿。"
+      },
+      {
+        "type": "p",
+        "text": "注册后48小时内兑换的规则没变，老号暂未受影响。有老号的尽快拉满、珍惜老号；还没注册的先存邀请码，注册后48小时内兑换。"
+      },
+      {
+        "type": "p",
+        "text": "官方暂未公告，等官方确认，别付费买码。"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-invite-limit/card1.webp",
+        "alt": "重大更新：Muse新号邀请只剩3人？300亿额度变30亿 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/muse-invite-limit/card2.webp",
+        "alt": "重大更新：Muse新号邀请只剩3人？300亿额度变30亿 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/muse-invite-limit/card3.webp",
+        "alt": "重大更新：Muse新号邀请只剩3人？300亿额度变30亿 快讯卡 3",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "来源：LINUX DO社区实测，未官宣"
+      }
+    ]
+  },
+  {
+    "slug": "gemini-titanium",
+    "section": "notes",
+    "date": "2026-12-17",
+    "title": "重大更新：Gemini Titanium查出140个漏洞，普通人用不了",
+    "summary": "谷歌发布前沿网络安全模型 Gemini Titanium。Chrome 团队实测，在 Chromium 里查出 140 个未知漏洞；5 组研究者 48 小时发现 100+ 零日。",
+    "tags": [
+      "AI 快讯",
+      "Google",
+      "Gemini",
+      "网络安全"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/gemini-titanium/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "谷歌发布前沿网络安全模型 Gemini Titanium。Chrome 团队实测，在 Chromium 里查出 140 个未知漏洞；5 组研究者 48 小时发现 100+ 零日。"
+      },
+      {
+        "type": "p",
+        "text": "但普通人不能直接用，仅限 Fairwind Beacon 审查伙伴。API 定价 $6 / $30 每百万输入 / 输出 Token。"
+      },
+      {
+        "type": "image",
+        "src": "images/gemini-titanium/card1.webp",
+        "alt": "重大更新：Gemini Titanium查出140个漏洞，普通人用不了 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/gemini-titanium/card2.webp",
+        "alt": "重大更新：Gemini Titanium查出140个漏洞，普通人用不了 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/gemini-titanium/card3.webp",
+        "alt": "重大更新：Gemini Titanium查出140个漏洞，普通人用不了 快讯卡 3",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "slug": "gemini-live-duplex",
+    "section": "notes",
+    "date": "2026-12-17",
+    "title": "重大更新：AI 能边看边听边插话了，Gemini 全双工来了",
+    "summary": "Google 凌晨发布 Gemini Live 1 和 Gemini Live Duplex 1。以前跟 AI 语音聊天像用对讲机，得轮流说话；Duplex 1 是 Google 首个全双工模型，能同时看、听、说，开着摄",
+    "tags": [
+      "AI 快讯",
+      "Google",
+      "Gemini",
+      "AI 语音"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/gemini-live-duplex/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Google 凌晨发布 Gemini Live 1 和 Gemini Live Duplex 1。以前跟 AI 语音聊天像用对讲机，得轮流说话；Duplex 1 是 Google 首个全双工模型，能同时看、听、说，开着摄像头或共享屏幕边聊边看，你说到一半它就能插话纠错。Live 1 主打生产级语音智能体，70+ 种语言、2000+ 种声音，任务完成率从 79.2% 涨到 88.0%。语音对话榜 Duplex 1 空降第一、Live 1 第三，距上一代只隔 14 天。两个模型今天都能在 Google AI Studio 试，Live 1 还进了 Gemini App 手机端。"
+      },
+      {
+        "type": "image",
+        "src": "images/gemini-live-duplex/card1.webp",
+        "alt": "重大更新：AI 能边看边听边插话了，Gemini 全双工来了 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/gemini-live-duplex/card2.webp",
+        "alt": "重大更新：AI 能边看边听边插话了，Gemini 全双工来了 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/gemini-live-duplex/card3.webp",
+        "alt": "重大更新：AI 能边看边听边插话了，Gemini 全双工来了 快讯卡 3",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "源：https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+      }
+    ]
+  },
+  {
+    "slug": "muse-video-2-image-2",
+    "section": "notes",
+    "date": "2026-12-17",
+    "title": "重大更新：Muse 一口气出 30 秒带声视频，Image 2 同步来",
+    "summary": "Meta 凌晨发布 Muse Video 2 和 Muse Image 2。Video 2 单条最长 30 秒、声音画面同步生成，一句话能拼多场景故事，还能顺着已有片段的动作、光线和声音往后延长；Image 2 主打写实",
+    "tags": [
+      "AI 快讯",
+      "Meta",
+      "Muse",
+      "AI 视频"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/muse-video-2-image-2/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Meta 凌晨发布 Muse Video 2 和 Muse Image 2。Video 2 单条最长 30 秒、声音画面同步生成，一句话能拼多场景故事，还能顺着已有片段的动作、光线和声音往后延长；Image 2 主打写实感和多轮编辑，给参考图定主体风格构图，改哪儿说哪儿。生成内容带 Content Seal 隐形水印。两个模型已在 Muse、Meta AI 陆续上线，也进 Instagram、Edits、WhatsApp；开发者走 Meta Model API，视频 0.08 美元/秒、图片 0.01 美元/张。"
+      },
+      {
+        "type": "image",
+        "src": "images/muse-video-2-image-2/card1.webp",
+        "alt": "重大更新：Muse 一口气出 30 秒带声视频，Image 2 同步来 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/muse-video-2-image-2/card2.webp",
+        "alt": "重大更新：Muse 一口气出 30 秒带声视频，Image 2 同步来 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/muse-video-2-image-2/card3.webp",
+        "alt": "重大更新：Muse 一口气出 30 秒带声视频，Image 2 同步来 快讯卡 3",
+        "caption": ""
+      },
+      {
+        "type": "p",
+        "text": "源：https://research.meta.ai/blog/muse-video2-and-image2"
+      }
+    ]
+  },
+  {
+    "slug": "google-ftc-1b",
+    "section": "notes",
+    "date": "2026-12-17",
+    "title": "谷歌被罚10亿美元，学校能选无 AI 版搜索了",
+    "summary": "谷歌与美国 FTC 达成和解：13岁以下默认开启 Gemini、没先拿到家长同意，支付10亿美元罚金，创儿童隐私法纪录。",
+    "tags": [
+      "AI 快讯",
+      "Google",
+      "Gemini",
+      "儿童隐私"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/google-ftc-1b/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "谷歌与美国 FTC 达成和解：13岁以下默认开启 Gemini、没先拿到家长同意，支付10亿美元罚金，创儿童隐私法纪录。"
+      },
+      {
+        "type": "p",
+        "text": "接下来学校可选无 AI 版搜索（没有 AI Overviews、AI Mode、Lens），家长也能通过 Family Link 关闭。未来数月全球 K-12 学校管理员后台可选，普通用户搜索不变。和解令还待法官批准生效。"
+      },
+      {
+        "type": "image",
+        "src": "images/google-ftc-1b/card1.webp",
+        "alt": "谷歌被罚10亿美元，学校能选无 AI 版搜索了 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/google-ftc-1b/card2.webp",
+        "alt": "谷歌被罚10亿美元，学校能选无 AI 版搜索了 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/google-ftc-1b/card3.webp",
+        "alt": "谷歌被罚10亿美元，学校能选无 AI 版搜索了 快讯卡 3",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "slug": "hermes-mobile",
+    "section": "notes",
+    "date": "2026-12-17",
+    "title": "Hermes Mobile 上线了，手机能管你的 agent 了",
+    "summary": "Nous Research 12月16日正式发布 Hermes Mobile，iOS 和安卓都能下载，不再是内测。",
+    "tags": [
+      "AI 快讯",
+      "Hermes",
+      "AI Agent"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/hermes-mobile/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Nous Research 12月16日正式发布 Hermes Mobile，iOS 和安卓都能下载，不再是内测。"
+      },
+      {
+        "type": "p",
+        "text": "手机就是遥控器：连 Hermes Cloud、家里电脑或服务器，聊天、定时任务、审批都在手机上处理，模型还能自由切换。App 免费下载（iPhone 要 iOS 26），连自己部署的 Hermes 免费；用 Hermes Cloud 要付费订阅或买额度。"
+      },
+      {
+        "type": "p",
+        "text": "App Store / Google Play 搜 Hermes Agent，认准 Nous Research，别下错同名应用。"
+      },
+      {
+        "type": "image",
+        "src": "images/hermes-mobile/card1.webp",
+        "alt": "Hermes Mobile 上线了，手机能管你的 agent 了 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/hermes-mobile/card2.webp",
+        "alt": "Hermes Mobile 上线了，手机能管你的 agent 了 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/hermes-mobile/card3.webp",
+        "alt": "Hermes Mobile 上线了，手机能管你的 agent 了 快讯卡 3",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "slug": "hy-image-3-5",
+    "section": "notes",
+    "date": "2026-12-17",
+    "title": "重大更新：AI生图能直出透明底了，混元Hy Image 3.5来了",
+    "summary": "12月17日上午，腾讯混元正式发布 Hy Image 3.5。做贴纸、图标、海报最烦的抠图那一步，这次模型直接替你干了：原生直出带透明通道的 PNG，还能高精度抠图拆图层；改图直接在图上画框涂抹，不用反复用文字描述位置；",
+    "tags": [
+      "AI 快讯",
+      "腾讯混元",
+      "AI 生图"
+    ],
+    "minutes": 1,
+    "detail": "AI 快讯",
+    "cover": "images/hy-image-3-5/card1.webp",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "12月17日上午，腾讯混元正式发布 Hy Image 3.5。做贴纸、图标、海报最烦的抠图那一步，这次模型直接替你干了：原生直出带透明通道的 PNG，还能高精度抠图拆图层；改图直接在图上画框涂抹，不用反复用文字描述位置；一次能出一整套风格统一的组图。"
+      },
+      {
+        "type": "p",
+        "text": "最高 2K、单次最多 5 张参考图，支持 10+ 种语言。已上线腾讯元宝、ima、WorkBuddy、腾讯妙思、Miora，开发者走腾讯云 TokenHub API，2K 图 0.20 元/张。"
+      },
+      {
+        "type": "image",
+        "src": "images/hy-image-3-5/card1.webp",
+        "alt": "重大更新：AI生图能直出透明底了，混元Hy Image 3.5来了 快讯卡 1",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/hy-image-3-5/card2.webp",
+        "alt": "重大更新：AI生图能直出透明底了，混元Hy Image 3.5来了 快讯卡 2",
+        "caption": ""
+      },
+      {
+        "type": "image",
+        "src": "images/hy-image-3-5/card3.webp",
+        "alt": "重大更新：AI生图能直出透明底了，混元Hy Image 3.5来了 快讯卡 3",
+        "caption": ""
+      }
+    ]
+  }
+
 ]
 
 export const posts = entries.map(entry => {

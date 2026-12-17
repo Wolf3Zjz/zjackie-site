@@ -108,6 +108,7 @@ export function Article({ post }: { post: Post }) {
       <nav className="crumbs" aria-label="面包屑">
         <a href="#/">ZJackie</a> / <a href={sectionPath(post.section)}>{post.section.name}</a>
       </nav>
+      {post.cover && <img className="article-cover" src={import.meta.env.BASE_URL + post.cover} alt="" />}
       <h1>{post.title}</h1>
       <div className="meta">
         <time dateTime={post.date}>{post.date}</time> · {post.minutes} 分钟{post.sample ? ' · 示例占位内容' : ''}
