@@ -133,7 +133,8 @@ export function Article({ post }: { post: Post }) {
       <Tags tags={post.tags} />
       <Contents post={post} />
       <div className="prose">
-        <p>{post.summary}</p>
+        {/* 快讯的 summary 是正文首段的截取，详情页只渲染正文，避免重复段落 */}
+        {!brief && <p>{post.summary}</p>}
         {brief
           ? <>{blocks.filter(b => b.type !== 'image').map((block, i) => <ArticleBlock key={i} index={i} block={block} />)}<BriefCards blocks={blocks} /></>
           : blocks.map((block, i) => <ArticleBlock key={i} index={i} block={block} />)}
