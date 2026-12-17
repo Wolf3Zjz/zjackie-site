@@ -93,6 +93,42 @@ function Index() {
   )
 }
 
+// 首页封面：取封面左右边缘平均色，两侧按边缘色渐变填充（不用模糊图）
+function EntryCover({ href, cover }: { href: string, cover: string }) {
+  const [edges, setEdges] = useState<[string, string] | null>(null)
+  const sample = (img: HTMLImageElement) => {
+    try {
+      const w = img.naturalWidth, h = img.naturalHeight
+      if (!w || !h) return
+      const strip = Math.max(2, Math.round(w * 0.01))
+      const canvas = document.createElement('canvas')
+      canvas.width = strip * 2
+      canvas.height = 64
+      const ctx = canvas.getContext('2d', { willReadFrequently: true })
+      if (!ctx) return
+      ctx.drawImage(img, 0, 0, strip, h, 0, 0, strip, 64)
+      ctx.drawImage(img, w - strip, 0, strip, h, strip, 0, strip, 64)
+      const data = ctx.getImageData(0, 0, strip * 2, 64).data
+      const avg = (x0: number) => {
+        let r = 0, g = 0, b = 0, n = 0
+        for (let y = 0; y < 64; y++) for (let x = x0; x < x0 + strip; x++) {
+          const i = (y * strip * 2 + x) * 4
+          r += data[i]; g += data[i + 1]; b += data[i + 2]; n++
+        }
+        return `rgb(${Math.round(r / n)} ${Math.round(g / n)} ${Math.round(b / n)})`
+      }
+      setEdges([avg(0), avg(strip)])
+    } catch { /* 取色失败就用默认底色 */ }
+  }
+  return (
+    <a className="entry-cover" href={href} tabIndex={-1} aria-hidden="true"
+      style={edges ? { '--cover-left': edges[0], '--cover-right': edges[1] } as CSSProperties : undefined}>
+      <img src={import.meta.env.BASE_URL + cover} alt="" loading="lazy"
+        onLoad={e => sample(e.currentTarget)} />
+    </a>
+  )
+}
+
 function RiverItem({ post }: { post: Post }) {
   const { section, title, href, date, summary, detail } = post
   const review = section.format === 'review'
@@ -124,12 +160,7 @@ function RiverItem({ post }: { post: Post }) {
           </div>
         ) : (
           <>
-            {post.cover && (
-              <a className="entry-cover" href={href} tabIndex={-1} aria-hidden="true"
-                style={{ '--cover': `url(${import.meta.env.BASE_URL + post.cover})` } as CSSProperties}>
-                <img src={import.meta.env.BASE_URL + post.cover} alt="" loading="lazy" />
-              </a>
-            )}
+            {post.cover && <EntryCover href={href} cover={post.cover} />}
             <a className="entry-link" href={href}>
               <span className="badge">{section.name}</span>
               <h3>{title}</h3>

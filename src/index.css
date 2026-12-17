@@ -441,22 +441,24 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 .prose img.signature { display: block; width: min(260px, 60%); height: auto; margin: 2em auto 0; }
 .inline-code { font-family: ui-monospace, monospace; font-size: .92em; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; overflow-wrap: anywhere; }
 
-/* 首页封面卡：满卡片宽度，封面按原比例完整显示，同图模糊背景补齐两侧不留白边 */
+/* 首页封面卡：与下方文字区等宽对齐，封面按原比例完整显示，
+   两侧按封面左右边缘色渐变填充（边缘色由 EntryCover 取样注入） */
 .entry { overflow: hidden; }
 .entry-cover {
-  position: relative; isolation: isolate; overflow: hidden;
-  display: block; margin: -8px calc(-1 * var(--inset)) 12px;
-  height: clamp(120px, 26vw, 220px); background: var(--surface);
-}
-.entry-cover::before {
-  content: ""; position: absolute; inset: -24px; z-index: -1;
-  background: var(--cover) center / cover no-repeat;
-  filter: blur(18px) saturate(1.15); transform: scale(1.08);
+  position: relative; overflow: hidden;
+  display: block; margin: 0 0 12px; border-radius: 12px;
+  height: clamp(120px, 26vw, 220px);
+  background: linear-gradient(90deg,
+    color-mix(in srgb, var(--cover-left, var(--surface)) 68%, black) 0%,
+    var(--cover-left, var(--surface)) 24%,
+    var(--cover-right, var(--surface)) 76%,
+    color-mix(in srgb, var(--cover-right, var(--surface)) 82%, white) 100%);
 }
 .entry-cover img {
   display: block; width: 100%; height: 100%;
   object-fit: contain; object-position: center;
-  filter: drop-shadow(0 6px 18px rgb(34 48 58 / .22));
+  /* 封面左右边缘淡入渐变底色，接缝不硬切 */
+  mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent);
 }
 /* 快讯小卡：三图扇形叠加在右侧，板块不放大 */
 [data-format="brief"] .entry { padding-block: 10px; }
