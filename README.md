@@ -23,3 +23,9 @@ npm run build
 
 ## 部署
 GitHub Pages（计划）；主域名 zjackie.com 待购，绑域名后改 Pages 自定义域名。
+
+## 实时资讯看板（Grok 摘要）
+- 页面 `#/news`，数据 `public/news.json`，首页有最新一条资讯条。
+- 哨兵核实命中后一条命令上贴：`node scripts/news-board.mjs --title "标题" --url "链接" --source "来源" --text "原文摘录" --push`
+  脚本去重、调 Grok API（xAI `api.x.ai/v1/chat/completions`，模型 `XAI_MODEL` 可配）生成中文摘要、写数据并推送，GitHub Pages 自动部署。
+- 密钥只从环境变量 `XAI_API_KEY` 或本机安全配置 `~/.config/xai/api-key`（0600）读取，绝不进代码与仓库；无密钥时退回编辑摘要并如实标注。

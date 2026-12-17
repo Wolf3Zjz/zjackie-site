@@ -5,6 +5,7 @@ import { Flow } from './Flow'
 import { posts, tagsOf, byDate, type Post } from '@/content/posts'
 import { sections, sectionPath, type Section } from '@/content/sections'
 import { COVER_EDGES } from '@/content/coverEdges'
+import { NewsStrip } from './NewsBoard'
 
 function Hero() {
   const [expanded, setExpanded] = useState(false)
@@ -210,6 +211,7 @@ export function Home() {
   return (
     <>
       <Hero />
+      <NewsStrip />
       <Shortcuts />
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_236px]">
         <River items={posts} />

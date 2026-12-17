@@ -11,5 +11,6 @@ export type Section = typeof sections[number]
 export const sectionPath = (section: Section) => '#/section/' + section.id
 export const navigation = [
   { value: '#/', label: '全部' },
+  { value: '#/news', label: '资讯' },
   ...sections.map(section => ({ value: sectionPath(section), label: section.name })),
 ]
