@@ -12,20 +12,56 @@ export type NewsItem = {
   summaryBy: string
 }
 
-function useNews() {
-  const [items, setItems] = useState<NewsItem[] | null>(null)
-  const [failed, setFailed] = useState(false)
+// 实时更新：全站共用一个轮询器，每 60 秒带时间戳绕 CDN 缓存拉一次 news.json，
+// 内容没变不触发重渲染（不打扰阅读/滚动动画），有新条目右栏与横条自动更新，
+// 无需刷新页面。切回标签页时立即补拉一次。
+const NEWS_POLL_MS = 60 * 1000
+type NewsState = { items: NewsItem[] | null; failed: boolean }
+let newsState: NewsState = { items: null, failed: false }
+let newsSignature = ''
+const newsListeners = new Set<() => void>()
+let newsTimer: number | undefined
+
+function loadNews() {
+  fetch(import.meta.env.BASE_URL + 'news.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(r => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((data: NewsItem[]) => {
+      const signature = JSON.stringify(data)
+      if (signature === newsSignature && !newsState.failed) return
+      newsSignature = signature
+      newsState = { items: data, failed: false }
+      newsListeners.forEach(fn => fn())
+    })
+    .catch(() => {
+      if (newsState.items || newsState.failed) return
+      newsState = { items: null, failed: true }
+      newsListeners.forEach(fn => fn())
+    })
+}
+
+function useNews(): NewsState {
+  const [, force] = useState(0)
   useEffect(() => {
-    let alive = true
-    const load = () => fetch(import.meta.env.BASE_URL + 'news.json?t=' + Date.now())
-      .then(r => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-      .then((data: NewsItem[]) => { if (alive) { setItems(data); setFailed(false) } })
-      .catch(() => { if (alive) setFailed(true) })
-    load()
-    const timer = window.setInterval(load, 5 * 60 * 1000)
-    return () => { alive = false; window.clearInterval(timer) }
+    const listener = () => force(n => n + 1)
+    newsListeners.add(listener)
+    if (newsListeners.size === 1) {
+      loadNews()
+      newsTimer = window.setInterval(loadNews, NEWS_POLL_MS)
+      document.addEventListener('visibilitychange', onVisible)
+    }
+    return () => {
+      newsListeners.delete(listener)
+      if (newsListeners.size === 0) {
+        window.clearInterval(newsTimer)
+        document.removeEventListener('visibilitychange', onVisible)
+      }
+    }
   }, [])
-  return { items, failed }
+  return newsState
+}
+
+function onVisible() {
+  if (document.visibilityState === 'visible') loadNews()
 }
 
 function stamp(iso: string) {
@@ -125,7 +161,7 @@ export function NewsStrip() {
 }
 
 // 首页右栏资讯板：位于热门标签/年份下方，压缩布局不挤正文。
-// 显示最近三天全部条目（不设条数上限），超期自动下架，列表内部可滚动，5 分钟自动刷新。
+// 显示最近三天全部条目（不设条数上限），超期自动下架，列表内部可滚动，每 60 秒自动更新。
 export function NewsRail() {
   const { items, failed } = useNews()
   const cutoff = Date.now() - 3 * 24 * 60 * 60 * 1000
@@ -180,8 +216,8 @@ export function NewsRail() {
             </li>
           ))}
         </ol>
-        {items && recent.length === 0 && <p className="muted">最近三天暂无重要资讯。</p>}
-        <p className="news-rail-foot">只登记重要资讯 · 摘要由 Grok 生成</p>
+        {items && recent.length === 0 && <p className="muted">最近三天暂无资讯。</p>}
+        <p className="news-rail-foot">赛琳娜哨兵登记 · 摘要由 Grok 生成</p>
       </div>
     </aside>
     </>
