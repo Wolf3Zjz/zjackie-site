@@ -65,18 +65,56 @@ export function NewsBoard() {
 
 export function NewsStrip() {
   const { items } = useNews()
-  const latest = items?.[0]
-  if (!latest) return null
+  const list = (items ?? []).slice(0, 6)
+  const [index, setIndex] = useState(0)
+  const [paused, setPaused] = useState(false)
+  // 内容滚动轮播：多条资讯逐条上滚轮换，悬停/聚焦暂停方便点，
+  // 尊重 prefers-reduced-motion（不自动滚动，只显示最新一条）
+  useEffect(() => {
+    if (list.length < 2 || paused) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const timer = window.setInterval(() => setIndex(i => (i + 1) % list.length), 4000)
+    return () => window.clearInterval(timer)
+  }, [list.length, paused])
+  if (list.length === 0) return null
+  const current = list[index % list.length]
   return (
     // 同资讯卡：直接复刻 Hero「浏览最新实测」GlassButton 宿主（tinted + bg-primary
     // text-primary-foreground + GlassLayer pull，restHeight=48 绝对像素），
     // 颜色、质感、悬停/按压/拖拽动效、日夜模式与按钮完全一致。
-    <a data-glass-host="" className="news-strip bg-primary text-primary-foreground" href="#/news">
+    <a
+      data-glass-host=""
+      className="news-strip bg-primary text-primary-foreground"
+      href="#/news"
+      aria-label={`实时资讯：${current.title}`}
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}
+    >
       <GlassLayer material="tinted" pull restHeight={48} />
       <Radio size={16} />
       <span className="news-strip-label">实时资讯</span>
-      <span className="news-strip-title">{latest.title}</span>
-      <time dateTime={latest.publishedAt}>{stamp(latest.publishedAt)}</time>
+      <span className="news-strip-viewport" aria-hidden="true">
+        <span
+          className="news-strip-track"
+          style={{ transform: `translateY(-${(index % list.length) * 1.5}em)` }}
+        >
+          {list.map(item => (
+            <span key={item.id} className="news-strip-row">
+              <span className="news-strip-title">{item.title}</span>
+              <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
+            </span>
+          ))}
+        </span>
+      </span>
+      {list.length > 1 && (
+        <span className="news-strip-dots" aria-hidden="true">
+          {list.map((item, i) => (
+            <span key={item.id} className={i === index % list.length ? 'is-active' : ''} />
+          ))}
+        </span>
+      )}
     </a>
   )
 }
