@@ -611,7 +611,8 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   /* 质感与动效全部来自 GlassLayer tinted 引擎（同「浏览最新实测」按钮），
      这里只留卡片尺寸：圆角、内边距。背景色由 bg-primary 提供，引擎读取后绘制。 */
   position: relative;
-  border-radius: 28px; padding: 16px 18px 12px;
+  /* 圆角与按钮一致：h-12 胶囊的半径 24px 绝对值，不随卡片放大 */
+  border-radius: 24px; padding: 16px 18px 12px;
 }
 .news-rail-card h2, .news-rail-card .news-rail-list a { color: inherit; }
 .news-rail-card .news-rail-head a { color: inherit; opacity: .85; }
@@ -619,7 +620,8 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 .news-rail-card .news-rail-meta, .news-rail-card .news-rail-foot,
 .news-rail-card .muted { color: inherit; opacity: .78; }
 .news-rail-card .news-rail-list li { border-bottom-color: color-mix(in srgb, currentColor 18%, transparent); }
-.news-rail-card .news-rail-list a:hover { opacity: .85; }
+/* hover 保持卡面文字色（日间白/夜间深字），不用链接 hover 色——它与深蓝卡底同色会看不清 */
+.news-rail-card .news-rail-list a:hover { color: inherit; opacity: .85; }
 .news-rail-card .news-rail-live { background: currentColor; }
 .news-rail-head { display: flex; align-items: center; gap: 8px; }
 .news-rail-head h2 { font-size: .95rem; margin: 0; min-height: 0; padding: 0; border: 0; }

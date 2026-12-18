@@ -850,7 +850,10 @@ export function GlassLayer({
         const p = clamp(press.x, -0.12, 1.15)
         const s = Math.max(0.5, scale.x)
         const k = lerp(1, Math.min(PRESS_SCALE, maxScale()), p) / s
-        const grow = (h * HOVER_GROW) / s
+        // Swell grows by the rest height's share, not the host's: glass shaded as a
+        // 48px button (restHeight) also swells by a button's absolute px, however
+        // tall the host card is. Without restHeight this is the host's own height.
+        const grow = ((tuneRef.current.restHeight ?? h) * HOVER_GROW) / s
         const row = buds.length > 0
         const t = hasDroplet ? clamp(drop.x, 0, row ? 1.2 : 1.06) : 0
         const pull = row ? budPull * t : h * (1 + DROPLET_GAP) * t

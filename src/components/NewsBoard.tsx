@@ -112,9 +112,11 @@ export function NewsRail() {
     <div ref={sentinelRef} className="news-rail-sentinel" aria-hidden="true" />
     <aside className={`news-rail${snapping ? ' news-rail-snap' : ''}`} aria-label="实时资讯">
       {/* 直接复刻 Hero「浏览最新实测」GlassButton 的宿主代码：material="tinted" + bg-primary
-          text-primary-foreground + GlassLayer pull，质感与悬停/按压/拖拽动效走同一引擎 */}
+          text-primary-foreground + GlassLayer pull，质感与悬停/按压/拖拽动效走同一引擎。
+          restHeight=48 是按钮的绝对高度（h-12）：边缘厚度、高光、阴影、swell 幅度
+          都按按钮的绝对像素绘制，不随卡片尺寸按比例放大（否则边会厚得不适）。 */}
       <div data-glass-host="" className="news-rail-card bg-primary text-primary-foreground">
-        <GlassLayer material="tinted" pull />
+        <GlassLayer material="tinted" pull restHeight={48} />
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>
