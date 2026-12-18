@@ -248,7 +248,7 @@ body:has(.reading) .backdrop { height: 104px; }
   height: 1px;
   background: color-mix(in srgb, var(--line) 60%, transparent);
 }
-[data-format="review"] .entry, [data-format="brief"] .entry {
+.entry {
   background: var(--river-surface);
   --feedback: color-mix(in srgb, var(--river-surface) 60%, var(--tag));
 }
