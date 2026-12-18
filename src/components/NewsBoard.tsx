@@ -85,7 +85,8 @@ export function NewsRail() {
   const recent = (items ?? []).filter(item => new Date(item.publishedAt).getTime() >= cutoff).slice(0, 6)
   return (
     <aside className="news-rail" aria-label="实时资讯">
-      <GlassCard live className="news-rail-card">
+      {/* 复刻页眉液态玻璃胶囊（GlassButtonGroup tint=0.42）：同 tint、同 hover swell 动效 */}
+      <GlassCard live swell tint={0.42} className="news-rail-card">
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>
