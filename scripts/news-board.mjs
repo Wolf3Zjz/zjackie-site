@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // 哨兵消息上贴：核实后的资讯一条命令进看板。
 // 用法: node scripts/news-board.mjs --title "标题" --url "https://..." --source "Bloomberg" [--text "原文摘录"] [--summary "现成摘要"] [--push]
-// 看板只登记重要资讯：必须显式 --important，且标题/摘录命中传闻或小更新词直接拒绝。
-// 数量限制：每天最多新增 3 条，本脚本强制；右栏显示最近三天全部、横条只滚当天（UI 过滤）。
+// 资讯口径（2026-12-18 正正拍板）：资讯与快讯不同，快讯需筛选、资讯不用——赛琳娜发一条登记一条，
+// 不设重要门槛、不设每天条数上限；右栏显示最近三天全部、横条只滚当天（UI 过滤）。
 // 摘要调 Grok API（xAI），经 custom.xai 连接器 helper，密钥只在注册连接里，绝不落代码/仓库。
 // 调用失败时退回 --summary 或标题本身，summaryBy 如实标注，绝不冒充 Grok 生成。
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
@@ -24,16 +24,6 @@ for (let i = 2; i < process.argv.length; i++) {
 if (!args.refresh && (!args.title || !args.url)) {
   console.error('需要 --title 和 --url（或 --refresh 只刷新现有条目摘要）')
   process.exit(2)
-}
-
-const MINOR_OR_RUMOR = /传闻|据传|网传|未经证实|未官宣|小更新|例行更新|版本更新|bug ?修复|修复了|优化了|界面调整/i
-if (!args.refresh && !args.important) {
-  console.error('拒绝上贴：看板只登记重要资讯，确认重要后加 --important')
-  process.exit(3)
-}
-if (!args.refresh && MINOR_OR_RUMOR.test(args.title + ' ' + (args.text || ''))) {
-  console.error('拒绝上贴：疑似小更新或传闻，不进看板')
-  process.exit(3)
 }
 
 function grokSummary(title, source, text) {
@@ -73,12 +63,6 @@ if (board.some(item => item.url === args.url)) {
   process.exit(0)
 }
 
-const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' })
-const addedToday = board.filter(item => (item.publishedAt || '').slice(0, 10) === today).length
-if (addedToday >= 3) {
-  console.error(`拒绝上贴：今天已新增 ${addedToday} 条，看板每天最多新增 3 条重要资讯`)
-  process.exit(3)
-}
 
 let summary = args.summary || ''
 let summaryBy = '编辑'
