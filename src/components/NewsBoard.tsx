@@ -169,43 +169,73 @@ export function NewsRail() {
   // sticky 吸附瞬间：哨兵越过 sticky 顶线（96px）即吸附，触发与悬停完全相同的
   // swell 膨胀（GlassLayer 的 nod：同弹簧、同幅度、同时长，无压扁回弹）
   const sentinelRef = useRef<HTMLDivElement>(null)
+  const cardRef = useRef<HTMLDivElement>(null)
   const listRef = useRef<HTMLOListElement>(null)
   const [nod, setNod] = useState(0)
-  // 滚轮接力：列表还能滚时只滚列表（吞掉超出余量，动量不串扰页面），
-  // 到尽头后短暂锁定期防同一手势的惯性溢出，之后滚轮自然接力页面
+  // 滚动完全分开（正正定版）：光标在资讯卡上时滚轮只滚资讯列表，
+  // 滚到尽头也不接力网页；网页滚动靠光标移出卡片。触摸/触控板
+  // 动量链由 CSS overscroll-behavior: contain 隔断。
+  useEffect(() => {
+    const card = cardRef.current
+    const el = listRef.current
+    if (!card || !el) return
+    const onWheel = (e: WheelEvent) => {
+      if (e.ctrlKey || e.deltaY === 0) return // Ctrl+滚轮缩放不拦
+      if (el.scrollHeight - el.clientHeight <= 0) return // 列表不可滚时不截获
+      e.preventDefault()
+      const dy =
+        e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * el.clientHeight : e.deltaY
+      el.scrollTop += dy // 浏览器自动钳制到 [0, max]，超出余量直接吞掉
+    }
+    card.addEventListener('wheel', onWheel, { passive: false })
+    return () => card.removeEventListener('wheel', onWheel)
+  }, [])
+  // 自定义短胶囊滚动条：原生 thumb 长度由可见比例决定、居中绘制的短胶囊
+  // 行程走不满轨道（正正指出）。改自绘：44px 胶囊 top 按滚动进度映射到
+  // 整个轨道行程（顶到底），可拖拽、点轨道跳转；原生滚动条隐藏。
+  const THUMB_H = 44
+  const [thumb, setThumb] = useState<{ top: number; show: boolean }>({ top: 0, show: false })
   useEffect(() => {
     const el = listRef.current
     if (!el) return
-    let lockUntil = 0
-    let lockStart = 0
-    let lockDir = 0
-    const onWheel = (e: WheelEvent) => {
-      if (e.ctrlKey || e.deltaY === 0) return
+    const update = () => {
       const max = el.scrollHeight - el.clientHeight
-      if (max <= 0) return
-      const dy =
-        e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * el.clientHeight : e.deltaY
-      const dir = Math.sign(dy)
-      const atEnd = dir > 0 ? el.scrollTop >= max - 1 : el.scrollTop <= 0
-      if (atEnd) {
-        if (dir === lockDir && performance.now() < lockUntil) {
-          e.preventDefault()
-          // 惯性事件续期，但总锁定期封顶 600ms，之后必接力页面
-          lockUntil = Math.min(performance.now() + 200, lockStart + 600)
-        }
-        return // 尽头且不在锁定期：不截获，接力页面滚动
-      }
-      e.preventDefault()
-      el.scrollTop += dy
-      if (dir > 0 ? el.scrollTop >= max - 1 : el.scrollTop <= 0) {
-        lockDir = dir
-        lockStart = performance.now()
-        lockUntil = lockStart + 200
-      }
+      if (max <= 0) { setThumb(t => (t.show ? { top: 0, show: false } : t)); return }
+      const travel = Math.max(0, el.clientHeight - THUMB_H)
+      const top = (el.scrollTop / max) * travel
+      setThumb(t => (t.show && Math.abs(t.top - top) < 0.5 ? t : { top, show: true }))
     }
-    el.addEventListener('wheel', onWheel, { passive: false })
-    return () => el.removeEventListener('wheel', onWheel)
-  }, [])
+    update()
+    el.addEventListener('scroll', update, { passive: true })
+    const ro = new ResizeObserver(update)
+    ro.observe(el)
+    if (el.firstElementChild) ro.observe(el.firstElementChild)
+    return () => { el.removeEventListener('scroll', update); ro.disconnect() }
+  }, [recent.length])
+  const onTrackPointer = (e: React.PointerEvent<HTMLDivElement>) => {
+    const el = listRef.current
+    if (!el) return
+    const track = e.currentTarget
+    const rect = track.getBoundingClientRect()
+    const travel = Math.max(1, rect.height - THUMB_H)
+    const jump = (clientY: number, grabOffset: number) => {
+      const ratio = Math.min(1, Math.max(0, (clientY - rect.top - grabOffset) / travel))
+      el.scrollTop = ratio * (el.scrollHeight - el.clientHeight)
+    }
+    // 点在胶囊上：按抓取点拖；点在轨道空白：胶囊中心跳到点击处再拖
+    const thumbTop = rect.top + thumb.top
+    const grab = e.clientY >= thumbTop && e.clientY <= thumbTop + THUMB_H
+      ? e.clientY - thumbTop : THUMB_H / 2
+    jump(e.clientY, grab)
+    track.setPointerCapture(e.pointerId)
+    const move = (ev: PointerEvent) => jump(ev.clientY, grab)
+    const up = () => {
+      track.removeEventListener('pointermove', move)
+      track.removeEventListener('pointerup', up)
+    }
+    track.addEventListener('pointermove', move)
+    track.addEventListener('pointerup', up)
+  }
   useEffect(() => {
     const el = sentinelRef.current
     if (!el) return
@@ -231,7 +261,7 @@ export function NewsRail() {
           text-primary-foreground + GlassLayer pull，质感与悬停/按压/拖拽动效走同一引擎。
           restHeight=48 是按钮的绝对高度（h-12）：边缘厚度、高光、阴影、swell 幅度
           都按按钮的绝对像素绘制，不随卡片尺寸按比例放大（否则边会厚得不适）。 */}
-      <div data-glass-host="" className="news-rail-card bg-primary text-primary-foreground">
+      <div ref={cardRef} data-glass-host="" className="news-rail-card bg-primary text-primary-foreground">
         <GlassLayer material="tinted" pull restHeight={48} nod={nod} />
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
@@ -240,18 +270,25 @@ export function NewsRail() {
         </div>
         {failed && !items && <p className="muted">资讯加载失败，稍后自动重试。</p>}
         {!items && !failed && <p className="muted">加载中…</p>}
-        <ol ref={listRef} className="news-rail-list">
-          {recent.map((item, i) => (
-            <li key={item.id} style={{ animationDelay: `${i * 70}ms` }}>
-              <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
-              <a href={item.url} target="_blank" rel="noreferrer">
-                {item.title}<ArrowUpRight size={13} />
-              </a>
-              <p>{item.summary}</p>
-              <p className="news-rail-meta">{item.source} · 摘要：{item.summaryBy}</p>
-            </li>
-          ))}
-        </ol>
+        <div className="news-rail-scroll">
+          <ol ref={listRef} className="news-rail-list">
+            {recent.map((item, i) => (
+              <li key={item.id} style={{ animationDelay: `${i * 70}ms` }}>
+                <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
+                <a href={item.url} target="_blank" rel="noreferrer">
+                  {item.title}<ArrowUpRight size={13} />
+                </a>
+                <p>{item.summary}</p>
+                <p className="news-rail-meta">{item.source} · 摘要：{item.summaryBy}</p>
+              </li>
+            ))}
+          </ol>
+          {thumb.show && (
+            <div className="news-rail-track" aria-hidden="true" onPointerDown={onTrackPointer}>
+              <div className="news-rail-thumb" style={{ transform: `translateY(${thumb.top}px)` }} />
+            </div>
+          )}
+        </div>
         {items && recent.length === 0 && <p className="muted">最近三天暂无资讯。</p>}
         <p className="news-rail-foot">赛琳娜哨兵登记 · 摘要 Grok/布鲁斯</p>
       </div>

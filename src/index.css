@@ -639,13 +639,68 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   50% { box-shadow: 0 0 0 6px transparent; }
 }
 /* 最近三天全部条目：列表内部滚动，高度封顶在视口内（sticky 卡不超出屏幕）。
-   滚轮接力：列表内滚动只滚列表、不带动页面，滚到尽头自然接力页面
-   （overscroll auto 即浏览器原生滚动链，不截获）；overflow-anchor 关掉，
+   滚动完全分开（正正定版）：资讯滚动不带动网页、到尽头也不接力，
+   overscroll contain 隔断触摸/触控板动量链，滚轮由 NewsBoard 的
+   wheel 处理截获只滚列表；overflow-anchor 关掉，
+   防 60 秒轮询插入新条目时滚动锚定把阅读位置顶跳 */
+.news-rail-scroll { position: relative; }
+.news-rail-list {
+  list-style: none; margin: 4px 0 0; padding: 0 10px 0 0;
+  max-height: calc(100dvh - 220px); overflow-y: auto;
+  overscroll-behavior-y: contain;
+  overflow-anchor: none;
+  -webkit-overflow-scrolling: touch;
+  /* 原生滚动条隐藏，改自绘短胶囊（行程走满轨道、位置对应进度） */
+  scrollbar-width: none;
+}
+.news-rail-list::-webkit-scrollbar { display: none; }
+/* 自绘轨道与列表等高，胶囊 2px 宽 × 44px 高，平时极淡近乎隐藏，
+   悬停卡片显形，按住更深；颜色跟随卡面文字色与深蓝卡融合 */
+.news-rail-track {
+  position: absolute; top: 0; bottom: 0; right: 0; width: 8px;
+  cursor: pointer; touch-action: none;
+}
+.news-rail-thumb {
+  position: absolute; top: 0; right: 2px; width: 2px; height: 44px;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+  transition: background .3s ease;
+}
+.news-rail-card:hover .news-rail-thumb {
+  background: color-mix(in srgb, currentColor 24%, transparent);
+}
+.news-rail-track:active .news-rail-thumb {
+  background: color-mix(in srgb, currentColor 38%, transparent);
+}
+.news-rail-list li { border-bottom-color: color-mix(in srgb, currentColor 18%, transparent); }
+/* hover 保持卡面文字色（日间白/夜间深字），不用链接 hover 色——它与深蓝卡底同色会看不清 */
+.news-rail-card .news-rail-list a:hover { color: inherit; opacity: .85; }
+.news-rail-card .news-rail-live { background: currentColor; }
+.news-rail-head { display: flex; align-items: center; gap: 8px; }
+.news-rail-head h2 { font-size: .95rem; margin: 0; min-height: 0; padding: 0; border: 0; }
+.news-rail-head a {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 2px;
+  font-size: 12px; font-weight: 600; color: var(--link); min-height: 0;
+  transition: transform .25s ease;
+}
+.news-rail-head a:hover { transform: translateX(2px); }
+.news-rail-live {
+  width: 7px; height: 7px; border-radius: 50%; background: var(--blue); flex-shrink: 0;
+  animation: news-rail-pulse 2s ease-in-out infinite;
+}
+@keyframes news-rail-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--blue) 45%, transparent); }
+  50% { box-shadow: 0 0 0 6px transparent; }
+}
+/* 最近三天全部条目：列表内部滚动，高度封顶在视口内（sticky 卡不超出屏幕）。
+   滚动完全分开（正正定版）：资讯滚动不带动网页、到尽头也不接力，
+   overscroll contain 隔断触摸/触控板动量链，滚轮由 NewsBoard 的
+   wheel 处理截获只滚列表；overflow-anchor 关掉，
    防 60 秒轮询插入新条目时滚动锚定把阅读位置顶跳 */
 .news-rail-list {
   list-style: none; margin: 4px 0 0; padding: 0 2px 0 0;
   max-height: calc(100dvh - 220px); overflow-y: auto;
-  overscroll-behavior-y: auto;
+  overscroll-behavior-y: contain;
   overflow-anchor: none;
   -webkit-overflow-scrolling: touch;
   scrollbar-gutter: stable;
