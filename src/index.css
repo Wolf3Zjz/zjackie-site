@@ -638,12 +638,47 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--blue) 45%, transparent); }
   50% { box-shadow: 0 0 0 6px transparent; }
 }
-/* 最近三天全部条目：列表内部滚动，高度封顶在视口内（sticky 卡不超出屏幕），
-   不设 overscroll 截断，滚到列表尽头滚轮自然接力页面滚动 */
+/* 最近三天全部条目：列表内部滚动，高度封顶在视口内（sticky 卡不超出屏幕）。
+   滚轮接力：列表内滚动只滚列表、不带动页面，滚到尽头自然接力页面
+   （overscroll auto 即浏览器原生滚动链，不截获）；overflow-anchor 关掉，
+   防 60 秒轮询插入新条目时滚动锚定把阅读位置顶跳 */
 .news-rail-list {
   list-style: none; margin: 4px 0 0; padding: 0 2px 0 0;
   max-height: calc(100dvh - 220px); overflow-y: auto;
-  scrollbar-width: thin;
+  overscroll-behavior-y: auto;
+  overflow-anchor: none;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+  /* 滚动条隐藏式小细条：平时极淡近乎隐藏，悬停卡片/滚动时才显形；
+     颜色跟随卡面文字色（日间白/夜间深字），与深蓝卡融合。
+     标准属性只给 Firefox（Chrome 里它会覆盖 ::-webkit-scrollbar 细胶囊） */
+}
+@supports not selector(::-webkit-scrollbar) {
+  .news-rail-list {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, currentColor 8%, transparent) transparent;
+  }
+  .news-rail-card:hover .news-rail-list,
+  .news-rail-list:active {
+    scrollbar-color: color-mix(in srgb, currentColor 38%, transparent) transparent;
+  }
+}
+.news-rail-list::-webkit-scrollbar { width: 7px; }
+.news-rail-list::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+.news-rail-list::-webkit-scrollbar-track { background: transparent; }
+.news-rail-list::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
+  transition: background-color .3s ease;
+}
+.news-rail-card:hover .news-rail-list::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, currentColor 38%, transparent);
+}
+.news-rail-list:active::-webkit-scrollbar-thumb,
+.news-rail-list::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in srgb, currentColor 58%, transparent);
 }
 .news-rail-list li {
   padding: 9px 2px; border-bottom: 1px solid color-mix(in srgb, var(--line) 72%, transparent);

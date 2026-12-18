@@ -169,7 +169,43 @@ export function NewsRail() {
   // sticky 吸附瞬间：哨兵越过 sticky 顶线（96px）即吸附，触发与悬停完全相同的
   // swell 膨胀（GlassLayer 的 nod：同弹簧、同幅度、同时长，无压扁回弹）
   const sentinelRef = useRef<HTMLDivElement>(null)
+  const listRef = useRef<HTMLOListElement>(null)
   const [nod, setNod] = useState(0)
+  // 滚轮接力：列表还能滚时只滚列表（吞掉超出余量，动量不串扰页面），
+  // 到尽头后短暂锁定期防同一手势的惯性溢出，之后滚轮自然接力页面
+  useEffect(() => {
+    const el = listRef.current
+    if (!el) return
+    let lockUntil = 0
+    let lockStart = 0
+    let lockDir = 0
+    const onWheel = (e: WheelEvent) => {
+      if (e.ctrlKey || e.deltaY === 0) return
+      const max = el.scrollHeight - el.clientHeight
+      if (max <= 0) return
+      const dy =
+        e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * el.clientHeight : e.deltaY
+      const dir = Math.sign(dy)
+      const atEnd = dir > 0 ? el.scrollTop >= max - 1 : el.scrollTop <= 0
+      if (atEnd) {
+        if (dir === lockDir && performance.now() < lockUntil) {
+          e.preventDefault()
+          // 惯性事件续期，但总锁定期封顶 600ms，之后必接力页面
+          lockUntil = Math.min(performance.now() + 200, lockStart + 600)
+        }
+        return // 尽头且不在锁定期：不截获，接力页面滚动
+      }
+      e.preventDefault()
+      el.scrollTop += dy
+      if (dir > 0 ? el.scrollTop >= max - 1 : el.scrollTop <= 0) {
+        lockDir = dir
+        lockStart = performance.now()
+        lockUntil = lockStart + 200
+      }
+    }
+    el.addEventListener('wheel', onWheel, { passive: false })
+    return () => el.removeEventListener('wheel', onWheel)
+  }, [])
   useEffect(() => {
     const el = sentinelRef.current
     if (!el) return
@@ -204,7 +240,7 @@ export function NewsRail() {
         </div>
         {failed && !items && <p className="muted">资讯加载失败，稍后自动重试。</p>}
         {!items && !failed && <p className="muted">加载中…</p>}
-        <ol className="news-rail-list">
+        <ol ref={listRef} className="news-rail-list">
           {recent.map((item, i) => (
             <li key={item.id} style={{ animationDelay: `${i * 70}ms` }}>
               <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
