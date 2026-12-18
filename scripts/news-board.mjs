@@ -2,7 +2,7 @@
 // 哨兵消息上贴：核实后的资讯一条命令进看板。
 // 用法: node scripts/news-board.mjs --title "标题" --url "https://..." --source "Bloomberg" [--text "原文摘录"] [--summary "现成摘要"] [--push]
 // 看板只登记重要资讯：必须显式 --important，且标题/摘录命中传闻或小更新词直接拒绝。
-// 数量限制：右栏最多 6 条（UI slice），每天最多新增 3 条，本脚本强制。
+// 数量限制：每天最多新增 3 条，本脚本强制；右栏显示最近三天全部、横条只滚当天（UI 过滤）。
 // 摘要调 Grok API（xAI），经 custom.xai 连接器 helper，密钥只在注册连接里，绝不落代码/仓库。
 // 调用失败时退回 --summary 或标题本身，summaryBy 如实标注，绝不冒充 Grok 生成。
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'

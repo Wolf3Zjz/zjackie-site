@@ -65,7 +65,12 @@ export function NewsBoard() {
 
 export function NewsStrip() {
   const { items } = useNews()
-  const list = (items ?? []).slice(0, 6)
+  // 横条只显示当天（本地日期）的资讯，有多少滚多少；当天没有则不显示横条
+  const now = new Date()
+  const list = (items ?? []).filter(item => {
+    const d = new Date(item.publishedAt)
+    return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate()
+  })
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
   // 内容滚动轮播：多条资讯逐条上滚轮换，悬停/聚焦暂停方便点，
@@ -120,11 +125,11 @@ export function NewsStrip() {
 }
 
 // 首页右栏资讯板：位于热门标签/年份下方，压缩布局不挤正文。
-// 只显示最近三天、最多 6 条，超期自动下架，列表内部可滚动，5 分钟自动刷新。
+// 显示最近三天全部条目（不设条数上限），超期自动下架，列表内部可滚动，5 分钟自动刷新。
 export function NewsRail() {
   const { items, failed } = useNews()
   const cutoff = Date.now() - 3 * 24 * 60 * 60 * 1000
-  const recent = (items ?? []).filter(item => new Date(item.publishedAt).getTime() >= cutoff).slice(0, 6)
+  const recent = (items ?? []).filter(item => new Date(item.publishedAt).getTime() >= cutoff)
   // sticky 吸附瞬间：哨兵越过 sticky 顶线（96px）即吸附，触发与悬停完全相同的
   // swell 膨胀（GlassLayer 的 nod：同弹簧、同幅度、同时长，无压扁回弹）
   const sentinelRef = useRef<HTMLDivElement>(null)
