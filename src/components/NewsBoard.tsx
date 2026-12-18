@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { ArrowUpRight, Radio } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Radio } from 'lucide-react'
+import { GlassCard } from './liquid-glass'
 
 export type NewsItem = {
   id: string
@@ -16,11 +17,13 @@ function useNews() {
   const [failed, setFailed] = useState(false)
   useEffect(() => {
     let alive = true
-    fetch(import.meta.env.BASE_URL + 'news.json?t=' + Date.now())
+    const load = () => fetch(import.meta.env.BASE_URL + 'news.json?t=' + Date.now())
       .then(r => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-      .then((data: NewsItem[]) => { if (alive) setItems(data) })
+      .then((data: NewsItem[]) => { if (alive) { setItems(data); setFailed(false) } })
       .catch(() => { if (alive) setFailed(true) })
-    return () => { alive = false }
+    load()
+    const timer = window.setInterval(load, 5 * 60 * 1000)
+    return () => { alive = false; window.clearInterval(timer) }
   }, [])
   return { items, failed }
 }
@@ -71,5 +74,36 @@ export function NewsStrip() {
       <span className="news-strip-title">{latest.title}</span>
       <time dateTime={latest.publishedAt}>{stamp(latest.publishedAt)}</time>
     </a>
+  )
+}
+
+// 右侧固定实时看板：宽屏才出现，液态玻璃卡随页面滚动常驻，5 分钟自动刷新。
+export function NewsRail() {
+  const { items, failed } = useNews()
+  return (
+    <aside className="news-rail" aria-label="实时资讯">
+      <GlassCard live className="news-rail-card">
+        <div className="news-rail-head">
+          <span className="news-rail-live" aria-hidden="true" />
+          <h2>实时资讯</h2>
+          <a href="#/news">全部<ArrowRight size={14} /></a>
+        </div>
+        {failed && !items && <p className="muted">资讯加载失败，稍后自动重试。</p>}
+        {!items && !failed && <p className="muted">加载中…</p>}
+        <ol className="news-rail-list">
+          {items?.slice(0, 6).map((item, i) => (
+            <li key={item.id} style={{ animationDelay: `${i * 70}ms` }}>
+              <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
+              <a href={item.url} target="_blank" rel="noreferrer">
+                {item.title}<ArrowUpRight size={13} />
+              </a>
+              <p>{item.summary}</p>
+              <p className="news-rail-meta">{item.source} · 摘要：{item.summaryBy}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="news-rail-foot">哨兵核实后上贴 · 摘要由 Grok 生成</p>
+      </GlassCard>
+    </aside>
   )
 }
