@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Radio } from 'lucide-react'
 import { GlassCard } from './liquid-glass'
 
@@ -83,10 +83,66 @@ export function NewsRail() {
   const { items, failed } = useNews()
   const cutoff = Date.now() - 3 * 24 * 60 * 60 * 1000
   const recent = (items ?? []).filter(item => new Date(item.publishedAt).getTime() >= cutoff).slice(0, 6)
+  // sticky 吸附碰撞：哨兵越过 sticky 顶线（96px）即吸附瞬间，触发液态玻璃弹性回弹
+  const sentinelRef = useRef<HTMLDivElement>(null)
+  const [snapping, setSnapping] = useState(false)
+  useEffect(() => {
+    const el = sentinelRef.current
+    if (!el) return
+    let wasStuck: boolean | null = null
+    let timer = 0
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        const stuck = !entry.isIntersecting && entry.boundingClientRect.top < 96
+        if (wasStuck === false && stuck && window.matchMedia('(width >= 64rem)').matches) {
+          setSnapping(false)
+          requestAnimationFrame(() => setSnapping(true))
+          window.clearTimeout(timer)
+          timer = window.setTimeout(() => setSnapping(false), 780)
+        }
+        wasStuck = stuck
+      },
+      { rootMargin: '-97px 0px 0px 0px', threshold: 0 },
+    )
+    io.observe(el)
+    return () => { io.disconnect(); window.clearTimeout(timer) }
+  }, [])
   return (
-    <aside className="news-rail" aria-label="实时资讯">
-      {/* 复刻页眉液态玻璃胶囊（GlassButtonGroup tint=0.42）：同 tint、同 hover swell 动效 */}
-      <GlassCard live swell tint={0.42} className="news-rail-card">
+    <>
+    <div ref={sentinelRef} className="news-rail-sentinel" aria-hidden="true" />
+    <aside className={`news-rail${snapping ? ' news-rail-snap' : ''}`} aria-label="实时资讯">
+      {/* 液态玻璃强化版：比页眉胶囊更透（tint 0.24）、霜更厚（blur 7），
+          打开卡片默认关掉的光照/边缘高光/色散，玻璃感靠引擎折射+CSS 高光带共同撑 */}
+      <GlassCard
+        live
+        swell
+        tint={0.24}
+        blur={7}
+        optics={{
+          light: 1.25,
+          cursorLight: true,
+          rim: 1.6,
+          rimWidth: 1.4,
+          bevel: 1.4,
+          fresnel: 1.7,
+          inner: 1.3,
+          reflection: 1.8,
+          caustic: 1.4,
+          mirror: 1.3,
+          saturation: 1.9,
+          refraction: 1.7,
+          dispersion: 0.18,
+          borderColor: '#ffffff',
+          borderAlpha: 0.7,
+          borderWidth: 1.2,
+          outlineColor: '#2e5f87',
+          outlineAlpha: 0.14,
+          outlineWidth: 0.6,
+          shadow: 1.25,
+          dark: { tint: 0.34, borderAlpha: 0.65, outlineAlpha: 0.2 },
+        }}
+        className="news-rail-card"
+      >
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>
@@ -110,5 +166,6 @@ export function NewsRail() {
         <p className="news-rail-foot">只登记重要资讯 · 摘要由 Grok 生成</p>
       </GlassCard>
     </aside>
+    </>
   )
 }
