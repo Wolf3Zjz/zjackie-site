@@ -28,6 +28,46 @@ type Entry = {
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
 {
+  "slug": "gemini-live-duplex",
+  "section": "notes",
+  "date": "2026-12-18",
+  "title": "Google 的 AI 学会插嘴了！边看边听边说，全双工第1",
+  "summary": "Google DeepMind 发布 Gemini Live 1 与全双工 Duplex 1：边看边听边说、能插话纠错，语音对语音指数空降第一；Live 1 已进 Gemini App，Duplex 纯语音 0.09 美元/分钟。",
+  "tags": [
+    "AI 快讯",
+    "Google",
+    "Gemini",
+    "AI 语音"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/gemini-live-duplex/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "谷歌的 AI 学会插嘴了。12 月 16 日，Google DeepMind 发布 Gemini Live 1 和 Gemini Live Duplex 1。以前跟 AI 语音聊天像用对讲机，你说完它才说，它说话时你插一句就被打断重来。Duplex 1 是谷歌首个全双工模型，边看边听边说：开着摄像头或共享屏幕，它说话的同时继续听、继续看，你说到一半它能插话纠错，你长篇大论时它还会「嗯嗯」附和。成绩也硬：Artificial Analysis 语音对语音指数，Duplex 1 空降第一，Live 1 第三。Live 1 是生产级版本，70+ 语言、2000+ 音色，已经进 Gemini App 手机端；Duplex 1 目前主要优化英语，中文效果还要等实测。入口现成：Google AI Studio 里两个模型都能直接试，开发者走 Live Interactions API 接入。价格先看清，Duplex 1 纯语音 0.09 美元/分钟、带视频 0.105 美元/分钟，按连接时长收费，后台推理另算，比 Meta 那款 0.02 美元/分钟贵四倍多。想体验边看边聊的真人感去试 Duplex，想做多语言语音产品用 Live 1。"
+    },
+    {
+      "type": "image",
+      "src": "images/gemini-live-duplex/card1.svg",
+      "alt": "Google 的 AI 学会插嘴了！边看边听边说，全双工第1 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/gemini-live-duplex/card2.svg",
+      "alt": "Google 的 AI 学会插嘴了！边看边听边说，全双工第1 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/gemini-live-duplex/card3.svg",
+      "alt": "Google 的 AI 学会插嘴了！边看边听边说，全双工第1 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "apple-id-region-90-days",
   "section": "notes",
   "date": "2026-12-18",
@@ -1569,50 +1609,6 @@ const entries: Entry[] = [
         "src": "images/gemini-titanium/card3.webp",
         "alt": "重大更新：Gemini Titanium查出140个漏洞，普通人用不了 快讯卡 3",
         "caption": ""
-      }
-    ]
-  },
-  {
-    "slug": "gemini-live-duplex",
-    "section": "notes",
-    "date": "2026-12-17",
-    "title": "重大更新：AI 能边看边听边插话了，Gemini 全双工来了",
-    "summary": "Google 凌晨发布 Gemini Live 1 和 Gemini Live Duplex 1。以前跟 AI 语音聊天像用对讲机，得轮流说话；Duplex 1 是 Google 首个全双工模型，能同时看、听、说，开着摄",
-    "tags": [
-      "AI 快讯",
-      "Google",
-      "Gemini",
-      "AI 语音"
-    ],
-    "minutes": 1,
-    "detail": "AI 快讯",
-    "cover": "images/gemini-live-duplex/card1.webp",
-    "blocks": [
-      {
-        "type": "p",
-        "text": "Google 凌晨发布 Gemini Live 1 和 Gemini Live Duplex 1。以前跟 AI 语音聊天像用对讲机，得轮流说话；Duplex 1 是 Google 首个全双工模型，能同时看、听、说，开着摄像头或共享屏幕边聊边看，你说到一半它就能插话纠错。Live 1 主打生产级语音智能体，70+ 种语言、2000+ 种声音，任务完成率从 79.2% 涨到 88.0%。语音对话榜 Duplex 1 空降第一、Live 1 第三，距上一代只隔 14 天。两个模型今天都能在 Google AI Studio 试，Live 1 还进了 Gemini App 手机端。"
-      },
-      {
-        "type": "image",
-        "src": "images/gemini-live-duplex/card1.webp",
-        "alt": "重大更新：AI 能边看边听边插话了，Gemini 全双工来了 快讯卡 1",
-        "caption": ""
-      },
-      {
-        "type": "image",
-        "src": "images/gemini-live-duplex/card2.webp",
-        "alt": "重大更新：AI 能边看边听边插话了，Gemini 全双工来了 快讯卡 2",
-        "caption": ""
-      },
-      {
-        "type": "image",
-        "src": "images/gemini-live-duplex/card3.webp",
-        "alt": "重大更新：AI 能边看边听边插话了，Gemini 全双工来了 快讯卡 3",
-        "caption": ""
-      },
-      {
-        "type": "p",
-        "text": "源：https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
       }
     ]
   },
