@@ -567,9 +567,11 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 }
 
 /* 实时资讯看板 */
-.news-strip { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 16px; margin: 18px 0 4px; border: 1px solid var(--line); border-radius: 24px; background: var(--surface); color: var(--ink); }
-.news-strip:hover { border-color: var(--blue); }
-.news-strip-label { flex-shrink: 0; font-weight: 650; color: var(--link); }
+/* 质感与动效来自 GlassLayer tinted 引擎（同「浏览最新实测」按钮），这里只留尺寸排版；
+   背景色由 bg-primary 提供、文字色 text-primary-foreground，日夜与按钮同步 */
+.news-strip { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 18px; margin: 18px 0 4px; border-radius: 24px; }
+.news-strip-label { flex-shrink: 0; font-weight: 650; color: inherit; }
+.news-strip time { color: inherit; opacity: .78; }
 .news-strip-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .news-strip time { margin-left: auto; flex-shrink: 0; }
 .news-board { list-style: none; margin: 8px 0 0; padding: 0; }

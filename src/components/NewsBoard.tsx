@@ -68,7 +68,11 @@ export function NewsStrip() {
   const latest = items?.[0]
   if (!latest) return null
   return (
-    <a className="news-strip" href="#/news">
+    // 同资讯卡：直接复刻 Hero「浏览最新实测」GlassButton 宿主（tinted + bg-primary
+    // text-primary-foreground + GlassLayer pull，restHeight=48 绝对像素），
+    // 颜色、质感、悬停/按压/拖拽动效、日夜模式与按钮完全一致。
+    <a data-glass-host="" className="news-strip bg-primary text-primary-foreground" href="#/news">
+      <GlassLayer material="tinted" pull restHeight={48} />
       <Radio size={16} />
       <span className="news-strip-label">实时资讯</span>
       <span className="news-strip-title">{latest.title}</span>
