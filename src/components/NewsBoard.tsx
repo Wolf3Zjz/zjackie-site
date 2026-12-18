@@ -183,13 +183,47 @@ export function NewsRail() {
   // 用 id 会让同 id 的其他条目一起翻色（正正截图指出）。
   const [hover, setHover] = useState<{ index: number; top: number; height: number } | null>(null)
   const pointerRef = useRef<{ x: number; y: number } | null>(null)
+  // 悬停 swell 动效（正正追问动画没了）：此前卡片随 hover 挂载/卸载，
+  // GlassLayer 的 nod 在挂载时不播（首次悬停无动效），换条时 nod 也只有
+  // 按钮的 3.84px 绝对幅度、0.16 秒，且被列表边缘裁切，几乎看不见。
+  // 改法：卡片常驻挂载（无悬停时淡出隐藏），每次进入/换条/滚动跟随换条
+  // 都递增 swellCount，触发 GlassLayer 的 nod（按钮悬停同款 swell；
+  // 不用 pulse 按压幅度——窄卡上 scale 冲到 1.065 会被列表裁切）并用 WAAPI 给卡面补一段可见的
+  // scale 膨胀回弹（独立 scale 属性，不与引擎 transform 打架）。
+  const hoverRef = useRef<{ index: number; top: number; height: number } | null>(null)
+  const lastHoverRef = useRef<{ index: number; top: number; height: number } | null>(null)
+  const hoverCardRef = useRef<HTMLDivElement>(null)
+  const [swellCount, setSwellCount] = useState(0)
+  const setHoverState = (h: { index: number; top: number; height: number } | null) => {
+    hoverRef.current = h
+    if (h) lastHoverRef.current = h
+    setHover(h)
+  }
+  const playSwell = () => {
+    // 延到下一帧：首次悬停时卡片刚挂载，当帧递增 nod 会被 GlassLayer
+    // 当作挂载初值不播，WAAPI 也拿不到节点；下一帧两者都就绪
+    requestAnimationFrame(() => {
+      setSwellCount(c => c + 1)
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+      // 幅度收小：引擎 nod 本身已把宿主 scale 推到约 1.04，WAAPI 只
+      // 补一层轻微回弹（实测叠加峰值约 1.05），再大就被列表边缘裁掉
+      hoverCardRef.current?.animate(
+        [
+          { scale: '0.995' },
+          { scale: '1.007', offset: 0.45 },
+          { scale: '1.002', offset: 0.72 },
+          { scale: '1' },
+        ],
+        { duration: 520, easing: 'cubic-bezier(.22, 1, .36, 1)' },
+      )
+    })
+  }
   const showHover = (index: number, li: HTMLLIElement) => {
     if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return
-    setHover(h =>
-      h && h.index === index && h.top === li.offsetTop && h.height === li.offsetHeight
-        ? h
-        : { index, top: li.offsetTop, height: li.offsetHeight },
-    )
+    const prev = hoverRef.current
+    if (prev && prev.index === index && prev.top === li.offsetTop && prev.height === li.offsetHeight) return
+    setHoverState({ index, top: li.offsetTop, height: li.offsetHeight })
+    if (!prev || prev.index !== index) playSwell()
   }
   // 滚动中悬停卡保持跟随（正正指出滚动时卡片动效消失）：滚轮滚动时
   // 光标不动、条目在光标下移动，浏览器不补发 mouseenter，旧卡随内容
@@ -213,7 +247,7 @@ export function NewsRail() {
         return
       }
     }
-    setHover(null)
+    setHoverState(null)
   }
   // 滚动完全分开（正正定版）：光标在资讯卡上时滚轮只滚资讯列表，
   // 滚到尽头也不接力网页；网页滚动靠光标移出卡片。触摸/触控板
@@ -318,17 +352,23 @@ export function NewsRail() {
             ref={listRef}
             className="news-rail-list"
             onMouseMove={e => { pointerRef.current = { x: e.clientX, y: e.clientY } }}
-            onMouseLeave={() => { pointerRef.current = null; setHover(null) }}
+            onMouseLeave={() => { pointerRef.current = null; setHoverState(null) }}
             onScroll={onListScroll}
           >
-            {hover && (
+            {/* 常驻挂载：无悬停时淡出隐藏（保留上次位置），这样首次进入
+                也能播 swell（挂载即播的 nod/pulse 不会触发） */}
+            {(hover ?? lastHoverRef.current) && (
               <div
+                ref={hoverCardRef}
                 data-glass-host=""
                 aria-hidden="true"
-                className="news-rail-hover-card"
-                style={{ top: hover.top, height: hover.height }}
+                className={`news-rail-hover-card${hover ? ' is-visible' : ''}`}
+                style={{
+                  top: (hover ?? lastHoverRef.current)!.top,
+                  height: (hover ?? lastHoverRef.current)!.height,
+                }}
               >
-                <GlassLayer material="tinted" pull restHeight={48} nod={hover.index} />
+                <GlassLayer material="tinted" pull restHeight={48} nod={swellCount} />
               </div>
             )}
             {recent.map((item, i) => (
@@ -338,7 +378,7 @@ export function NewsRail() {
                 style={{ animationDelay: `${i * 70}ms` }}
                 onMouseEnter={e => showHover(i, e.currentTarget)}
                 onFocus={e => showHover(i, e.currentTarget)}
-                onBlur={() => setHover(null)}
+                onBlur={() => setHoverState(null)}
               >
                 <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
                 <a href={item.url} target="_blank" rel="noreferrer">

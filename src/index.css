@@ -800,17 +800,18 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 }
 .news-rail-card .news-rail-list li.is-hovered a:hover { opacity: 1; }
 .news-rail-hover-card {
-  position: absolute; left: 0; right: 10px; z-index: 0;
+  /* 左右各留 3px：swell 膨胀（玻璃引擎 + WAAPI scale）不被列表边缘裁掉 */
+  position: absolute; left: 3px; right: 13px; z-index: 0;
   border-radius: 24px; background: var(--news-hover-bg); color: var(--news-hover-ink);
   pointer-events: none;
+  /* 常驻挂载、无悬停时淡出隐藏（首次进入也能播 swell）；换条时
+     top/height 弹簧滑动保留，swell 本体由 GlassLayer pulse + WAAPI 播 */
+  opacity: 0; visibility: hidden;
   transition: top .45s cubic-bezier(.22, 1.2, .36, 1),
-    height .45s cubic-bezier(.22, 1.2, .36, 1);
-  animation: news-rail-hover-in .35s cubic-bezier(.22, 1.2, .36, 1) both;
+    height .45s cubic-bezier(.22, 1.2, .36, 1),
+    opacity .18s ease, visibility .18s ease;
 }
-@keyframes news-rail-hover-in {
-  from { opacity: 0; scale: .97; }
-  to { opacity: 1; scale: 1; }
-}
+.news-rail-hover-card.is-visible { opacity: 1; visibility: visible; }
 /* 资讯板块滚动中：悬停卡按光标下条目即时跟随（NewsBoard 滚动时重算），
    关掉 top/height 滑动过渡防拖尾脱离条目、动效看起来消失；停滚恢复弹簧滑动 */
 .news-rail-list.is-scrolling .news-rail-hover-card { transition: none; }
