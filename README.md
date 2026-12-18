@@ -25,7 +25,8 @@ npm run build
 GitHub Pages（计划）；主域名 zjackie.com 待购，绑域名后改 Pages 自定义域名。
 
 ## 实时资讯看板（Grok 摘要）
-- 页面 `#/news`，数据 `public/news.json`，首页有最新一条资讯条。
-- 哨兵核实命中后一条命令上贴：`node scripts/news-board.mjs --title "标题" --url "链接" --source "来源" --text "原文摘录" --push`
-  脚本去重、调 Grok API（xAI `api.x.ai/v1/chat/completions`，模型 `XAI_MODEL` 可配）生成中文摘要、写数据并推送，GitHub Pages 自动部署。
-- 密钥只从环境变量 `XAI_API_KEY` 或本机安全配置 `~/.config/xai/api-key`（0600）读取，绝不进代码与仓库；无密钥时退回编辑摘要并如实标注。
+- 页面 `#/news`，数据 `public/news.json`，首页右栏热门标签/年份下方有压缩资讯板（液态玻璃、可滚动），首页另有最新一条资讯条。
+- 看板只登记重要资讯，过滤小更新与传闻；右栏最多 6 条、只显示最近三天、超期自动下架，每天最多新增 3 条。
+- 哨兵核实命中后一条命令上贴：`node scripts/news-board.mjs --important --title "标题" --url "链接" --source "来源" --text "原文摘录" --push`
+  脚本强制重要性与数量限制、去重、经 custom.xai 连接器调 Grok API（xAI `api.x.ai/v1/chat/completions`，模型 `XAI_MODEL` 可配，默认 grok-4.7）生成中文摘要并标注实际模型、写数据并推送，GitHub Pages 自动部署。
+- 密钥只存在 custom.xai 注册连接里，绝不进代码与仓库；调用失败时退回编辑摘要并如实标注。

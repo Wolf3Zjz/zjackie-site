@@ -77,9 +77,12 @@ export function NewsStrip() {
   )
 }
 
-// 右侧固定实时看板：宽屏才出现，液态玻璃卡随页面滚动常驻，5 分钟自动刷新。
+// 首页右栏资讯板：位于热门标签/年份下方，压缩布局不挤正文。
+// 只显示最近三天、最多 6 条，超期自动下架，列表内部可滚动，5 分钟自动刷新。
 export function NewsRail() {
   const { items, failed } = useNews()
+  const cutoff = Date.now() - 3 * 24 * 60 * 60 * 1000
+  const recent = (items ?? []).filter(item => new Date(item.publishedAt).getTime() >= cutoff).slice(0, 6)
   return (
     <aside className="news-rail" aria-label="实时资讯">
       <GlassCard live className="news-rail-card">
@@ -91,7 +94,7 @@ export function NewsRail() {
         {failed && !items && <p className="muted">资讯加载失败，稍后自动重试。</p>}
         {!items && !failed && <p className="muted">加载中…</p>}
         <ol className="news-rail-list">
-          {items?.slice(0, 6).map((item, i) => (
+          {recent.map((item, i) => (
             <li key={item.id} style={{ animationDelay: `${i * 70}ms` }}>
               <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
               <a href={item.url} target="_blank" rel="noreferrer">
@@ -102,7 +105,8 @@ export function NewsRail() {
             </li>
           ))}
         </ol>
-        <p className="news-rail-foot">哨兵核实后上贴 · 摘要由 Grok 生成</p>
+        {items && recent.length === 0 && <p className="muted">最近三天暂无重要资讯。</p>}
+        <p className="news-rail-foot">只登记重要资讯 · 摘要由 Grok 生成</p>
       </GlassCard>
     </aside>
   )

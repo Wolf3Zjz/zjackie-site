@@ -583,65 +583,58 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .news-strip time { display: none; }
 }
 
-/* 右侧固定实时看板（液态玻璃，宽屏常驻随滚动） */
-.news-rail { display: none; }
-@media (min-width: 1440px) {
-  .wrap { margin-left: max(32px, calc((100vw - 1024px - 356px) / 2)); margin-right: auto; }
-  .news-rail {
-    display: block; position: fixed; top: 96px; right: 28px; z-index: 30;
-    width: 316px; max-height: calc(100svh - 124px);
-    animation: news-rail-in .55s cubic-bezier(.22, 1.2, .36, 1) both;
-  }
-}
+/* 首页右栏资讯板：热门标签/年份下方，液态玻璃压缩卡，列表可滚动 */
+.news-rail { display: block; margin-top: 28px; animation: news-rail-in .55s cubic-bezier(.22, 1.2, .36, 1) both; }
 @keyframes news-rail-in {
-  from { opacity: 0; transform: translateX(26px) scale(.985); }
+  from { opacity: 0; transform: translateY(14px) scale(.99); }
   to { opacity: 1; transform: none; }
 }
-.news-rail-card {
-  border-radius: 32px; padding: 20px 20px 14px;
-  max-height: calc(100svh - 124px); overflow-y: auto; overscroll-behavior: contain;
-  scrollbar-width: none;
-}
-.news-rail-card::-webkit-scrollbar { display: none; }
+.news-rail-card { border-radius: 24px; padding: 14px 16px 10px; }
 .news-rail-head { display: flex; align-items: center; gap: 8px; }
-.news-rail-head h2 { font-size: 1.02rem; margin: 0; }
+.news-rail-head h2 { font-size: .95rem; margin: 0; min-height: 0; padding: 0; border: 0; }
 .news-rail-head a {
   margin-left: auto; display: inline-flex; align-items: center; gap: 2px;
-  font-size: 13px; font-weight: 600; color: var(--link); min-height: 0;
+  font-size: 12px; font-weight: 600; color: var(--link); min-height: 0;
   transition: transform .25s ease;
 }
 .news-rail-head a:hover { transform: translateX(2px); }
 .news-rail-live {
-  width: 8px; height: 8px; border-radius: 50%; background: var(--blue); flex-shrink: 0;
+  width: 7px; height: 7px; border-radius: 50%; background: var(--blue); flex-shrink: 0;
   animation: news-rail-pulse 2s ease-in-out infinite;
 }
 @keyframes news-rail-pulse {
   0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--blue) 45%, transparent); }
   50% { box-shadow: 0 0 0 6px transparent; }
 }
-.news-rail-list { list-style: none; margin: 6px 0 0; padding: 0; }
+.news-rail-list {
+  list-style: none; margin: 4px 0 0; padding: 0 4px 0 0;
+  max-height: 340px; overflow-y: auto; overscroll-behavior: contain;
+  scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--blue) 45%, transparent) transparent;
+}
+.news-rail-list::-webkit-scrollbar { width: 5px; }
+.news-rail-list::-webkit-scrollbar-thumb { border-radius: 99px; background: color-mix(in srgb, var(--blue) 45%, transparent); }
 .news-rail-list li {
-  padding: 13px 2px; border-bottom: 1px solid color-mix(in srgb, var(--line) 72%, transparent);
+  padding: 9px 2px; border-bottom: 1px solid color-mix(in srgb, var(--line) 72%, transparent);
   animation: news-rail-item .5s cubic-bezier(.22, 1, .36, 1) both;
   transition: transform .25s ease;
 }
-.news-rail-list li:hover { transform: translateX(-3px); }
+.news-rail-list li:hover { transform: translateX(-2px); }
 @keyframes news-rail-item {
-  from { opacity: 0; transform: translateY(10px); }
+  from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: none; }
 }
-.news-rail-list time { font-size: 12px; }
+.news-rail-list time { font-size: 11px; }
 .news-rail-list a {
-  display: block; margin-top: 2px; font-weight: 650; font-size: .95rem;
-  line-height: 1.45; color: var(--ink); min-height: 0;
+  display: block; margin-top: 1px; font-weight: 650; font-size: .88rem;
+  line-height: 1.4; color: var(--ink); min-height: 0;
 }
 .news-rail-list a:hover { color: var(--link); }
 .news-rail-list p {
-  margin: 5px 0 0; font-size: 13px; line-height: 1.6; color: var(--muted);
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  margin: 3px 0 0; font-size: 12px; line-height: 1.55; color: var(--muted);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
-.news-rail-meta { font-size: 12px !important; -webkit-line-clamp: 1 !important; }
-.news-rail-foot { margin: 12px 0 2px; font-size: 12px; color: var(--muted); text-align: center; }
+.news-rail-meta { font-size: 11px !important; -webkit-line-clamp: 1 !important; }
+.news-rail-foot { margin: 8px 0 2px; font-size: 11px; color: var(--muted); text-align: center; }
 @media (prefers-reduced-motion: reduce) {
   .news-rail, .news-rail-list li, .news-rail-live { animation: none; }
   .news-rail-list li, .news-rail-head a { transition: none; }

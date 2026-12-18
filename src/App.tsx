@@ -5,7 +5,7 @@ import { posts } from './content/posts'
 import { Header, Backdrop } from './components/Header'
 import { Home, Archive, SectionPage } from './components/Collections'
 import { Article } from './components/Article'
-import { NewsBoard, NewsRail } from './components/NewsBoard'
+import { NewsBoard } from './components/NewsBoard'
 
 // 由路由统一回顶，避免浏览器在后退时再次恢复旧滚动位置。
 history.scrollRestoration = 'manual'
@@ -48,7 +48,6 @@ export default function App() {
       <Backdrop />
       <Header tab={tab} />
       <main key={hash} className="wrap">{view}</main>
-      {tab !== '#/news' && <NewsRail />}
       <footer className="wrap flex items-center justify-between">
         <span>© ZJackie</span>
         <button onClick={() => window.scrollTo(0, 0)}>回到顶部 <ArrowUp size={15} /></button>

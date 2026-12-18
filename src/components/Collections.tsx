@@ -3,6 +3,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, ChartNoAxesColumn, Clock3, Hash, C
 import { GlassButton } from './liquid-glass'
 import { Flow } from './Flow'
 import { posts, tagsOf, byDate, type Post } from '@/content/posts'
+import { NewsRail } from './NewsBoard'
 import { sections, sectionPath, type Section } from '@/content/sections'
 import { COVER_EDGES } from '@/content/coverEdges'
 import { NewsStrip } from './NewsBoard'
@@ -91,6 +92,7 @@ function Index() {
         <a className="year" key={year} href={indexPath('', year)}>{year}<span className="muted">{items.length} 篇</span></a>
       ))}
       <a className="text-link" href="#/archive">全部归档 <ArrowRight size={16} /></a>
+      <NewsRail />
     </aside>
   )
 }
