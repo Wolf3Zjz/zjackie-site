@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Radio } from 'lucide-react'
-import { GlassCard } from './liquid-glass'
 
 export type NewsItem = {
   id: string
@@ -111,38 +110,8 @@ export function NewsRail() {
     <>
     <div ref={sentinelRef} className="news-rail-sentinel" aria-hidden="true" />
     <aside className={`news-rail${snapping ? ' news-rail-snap' : ''}`} aria-label="实时资讯">
-      {/* 液态玻璃强化版：比页眉胶囊更透（tint 0.24）、霜更厚（blur 7），
-          打开卡片默认关掉的光照/边缘高光/色散，玻璃感靠引擎折射+CSS 高光带共同撑 */}
-      <GlassCard
-        live
-        swell
-        tint={0.24}
-        blur={7}
-        optics={{
-          light: 1.25,
-          cursorLight: true,
-          rim: 1.6,
-          rimWidth: 1.4,
-          bevel: 1.4,
-          fresnel: 1.7,
-          inner: 1.3,
-          reflection: 1.8,
-          caustic: 1.4,
-          mirror: 1.3,
-          saturation: 1.9,
-          refraction: 1.7,
-          dispersion: 0.18,
-          borderColor: '#ffffff',
-          borderAlpha: 0.7,
-          borderWidth: 1.2,
-          outlineColor: '#2e5f87',
-          outlineAlpha: 0.14,
-          outlineWidth: 0.6,
-          shadow: 1.25,
-          dark: { tint: 0.34, borderAlpha: 0.65, outlineAlpha: 0.2 },
-        }}
-        className="news-rail-card"
-      >
+      {/* 深蓝实色光泽胶囊质感（同站内 tinted 深蓝按钮）：深蓝底+顶部光泽，白字保可读 */}
+      <div className="news-rail-card">
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>
@@ -164,7 +133,7 @@ export function NewsRail() {
         </ol>
         {items && recent.length === 0 && <p className="muted">最近三天暂无重要资讯。</p>}
         <p className="news-rail-foot">只登记重要资讯 · 摘要由 Grok 生成</p>
-      </GlassCard>
+      </div>
     </aside>
     </>
   )

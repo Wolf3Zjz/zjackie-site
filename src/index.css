@@ -585,18 +585,6 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 
 /* 首页右栏资讯板：热门标签/年份下方，液态玻璃压缩卡；宽屏 sticky 跟随窗口，窄屏不粘 */
 .news-rail { display: block; position: relative; margin-top: 28px; animation: news-rail-in .55s cubic-bezier(.22, 1.2, .36, 1) both; }
-/* 卡后衬托：极淡网格 + 蓝色光晕，让透光/折射有东西可透，玻璃感才明显 */
-.news-rail::before {
-  content: ""; position: absolute; inset: -22px -18px; z-index: -1; pointer-events: none;
-  border-radius: 36px;
-  background:
-    radial-gradient(ellipse 90% 55% at 50% 0%, color-mix(in srgb, var(--blue) 34%, transparent), transparent 70%),
-    radial-gradient(ellipse 80% 45% at 50% 108%, color-mix(in srgb, var(--tag) 85%, transparent), transparent 72%),
-    repeating-linear-gradient(0deg, color-mix(in srgb, var(--blue) 16%, transparent) 0 1px, transparent 1px 26px),
-    repeating-linear-gradient(90deg, color-mix(in srgb, var(--blue) 16%, transparent) 0 1px, transparent 1px 26px);
-  -webkit-mask-image: radial-gradient(ellipse 105% 100% at 50% 50%, #000 55%, transparent 98%);
-  mask-image: radial-gradient(ellipse 105% 100% at 50% 50%, #000 55%, transparent 98%);
-}
 @media (width >= 64rem) {
   .news-rail { position: sticky; top: 96px; }
 }
@@ -620,36 +608,40 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   100% { transform: translateY(0) scale(1, 1); }
 }
 .news-rail-card {
-  border-radius: 24px; padding: 14px 16px 10px;
-  /* 顶部高光带 + 底部反光 + 边缘内高光/暗边，压住“大果冻”的平 */
-  background-image:
-    linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,.10) 26%, transparent 46%),
-    linear-gradient(0deg, rgba(255,255,255,.34), transparent 20%),
-    linear-gradient(115deg, transparent 30%, rgba(255,255,255,.20) 48%, transparent 64%);
-  box-shadow:
-    inset 0 1.5px 0 rgba(255,255,255,.95),
-    inset 0 -1px 0 rgba(255,255,255,.55),
-    inset 1.5px 0 0 rgba(255,255,255,.45),
-    inset -1.5px 0 0 rgba(255,255,255,.30),
-    inset 0 14px 22px -14px rgba(255,255,255,.85),
-    inset 0 -18px 24px -16px color-mix(in srgb, var(--blue) 42%, transparent),
-    0 18px 38px -14px rgba(46,95,135,.30),
-    0 34px 64px -22px rgba(46,95,135,.24);
-}
-:root.dark .news-rail-card {
-  background-image:
-    linear-gradient(180deg, rgba(255,255,255,.20), rgba(255,255,255,.04) 26%, transparent 46%),
-    linear-gradient(0deg, rgba(143,193,227,.16), transparent 20%),
-    linear-gradient(115deg, transparent 30%, rgba(255,255,255,.10) 48%, transparent 64%);
+  position: relative;
+  border-radius: 28px; padding: 16px 18px 12px; color: #fff;
+  /* 深蓝实色 + 顶部光泽：上亮下深的胶囊按钮质感 */
+  background-color: #2e5f87;
+  background-image: linear-gradient(180deg, #40779f 0%, #2e5f87 34%, #265173 72%, #1f4563 100%);
+  transition: transform .45s cubic-bezier(.22, 1.4, .36, 1), box-shadow .45s ease;
   box-shadow:
     inset 0 1.5px 0 rgba(255,255,255,.55),
-    inset 0 -1px 0 rgba(255,255,255,.28),
-    inset 1.5px 0 0 rgba(255,255,255,.30),
-    inset -1.5px 0 0 rgba(255,255,255,.18),
-    inset 0 14px 22px -14px rgba(255,255,255,.35),
-    inset 0 -18px 24px -16px rgba(143,193,227,.30),
-    0 18px 38px -14px rgba(0,0,0,.55),
-    0 34px 64px -22px rgba(0,0,0,.5);
+    inset 0 12px 18px -10px rgba(255,255,255,.45),
+    inset 0 -14px 20px -12px rgba(8,28,44,.55),
+    inset 1px 0 0 rgba(255,255,255,.18),
+    inset -1px 0 0 rgba(8,28,44,.25),
+    0 18px 36px -14px rgba(31,69,99,.45),
+    0 30px 56px -24px rgba(31,69,99,.35);
+}
+.news-rail-card:hover { transform: scale(1.018); }
+/* 顶部光泽带：胶囊按钮的反光面 */
+.news-rail-card::after {
+  content: ""; position: absolute; inset: 3px 4px auto; height: 46%;
+  border-radius: 24px 24px 60px 60px / 24px 24px 34px 34px;
+  background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.10) 55%, transparent);
+  pointer-events: none;
+}
+.news-rail-card h2, .news-rail-card .news-rail-list a { color: #fff; }
+.news-rail-card .news-rail-head a { color: #cfe7f7; }
+.news-rail-card time, .news-rail-card .news-rail-list p,
+.news-rail-card .news-rail-meta, .news-rail-card .news-rail-foot,
+.news-rail-card .muted { color: rgba(255,255,255,.78); }
+.news-rail-card .news-rail-list li { border-bottom-color: rgba(255,255,255,.18); }
+.news-rail-card .news-rail-list a:hover { color: #d9eefb; }
+.news-rail-card .news-rail-live { background: #bfe0f4; }
+:root.dark .news-rail-card {
+  background-color: #275578;
+  background-image: linear-gradient(180deg, #356b92 0%, #275578 34%, #1f4767 72%, #183a56 100%);
 }
 .news-rail-head { display: flex; align-items: center; gap: 8px; }
 .news-rail-head h2 { font-size: .95rem; margin: 0; min-height: 0; padding: 0; border: 0; }
