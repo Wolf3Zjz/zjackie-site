@@ -1,6 +1,69 @@
 [
   {
     "id": "2026-12-18-aHR0cHM6Ly93",
+    "title": "曝三星 Galaxy S27 Pro 采用与 S27 Ultra 同款 M16 OLED 面板和窄边框（单源未证实）",
+    "summary": "IT之家曝三星 Galaxy S27 Pro 采用与 S27 Ultra 同款 M16 OLED 面板和窄边框。哨兵源站标题，未交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/359.htm",
+    "publishedAt": "2026-12-18T23:51:12.206Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-18-aHR0cHM6Ly93",
+    "title": "The Verge：Linux 应用支持补上 Googlebooks 的一大短板（单源未证实）",
+    "summary": "The Verge 标题称 Linux 应用支持补上 Googlebooks 的一大短板。哨兵源站标题，未交叉核实。",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "publishedAt": "2026-12-18T23:51:12.097Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-18-aHR0cHM6Ly93",
+    "title": "Bloomberg Tech：华尔街涨势扩散，消费与能源股领涨（单源未证实）",
+    "summary": "Bloomberg Tech 12月18日收盘视频标题称华尔街涨势扩散，消费与能源股领涨。哨兵源站标题，未交叉核实。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-18/the-close-12-18-2026-video",
+    "publishedAt": "2026-12-18T23:51:11.979Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-18-aHR0cHM6Ly9v",
+    "title": "OpenAI 官网客户案例：Qodo 审代码速度提升 1.5 倍、token 减少 50%（单源未证实）",
+    "summary": "OpenAI 官网客户案例标题称 Qodo 审代码速度提升 1.5 倍、token 减少 50%，未在标题中指明具体产品。哨兵源站标题，未交叉核实。",
+    "source": "OpenAI 官网",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "publishedAt": "2026-12-18T23:51:11.856Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-18-aHR0cHM6Ly93",
+    "title": "Anthropic 前研究员：阿莫迪曾告诉员工，奥尔特曼不是好人（单源未证实）",
+    "summary": "前安全研究员夏尔马在法院宣誓声明中称阿莫迪曾在 Slack 如此评价奥尔特曼，未附截图，Anthropic 未回应具体问题（据《商业内幕》，IT之家转述）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/356.htm",
+    "publishedAt": "2026-12-18T23:36:53.275Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-18-aHR0cHM6Ly93",
+    "title": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新（单源未证实）",
+    "summary": "Mesa RADV 默认启用 Sparse Resources 并修复长期缓存同步问题，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持（据 Tom's Hardware，IT之家转述）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/357.htm",
+    "publishedAt": "2026-12-18T23:36:53.121Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-18-aHR0cHM6Ly93",
+    "title": "原岚图汽车董事长卢放履新，出任东风本田董事长（单源未证实）",
+    "summary": "东本传播公众号18日披露，卢放已主持东风本田相关董事会/股东会；他12月11日辞任岚图董事长。IT之家转述，未另行交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/358.htm",
+    "publishedAt": "2026-12-18T23:36:52.966Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-18-aHR0cHM6Ly93",
     "title": "Anthropic 英国员工平均薪酬约 120 万英镑（单源未证实）",
     "summary": "Bloomberg Tech 报道 Anthropic 英国员工平均薪酬约 120 万英镑，原文付费墙未核细节，单源未证实；对照其 2024 年申报约 56 万英镑/人、OpenAI 伦敦员工去年约 230 万英镑。",
     "source": "Bloomberg（单源未证实）",
