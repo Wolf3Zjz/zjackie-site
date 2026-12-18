@@ -583,7 +583,7 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .news-strip time { display: none; }
 }
 
-/* 首页右栏资讯板：热门标签/年份下方，液态玻璃压缩卡，列表可滚动 */
+/* 首页右栏资讯板：热门标签/年份下方，液态玻璃压缩卡，随页面滚动 */
 .news-rail { display: block; margin-top: 28px; animation: news-rail-in .55s cubic-bezier(.22, 1.2, .36, 1) both; }
 @keyframes news-rail-in {
   from { opacity: 0; transform: translateY(14px) scale(.99); }
@@ -606,13 +606,10 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--blue) 45%, transparent); }
   50% { box-shadow: 0 0 0 6px transparent; }
 }
+/* 列表不做内部滚动容器：最多 6 条直接随页面滚动，避免滚轮被卡片截获、页面不动 */
 .news-rail-list {
-  list-style: none; margin: 4px 0 0; padding: 0 4px 0 0;
-  max-height: 340px; overflow-y: auto; overscroll-behavior: contain;
-  scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--blue) 45%, transparent) transparent;
+  list-style: none; margin: 4px 0 0; padding: 0;
 }
-.news-rail-list::-webkit-scrollbar { width: 5px; }
-.news-rail-list::-webkit-scrollbar-thumb { border-radius: 99px; background: color-mix(in srgb, var(--blue) 45%, transparent); }
 .news-rail-list li {
   padding: 9px 2px; border-bottom: 1px solid color-mix(in srgb, var(--line) 72%, transparent);
   animation: news-rail-item .5s cubic-bezier(.22, 1, .36, 1) both;
