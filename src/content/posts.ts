@@ -18,6 +18,8 @@ type Entry = {
   tags: string[]
   minutes: number
   detail?: string
+  // 条目形态：缺省跟随板块（观察=快讯三图）；长文单封面标 'article'，走文章样式
+  kind?: 'article' | 'brief'
   cover?: string
   sample?: boolean
   blocks: Block[]
@@ -39,6 +41,7 @@ const entries: Entry[] = [
   ],
   "minutes": 3,
   "detail": "Apple ID · 换区新规",
+  "kind": "article",
   "cover": "images/apple-id-region/cover.svg",
   "blocks": [
     {
@@ -1801,6 +1804,9 @@ export const posts = entries.map(entry => {
 }).sort((a, b) => b.date.localeCompare(a.date))
 
 export type Post = typeof posts[number]
+
+// 是否快讯三图样式：条目 kind 优先于板块 format（观察板块里的长文标 article 走单封面文章样式）
+export const isBrief = (post: Post) => post.kind ? post.kind === 'brief' : post.section.format === 'brief'
 
 export function tagsOf(items: Post[]) {
   const counts = new Map<string, number>()

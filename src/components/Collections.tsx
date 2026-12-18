@@ -2,7 +2,7 @@ import { useState, type CSSProperties } from 'react'
 import { ArrowDown, ArrowRight, ArrowUpRight, ChartNoAxesColumn, Clock3, Hash, CalendarDays, X } from 'lucide-react'
 import { GlassButton } from './liquid-glass'
 import { Flow } from './Flow'
-import { posts, tagsOf, byDate, type Post } from '@/content/posts'
+import { posts, tagsOf, byDate, isBrief, type Post } from '@/content/posts'
 import { NewsRail } from './NewsBoard'
 import { sections, sectionPath, type Section } from '@/content/sections'
 import { COVER_EDGES } from '@/content/coverEdges'
@@ -145,12 +145,13 @@ function RiverItem({ post }: { post: Post }) {
   const { section, title, href, date, summary, detail } = post
   const review = section.format === 'review'
   const tool = section.format === 'tool'
-  const brief = section.format === 'brief'
+  const brief = isBrief(post)
+  const format = brief ? 'brief' : post.kind === 'article' ? 'article' : section.format
   const stack = brief
     ? post.blocks.filter(block => block.type === 'image').slice(0, 3)
     : []
   return (
-    <article className="river-item" data-format={section.format}>
+    <article className="river-item" data-format={format}>
       <time dateTime={date}>{date.slice(5).replace('-', '.')}</time>
       <div className="entry">
         {brief ? (
@@ -181,7 +182,7 @@ function RiverItem({ post }: { post: Post }) {
             <p>{summary}</p>
           </>
         )}
-        {review && (
+        {(review || post.kind === 'article') && (
           <>
             <div className="metric">
               {detail && <span><ChartNoAxesColumn size={16} />{detail}</span>}
@@ -268,7 +269,7 @@ export function Archive({ year, tag }: { year: string, tag: string }) {
         <section className="archive-group" key={y}>
           <h2>{y}<ArrowDown size={15} /></h2>
           {group.map(post => (
-            <a key={post.slug} href={post.href} data-format={post.section.format}>
+            <a key={post.slug} href={post.href} data-format={isBrief(post) ? 'brief' : post.kind === 'article' ? 'article' : post.section.format}>
               <time dateTime={post.date}>{post.date.slice(5).replace('-', '.')}</time>
               <span className="badge">{post.section.name}</span>
               <strong>{post.title}</strong><span className="muted">{post.minutes} 分钟</span>

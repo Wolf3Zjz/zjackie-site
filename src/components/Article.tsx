@@ -1,6 +1,6 @@
 import { useState, type CSSProperties } from 'react'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Copy, List } from 'lucide-react'
-import { posts, type Post, type Block } from '@/content/posts'
+import { posts, isBrief, type Post, type Block } from '@/content/posts'
 import { sectionPath } from '@/content/sections'
 import { GlassButton } from './liquid-glass'
 import { Tags } from './Collections'
@@ -112,7 +112,7 @@ function BriefCards({ blocks }: { blocks: Block[] }) {
 }
 
 export function Article({ post }: { post: Post }) {
-  const brief = post.section.format === 'brief'
+  const brief = isBrief(post)
   const blocks = post.blocks.filter((block, i) =>
     !(i === 0 && block.type === 'image' && block.src === post.cover))
   const position = posts.indexOf(post)

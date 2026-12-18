@@ -295,6 +295,7 @@ body:has(.reading) .backdrop { height: 104px; }
 .entry-link { display: flex; gap: 10px; align-items: center; }
 .entry h3 { font-size: 18px; }
 [data-format="review"] h3 { font-size: 21px; }
+[data-format="article"] h3 { font-size: 20px; }
 .entry p { font-size: 15px; line-height: 1.85; margin-top: 4px; }
 .badge, .tags span {
   display: inline-flex; align-items: center; justify-content: center;
