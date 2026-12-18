@@ -172,6 +172,17 @@ export function NewsRail() {
   const cardRef = useRef<HTMLDivElement>(null)
   const listRef = useRef<HTMLOListElement>(null)
   const [nod, setNod] = useState(0)
+  // 悬停卡片（正正定版）：鼠标悬停某条资讯时，该条后面出现圆角卡片，
+  // 圆角与资讯板块一致（24px），背景色对应日间/夜间（--paper），
+  // 动效复刻液态玻璃：卡片本身就是 GlassLayer tinted 宿主（同「浏览
+  // 最新实测」按钮，restHeight=48 绝对像素），换条时 nod 触发与悬停
+  // 完全相同的 swell 膨胀，卡片在条目间以弹簧曲线滑动。触摸设备
+  // 无悬停不触发（matchMedia 把关 + CSS hover:none 隐藏），不误触。
+  const [hover, setHover] = useState<{ id: string; top: number; height: number } | null>(null)
+  const showHover = (item: NewsItem, li: HTMLLIElement) => {
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return
+    setHover({ id: item.id, top: li.offsetTop, height: li.offsetHeight })
+  }
   // 滚动完全分开（正正定版）：光标在资讯卡上时滚轮只滚资讯列表，
   // 滚到尽头也不接力网页；网页滚动靠光标移出卡片。触摸/触控板
   // 动量链由 CSS overscroll-behavior: contain 隔断。
@@ -271,9 +282,26 @@ export function NewsRail() {
         {failed && !items && <p className="muted">资讯加载失败，稍后自动重试。</p>}
         {!items && !failed && <p className="muted">加载中…</p>}
         <div className="news-rail-scroll">
-          <ol ref={listRef} className="news-rail-list">
+          <ol ref={listRef} className="news-rail-list" onMouseLeave={() => setHover(null)}>
+            {hover && (
+              <div
+                data-glass-host=""
+                aria-hidden="true"
+                className="news-rail-hover-card"
+                style={{ top: hover.top, height: hover.height }}
+              >
+                <GlassLayer material="tinted" pull restHeight={48} nod={hover.id} />
+              </div>
+            )}
             {recent.map((item, i) => (
-              <li key={item.id} style={{ animationDelay: `${i * 70}ms` }}>
+              <li
+                key={item.id}
+                className={hover?.id === item.id ? 'is-hovered' : undefined}
+                style={{ animationDelay: `${i * 70}ms` }}
+                onMouseEnter={e => showHover(item, e.currentTarget)}
+                onFocus={e => showHover(item, e.currentTarget)}
+                onBlur={() => setHover(null)}
+              >
                 <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
                 <a href={item.url} target="_blank" rel="noreferrer">
                   {item.title}<ArrowUpRight size={13} />

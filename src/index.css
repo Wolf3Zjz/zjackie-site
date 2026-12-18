@@ -766,3 +766,42 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .news-rail, .news-rail-list li, .news-rail-live { animation: none; }
   .news-rail-list li, .news-rail-head a { transition: none; }
 }
+
+/* 资讯悬停卡片（正正定版）：悬停某条时其后出现圆角卡片，圆角与资讯
+   板块一致（24px），背景色对应日间/夜间（--paper：日间白、夜间深），
+   卡片是 GlassLayer tinted 宿主，质感与 swell 动效复刻液态玻璃按钮；
+   在条目间以弹簧曲线滑动。触摸无悬停时隐藏、不误触；多端适配。 */
+.news-rail-list { position: relative; }
+.news-rail-list li {
+  position: relative; z-index: 1; padding: 9px 8px;
+  transition: color .25s ease, border-bottom-color .25s ease;
+}
+.news-rail-list li:hover { transform: none; }
+.news-rail-list li.is-hovered {
+  color: var(--ink); border-bottom-color: transparent;
+}
+.news-rail-card .news-rail-list li.is-hovered a:hover { opacity: 1; }
+.news-rail-hover-card {
+  position: absolute; left: 0; right: 10px; z-index: 0;
+  border-radius: 24px; background: var(--paper); color: var(--ink);
+  pointer-events: none;
+  transition: top .45s cubic-bezier(.22, 1.2, .36, 1),
+    height .45s cubic-bezier(.22, 1.2, .36, 1);
+  animation: news-rail-hover-in .35s cubic-bezier(.22, 1.2, .36, 1) both;
+}
+@keyframes news-rail-hover-in {
+  from { opacity: 0; scale: .97; }
+  to { opacity: 1; scale: 1; }
+}
+@media (hover: none), (pointer: coarse) {
+  .news-rail-hover-card { display: none; }
+  .news-rail-list li.is-hovered { color: inherit; }
+}
+@media (max-width: 40rem) {
+  .news-rail-hover-card { right: 6px; }
+  .news-rail-list li { padding: 9px 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .news-rail-hover-card { animation: none; transition: none; }
+  .news-rail-list li { transition: none; }
+}
