@@ -18,29 +18,30 @@ for (let i = 2; i < process.argv.length; i++) {
   const a = process.argv[i]
   if (a === '--push') args.push = true
   else if (a === '--important') args.important = true
+  else if (a === '--refresh') args.refresh = true
   else if (a.startsWith('--')) args[a.slice(2)] = process.argv[++i]
 }
-if (!args.title || !args.url) {
-  console.error('需要 --title 和 --url')
+if (!args.refresh && (!args.title || !args.url)) {
+  console.error('需要 --title 和 --url（或 --refresh 只刷新现有条目摘要）')
   process.exit(2)
 }
 
 const MINOR_OR_RUMOR = /传闻|据传|网传|未经证实|未官宣|小更新|例行更新|版本更新|bug ?修复|修复了|优化了|界面调整/i
-if (!args.important) {
+if (!args.refresh && !args.important) {
   console.error('拒绝上贴：看板只登记重要资讯，确认重要后加 --important')
   process.exit(3)
 }
-if (MINOR_OR_RUMOR.test(args.title + ' ' + (args.text || ''))) {
+if (!args.refresh && MINOR_OR_RUMOR.test(args.title + ' ' + (args.text || ''))) {
   console.error('拒绝上贴：疑似小更新或传闻，不进看板')
   process.exit(3)
 }
 
-function grokSummary() {
+function grokSummary(title, source, text) {
   const model = process.env.XAI_MODEL || 'grok-4.7'
   const helper = join(process.env.HOME, 'workspace/custom-connectors/custom.xai/bin/xai.py')
   const out = execFileSync('python3', [helper, 'chat', '--model', model,
     '--system', '你是资讯编辑。用一到两句中文概括新闻，只写事实，不加评价，不超过90字。',
-    '--user', `标题：${args.title}\n来源：${args.source || ''}\n原文摘录：${args.text || '（无）'}`],
+    '--user', `标题：${title}\n来源：${source || ''}\n原文摘录：${text || '（无）'}`],
     { encoding: 'utf8', timeout: 180000 })
   const data = JSON.parse(out.trim().split('\n').pop())
   if (!data.content) throw new Error('Grok API 返回空摘要')
@@ -48,6 +49,25 @@ function grokSummary() {
 }
 
 const board = existsSync(boardPath) ? JSON.parse(readFileSync(boardPath, 'utf8')) : []
+
+if (args.refresh) {
+  // 只给现有条目重新生成真 Grok 摘要，不新增条目、不动发布时间。
+  for (const item of board) {
+    const { summary, summaryBy } = grokSummary(item.title, item.source, item.summary)
+    item.summary = summary
+    item.summaryBy = summaryBy
+    console.log('已刷新摘要:', item.title, '|', summaryBy)
+  }
+  writeFileSync(boardPath, JSON.stringify(board, null, 2) + '\n')
+  if (args.push) {
+    const git = (...a) => execFileSync('git', a, { cwd: root, stdio: 'inherit' })
+    git('add', 'public/news.json')
+    git('commit', '-m', 'news: refresh summaries with Grok')
+    git('push')
+    console.log('已推送，GitHub Pages 自动部署后看板更新。')
+  }
+  process.exit(0)
+}
 if (board.some(item => item.url === args.url)) {
   console.log('已在看板，去重跳过:', args.url)
   process.exit(0)
@@ -63,7 +83,7 @@ if (addedToday >= 3) {
 let summary = args.summary || ''
 let summaryBy = '编辑'
 try {
-  ;({ summary, summaryBy } = grokSummary())
+  ;({ summary, summaryBy } = grokSummary(args.title, args.source, args.text))
 } catch (err) {
   console.error('Grok 摘要失败，退回编辑摘要:', err.message)
   if (!summary) { summary = args.title; summaryBy = '标题（Grok 调用失败）' }
