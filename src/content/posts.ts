@@ -25,6 +25,202 @@ type Entry = {
 
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
+{
+  "slug": "apple-id-region-90-days",
+  "section": "notes",
+  "date": "2026-12-18",
+  "title": "突发！苹果收紧国区 Apple ID 限制，不能随便跨区了",
+  "summary": "苹果 12 月 17 日更新官方支持文档：切到中国大陆须绑 +86 手机号，切完锁 90 天，客服也跳不过；2027 年 1 月 21 日起切出后切回同样等 90 天。常跨区的人该改多账号分工了。",
+  "tags": [
+    "Apple",
+    "Apple ID",
+    "跨区",
+    "观察"
+  ],
+  "minutes": 3,
+  "detail": "Apple ID · 换区新规",
+  "cover": "images/apple-id-region/cover.svg",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "images/apple-id-region/cover.svg",
+      "alt": "苹果收紧国区 Apple ID 限制封面",
+      "caption": ""
+    },
+    {
+      "type": "p",
+      "text": "以前切区有多随便？设置里点几下，国区、美区、日区来回跳。下完 App 再切回来，全程也就几分钟。这条路，苹果刚给堵上了。"
+    },
+    {
+      "type": "p",
+      "text": "12 月 17 日，苹果更新了官方支持文档《更改 Apple 账户国家或地区》。新规就一句话：涉及中国大陆的换区，要等 90 天。不是传闻，官方原文写得明明白白，连客服都跳不过。"
+    },
+    {
+      "type": "h2",
+      "text": "官方新规，到底改了什么"
+    },
+    {
+      "type": "p",
+      "text": "第一，切到中国大陆，必须绑 +86 手机号，验证码直接发到这个号码上。第二，切完锁 90 天，只要把国家或地区改成了中国大陆，必须等满 90 天才能再改地点。第三，客服救不了你，官方原话：Apple 支持无法缩短或跳过等待期。"
+    },
+    {
+      "type": "p",
+      "text": "第四，明年还有一刀。从 2027 年 1 月 21 日起，从中国大陆切到其他国家或地区后，想切回中国大陆同样要等 90 天。不过等待期里，可以在其他国家或地区之间切。另外，家庭组织者换区触发 90 天，全家共享成员得跟着一起挨。"
+    },
+    {
+      "type": "h2",
+      "text": "90 天到底锁谁"
+    },
+    {
+      "type": "p",
+      "text": "锁的不是所有跨区，是涉及中国大陆的跨区。美区切日区、日区切港区，不受这条影响。真正被按住的，是拿一个账号在国区和外区之间反复横跳的人。至于临时出国旅行，本来也不需要更改账户地区。"
+    },
+    {
+      "type": "h2",
+      "text": "常跨区的人，现在怎么办"
+    },
+    {
+      "type": "p",
+      "text": "一、多账号分开养。国区号管 iCloud 和付款订阅，外区号用来下 App 和外区订阅，直接在 App Store 里切账号登录就行，别动主力号的地区。二、主力号别乱切，绑着 iCloud 照片、家人共享和长期订阅的号，切错了 90 天都回不来。"
+    },
+    {
+      "type": "p",
+      "text": "三、真要切，先过一遍清单：余额用完、订阅取消并等结束、预订/租借/退款全部结清、家人共享确认好、新地区付款方式备好、重要内容提前下载。想调整的，尽量在 2027 年 1 月 21 日之前把号养定。"
+    },
+    {
+      "type": "h2",
+      "text": "我的判断"
+    },
+    {
+      "type": "p",
+      "text": "国区 iCloud 由云上贵州运营，数据跨境本来就有合规边界。对苹果来说，账号地区是长期属性，不是给你随手切换的开关。普通用户基本无感，但跨区玩家的玩法得改改了——以后老老实实多账号分工，各待各区。"
+    },
+    {
+      "type": "p",
+      "text": "源：https://support.apple.com/zh-cn/118283"
+    }
+  ]
+},
+{
+  "slug": "muse-realtime-voice",
+  "section": "notes",
+  "date": "2026-12-18",
+  "title": "Meta 把 Muse 的嗓子拿出来卖了！1毛4一分钟",
+  "summary": "Meta 把 Muse 背后的实时语音模型 Muse Realtime Voice 向开发者开放，speech-to-speech 不绕文字，200+ 音色含普通话，0.02 美元/分钟按连接时长收费，沉默也走表。",
+  "tags": [
+    "AI 快讯",
+    "Meta",
+    "Muse",
+    "AI 语音"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/muse-realtime-voice/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Meta 把自家智能体的嗓子拆出来卖了。12 月 17 日，Muse 背后的实时语音模型 Muse Realtime Voice 向开发者开放。这不是文字转语音，是 speech-to-speech：听你说话、直接用语音回你，中间不绕文字。200+ 预置音色，训练覆盖 70+ 语言，官方验证 11 种含普通话，单次会话最长 60 分钟，Artificial Analysis 语音对语音指数 87 分。入口三条：Meta Model API、LiveKit、Pipecat，模型名 muse-realtime-voice-1.0，价格 0.02 美元/分钟按秒计费，约合人民币 1 毛 4。但坑要看清：按连接时长收费，沉默也照样走表，推理 token 还另外收费。想做语音助手、客服、陪聊的可以试，记得给沉默设超时断开。"
+    },
+    {
+      "type": "image",
+      "src": "images/muse-realtime-voice/card1.svg",
+      "alt": "Meta 把 Muse 的嗓子拿出来卖了！1毛4一分钟 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/muse-realtime-voice/card2.svg",
+      "alt": "Meta 把 Muse 的嗓子拿出来卖了！1毛4一分钟 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/muse-realtime-voice/card3.svg",
+      "alt": "Meta 把 Muse 的嗓子拿出来卖了！1毛4一分钟 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "chatgpt-dotmail",
+  "section": "notes",
+  "date": "2026-12-18",
+  "title": "实测：ChatGPT dot 邮箱，Plus 已领",
+  "summary": "12 月 15 日起 ChatGPT Plus 用户也能给 dot 领专属邮箱 @dotmail.com，转发或抄送就能派活，还能代发邮件、读回复；名字定了不能改。",
+  "tags": [
+    "AI 快讯",
+    "ChatGPT",
+    "OpenAI",
+    "AI 工具"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/chatgpt-dotmail/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "12月15日起，ChatGPT Plus 用户也能给自己的 dot 领专属邮箱，地址是 @dotmail.com。转发邮件、抄送它就能派活；Plus、Pro、Business 还能让它代发邮件、读回复。别人能回复，但只有主人能给它下指令，默认抄送你。直接让 dot 帮你设置，或进个人资料 Customize → Contact info → Email。名字定了不能改，选的时候想清楚。"
+    },
+    {
+      "type": "image",
+      "src": "images/chatgpt-dotmail/card1.svg",
+      "alt": "实测：ChatGPT dot 邮箱，Plus 已领 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/chatgpt-dotmail/card2.svg",
+      "alt": "实测：ChatGPT dot 邮箱，Plus 已领 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/chatgpt-dotmail/card3.svg",
+      "alt": "实测：ChatGPT dot 邮箱，Plus 已领 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "mistral5",
+  "section": "notes",
+  "date": "2026-12-18",
+  "title": "Mistral 5 开源了，95B 单卡就能跑",
+  "summary": "Mistral 放出 Mistral 5 Nano 与 Flash 开放权重预览版：Nano 95.2B 只激活 6.7B，一张 H100/H200 能跑；Flash 422B 主打编码智能体。厂商口径非独立复测，许可为修改版 MIT。",
+  "tags": [
+    "AI 快讯",
+    "Mistral",
+    "开源模型",
+    "大模型"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/mistral5/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Mistral 12 月 17 日放出 Mistral 5 Nano 与 Flash 两个开放权重预览版，权重直接上 Hugging Face。Nano 95.2B 总参、只激活 6.7B，一张 H100/H200 就能跑；Flash 422B、激活 24.1B，主打编码和智能体。两款都是文本＋图像输入、1M 上下文，与英伟达联合预训练。厂商口径 Flash 智能指数 40.4，贴近 DeepSeek V4.1-Flash-1214 的 40.6（非独立复测）。API 每百万 token 输入 $0.21、输出 $0.60，Nano 半价。注意还是 Preview，许可为修改版 MIT，MaaS 或年营收超 10 亿美元需另签商业许可。Hugging Face 搜 mistralai/NemoChonk。"
+    },
+    {
+      "type": "image",
+      "src": "images/mistral5/card1.svg",
+      "alt": "Mistral 5 开源了，95B 单卡就能跑 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/mistral5/card2.svg",
+      "alt": "Mistral 5 开源了，95B 单卡就能跑 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/mistral5/card3.svg",
+      "alt": "Mistral 5 开源了，95B 单卡就能跑 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
   {
     "slug": "ios-27-3-apple-intelligence",
     "section": "tests",
