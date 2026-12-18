@@ -173,15 +173,47 @@ export function NewsRail() {
   const listRef = useRef<HTMLOListElement>(null)
   const [nod, setNod] = useState(0)
   // 悬停卡片（正正定版）：鼠标悬停某条资讯时，该条后面出现圆角卡片，
-  // 圆角与资讯板块一致（24px），背景色对应日间/夜间（--paper），
+  // 圆角与资讯板块一致（24px），背景色与资讯板块日夜配色对调
+  // （--news-hover-bg：日间浅蓝、夜间深蓝，不用白卡/黑卡），
   // 动效复刻液态玻璃：卡片本身就是 GlassLayer tinted 宿主（同「浏览
   // 最新实测」按钮，restHeight=48 绝对像素），换条时 nod 触发与悬停
   // 完全相同的 swell 膨胀，卡片在条目间以弹簧曲线滑动。触摸设备
   // 无悬停不触发（matchMedia 把关 + CSS hover:none 隐藏），不误触。
-  const [hover, setHover] = useState<{ id: string; top: number; height: number } | null>(null)
-  const showHover = (item: NewsItem, li: HTMLLIElement) => {
+  // 悬停标识用条目序号不用 item.id：同源资讯 id 会重复（URL 前缀截断），
+  // 用 id 会让同 id 的其他条目一起翻色（正正截图指出）。
+  const [hover, setHover] = useState<{ index: number; top: number; height: number } | null>(null)
+  const pointerRef = useRef<{ x: number; y: number } | null>(null)
+  const showHover = (index: number, li: HTMLLIElement) => {
     if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return
-    setHover({ id: item.id, top: li.offsetTop, height: li.offsetHeight })
+    setHover(h =>
+      h && h.index === index && h.top === li.offsetTop && h.height === li.offsetHeight
+        ? h
+        : { index, top: li.offsetTop, height: li.offsetHeight },
+    )
+  }
+  // 滚动中悬停卡保持跟随（正正指出滚动时卡片动效消失）：滚轮滚动时
+  // 光标不动、条目在光标下移动，浏览器不补发 mouseenter，旧卡随内容
+  // 滚走。滚动事件里按光标位置重算光标下条目并把卡挪过去（nod 随
+  // 序号变化重播 swell）；滚动期间给列表加 is-scrolling 关掉滑动过渡
+  // 防拖尾，停滚 150ms 后恢复弹簧滑动。
+  const scrollIdleRef = useRef<number | undefined>(undefined)
+  const onListScroll = () => {
+    const el = listRef.current
+    const pointer = pointerRef.current
+    if (!el) return
+    el.classList.add('is-scrolling')
+    window.clearTimeout(scrollIdleRef.current)
+    scrollIdleRef.current = window.setTimeout(() => el.classList.remove('is-scrolling'), 150)
+    if (!pointer) return
+    const lis = el.querySelectorAll<HTMLLIElement>(':scope > li')
+    for (let i = 0; i < lis.length; i++) {
+      const rect = lis[i].getBoundingClientRect()
+      if (pointer.y >= rect.top && pointer.y < rect.bottom && pointer.x >= rect.left && pointer.x < rect.right) {
+        showHover(i, lis[i])
+        return
+      }
+    }
+    setHover(null)
   }
   // 滚动完全分开（正正定版）：光标在资讯卡上时滚轮只滚资讯列表，
   // 滚到尽头也不接力网页；网页滚动靠光标移出卡片。触摸/触控板
@@ -282,7 +314,13 @@ export function NewsRail() {
         {failed && !items && <p className="muted">资讯加载失败，稍后自动重试。</p>}
         {!items && !failed && <p className="muted">加载中…</p>}
         <div className="news-rail-scroll">
-          <ol ref={listRef} className="news-rail-list" onMouseLeave={() => setHover(null)}>
+          <ol
+            ref={listRef}
+            className="news-rail-list"
+            onMouseMove={e => { pointerRef.current = { x: e.clientX, y: e.clientY } }}
+            onMouseLeave={() => { pointerRef.current = null; setHover(null) }}
+            onScroll={onListScroll}
+          >
             {hover && (
               <div
                 data-glass-host=""
@@ -290,16 +328,16 @@ export function NewsRail() {
                 className="news-rail-hover-card"
                 style={{ top: hover.top, height: hover.height }}
               >
-                <GlassLayer material="tinted" pull restHeight={48} nod={hover.id} />
+                <GlassLayer material="tinted" pull restHeight={48} nod={hover.index} />
               </div>
             )}
             {recent.map((item, i) => (
               <li
-                key={item.id}
-                className={hover?.id === item.id ? 'is-hovered' : undefined}
+                key={`${item.id}-${i}`}
+                className={hover?.index === i ? 'is-hovered' : undefined}
                 style={{ animationDelay: `${i * 70}ms` }}
-                onMouseEnter={e => showHover(item, e.currentTarget)}
-                onFocus={e => showHover(item, e.currentTarget)}
+                onMouseEnter={e => showHover(i, e.currentTarget)}
+                onFocus={e => showHover(i, e.currentTarget)}
                 onBlur={() => setHover(null)}
               >
                 <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
