@@ -583,8 +583,11 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .news-strip time { display: none; }
 }
 
-/* 首页右栏资讯板：热门标签/年份下方，液态玻璃压缩卡，随页面滚动 */
+/* 首页右栏资讯板：热门标签/年份下方，液态玻璃压缩卡；宽屏 sticky 跟随窗口，窄屏不粘 */
 .news-rail { display: block; margin-top: 28px; animation: news-rail-in .55s cubic-bezier(.22, 1.2, .36, 1) both; }
+@media (width >= 64rem) {
+  .news-rail { position: sticky; top: 96px; }
+}
 @keyframes news-rail-in {
   from { opacity: 0; transform: translateY(14px) scale(.99); }
   to { opacity: 1; transform: none; }
