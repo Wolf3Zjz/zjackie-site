@@ -76,7 +76,7 @@ export function NewsBoard() {
     <div className="collection">
       <div className="page-intro">
         <h1>实时资讯</h1>
-        <p>哨兵盯梢国内外 AI 与科技动态，命中核实后自动上贴，摘要由 Grok 生成。</p>
+        <p>哨兵盯梢国内外 AI 与科技动态，命中核实后自动上贴；摘要由 Grok 或布鲁斯撰写，Grok 每日上限 5 条。</p>
       </div>
       {failed && <p>资讯加载失败，刷新试试。</p>}
       {!items && !failed && <p className="muted">加载中…</p>}
@@ -217,7 +217,7 @@ export function NewsRail() {
           ))}
         </ol>
         {items && recent.length === 0 && <p className="muted">最近三天暂无资讯。</p>}
-        <p className="news-rail-foot">赛琳娜哨兵登记 · 摘要由 Grok 生成</p>
+        <p className="news-rail-foot">赛琳娜哨兵登记 · 摘要 Grok/布鲁斯</p>
       </div>
     </aside>
     </>
