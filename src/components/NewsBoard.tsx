@@ -83,40 +83,37 @@ export function NewsRail() {
   const { items, failed } = useNews()
   const cutoff = Date.now() - 3 * 24 * 60 * 60 * 1000
   const recent = (items ?? []).filter(item => new Date(item.publishedAt).getTime() >= cutoff).slice(0, 6)
-  // sticky 吸附碰撞：哨兵越过 sticky 顶线（96px）即吸附瞬间，触发液态玻璃弹性回弹
+  // sticky 吸附瞬间：哨兵越过 sticky 顶线（96px）即吸附，触发与悬停完全相同的
+  // swell 膨胀（GlassLayer 的 nod：同弹簧、同幅度、同时长，无压扁回弹）
   const sentinelRef = useRef<HTMLDivElement>(null)
-  const [snapping, setSnapping] = useState(false)
+  const [nod, setNod] = useState(0)
   useEffect(() => {
     const el = sentinelRef.current
     if (!el) return
     let wasStuck: boolean | null = null
-    let timer = 0
     const io = new IntersectionObserver(
       ([entry]) => {
         const stuck = !entry.isIntersecting && entry.boundingClientRect.top < 96
         if (wasStuck === false && stuck && window.matchMedia('(width >= 64rem)').matches) {
-          setSnapping(false)
-          requestAnimationFrame(() => setSnapping(true))
-          window.clearTimeout(timer)
-          timer = window.setTimeout(() => setSnapping(false), 780)
+          setNod(n => n + 1)
         }
         wasStuck = stuck
       },
       { rootMargin: '-97px 0px 0px 0px', threshold: 0 },
     )
     io.observe(el)
-    return () => { io.disconnect(); window.clearTimeout(timer) }
+    return () => io.disconnect()
   }, [])
   return (
     <>
     <div ref={sentinelRef} className="news-rail-sentinel" aria-hidden="true" />
-    <aside className={`news-rail${snapping ? ' news-rail-snap' : ''}`} aria-label="实时资讯">
+    <aside className="news-rail" aria-label="实时资讯">
       {/* 直接复刻 Hero「浏览最新实测」GlassButton 的宿主代码：material="tinted" + bg-primary
           text-primary-foreground + GlassLayer pull，质感与悬停/按压/拖拽动效走同一引擎。
           restHeight=48 是按钮的绝对高度（h-12）：边缘厚度、高光、阴影、swell 幅度
           都按按钮的绝对像素绘制，不随卡片尺寸按比例放大（否则边会厚得不适）。 */}
       <div data-glass-host="" className="news-rail-card bg-primary text-primary-foreground">
-        <GlassLayer material="tinted" pull restHeight={48} />
+        <GlassLayer material="tinted" pull restHeight={48} nod={nod} />
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>

@@ -193,6 +193,12 @@ export type GlassLayerProps = {
   /** How long a pulse stays swollen before it lets go, in seconds (default 0.16: a nod). */
   pulseHold?: number
   /**
+   * Change it (a counter) and the glass answers once with a hover's swell alone — same
+   * springs, amplitude and timing as pointing at it, no press on top (unlike `pulse`).
+   * Nothing happens on mount, or under reduced motion.
+   */
+  nod?: unknown
+  /**
    * Hold the glass and drag: it follows the pointer a little way through a rubber band (small glass
    * from where it was pressed, larger glass once the pointer is past its edge), stretches along the
    * pull and thins across it, and swings back like gel when let go. The host is moved and scaled
@@ -520,6 +526,7 @@ export function GlassLayer({
   swell = true,
   pulse,
   pulseHold,
+  nod,
   pull = true,
   restHeight,
   optics,
@@ -555,6 +562,13 @@ export function GlassLayer({
     lastPulse.current = pulse
     pulseRef.current?.()
   }, [pulse])
+  // A nod plays when the value changes, never for the one the glass was mounted with.
+  const lastNod = useRef(nod)
+  useEffect(() => {
+    if (Object.is(lastNod.current, nod)) return
+    lastNod.current = nod
+    nodRef.current?.()
+  }, [nod])
 
   useEffect(() => {
     const canvas = canvasRef.current

@@ -593,20 +593,6 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   to { opacity: 1; transform: none; }
 }
 .news-rail-sentinel { height: 1px; margin-bottom: -1px; pointer-events: none; }
-/* sticky 吸附瞬间液态碰撞：撞上顶线先压扁、再弹簧回弹晃动衰减 */
-.news-rail-snap .news-rail-card {
-  transform-origin: 50% 0;
-  animation: news-rail-snap .76s cubic-bezier(.22, 1.35, .36, 1) both;
-}
-@keyframes news-rail-snap {
-  0% { transform: translateY(0) scale(1, 1); }
-  14% { transform: translateY(7px) scale(1.028, .938); }
-  32% { transform: translateY(-4px) scale(.986, 1.032); }
-  50% { transform: translateY(3px) scale(1.014, .978); }
-  66% { transform: translateY(-2px) scale(.995, 1.012); }
-  82% { transform: translateY(1px) scale(1.004, .994); }
-  100% { transform: translateY(0) scale(1, 1); }
-}
 .news-rail-card {
   /* 质感与动效全部来自 GlassLayer tinted 引擎（同「浏览最新实测」按钮），
      这里只留卡片尺寸：圆角、内边距。背景色由 bg-primary 提供，引擎读取后绘制。 */
@@ -666,6 +652,6 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 .news-rail-meta { font-size: 11px !important; -webkit-line-clamp: 1 !important; }
 .news-rail-foot { margin: 8px 0 2px; font-size: 11px; color: var(--muted); text-align: center; }
 @media (prefers-reduced-motion: reduce) {
-  .news-rail, .news-rail-list li, .news-rail-live, .news-rail-snap .news-rail-card { animation: none; }
+  .news-rail, .news-rail-list li, .news-rail-live { animation: none; }
   .news-rail-list li, .news-rail-head a { transition: none; }
 }
