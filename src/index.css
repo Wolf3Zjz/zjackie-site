@@ -608,41 +608,19 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   100% { transform: translateY(0) scale(1, 1); }
 }
 .news-rail-card {
+  /* 质感与动效全部来自 GlassLayer tinted 引擎（同「浏览最新实测」按钮），
+     这里只留卡片尺寸：圆角、内边距。背景色由 bg-primary 提供，引擎读取后绘制。 */
   position: relative;
-  border-radius: 28px; padding: 16px 18px 12px; color: #fff;
-  /* 深蓝实色 + 顶部光泽：上亮下深的胶囊按钮质感 */
-  background-color: #2e5f87;
-  background-image: linear-gradient(180deg, #40779f 0%, #2e5f87 34%, #265173 72%, #1f4563 100%);
-  transition: transform .45s cubic-bezier(.22, 1.4, .36, 1), box-shadow .45s ease;
-  box-shadow:
-    inset 0 1.5px 0 rgba(255,255,255,.55),
-    inset 0 12px 18px -10px rgba(255,255,255,.45),
-    inset 0 -14px 20px -12px rgba(8,28,44,.55),
-    inset 1px 0 0 rgba(255,255,255,.18),
-    inset -1px 0 0 rgba(8,28,44,.25),
-    0 18px 36px -14px rgba(31,69,99,.45),
-    0 30px 56px -24px rgba(31,69,99,.35);
+  border-radius: 28px; padding: 16px 18px 12px;
 }
-.news-rail-card:hover { transform: scale(1.018); }
-/* 顶部光泽带：胶囊按钮的反光面 */
-.news-rail-card::after {
-  content: ""; position: absolute; inset: 3px 4px auto; height: 46%;
-  border-radius: 24px 24px 60px 60px / 24px 24px 34px 34px;
-  background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.10) 55%, transparent);
-  pointer-events: none;
-}
-.news-rail-card h2, .news-rail-card .news-rail-list a { color: #fff; }
-.news-rail-card .news-rail-head a { color: #cfe7f7; }
+.news-rail-card h2, .news-rail-card .news-rail-list a { color: inherit; }
+.news-rail-card .news-rail-head a { color: inherit; opacity: .85; }
 .news-rail-card time, .news-rail-card .news-rail-list p,
 .news-rail-card .news-rail-meta, .news-rail-card .news-rail-foot,
-.news-rail-card .muted { color: rgba(255,255,255,.78); }
-.news-rail-card .news-rail-list li { border-bottom-color: rgba(255,255,255,.18); }
-.news-rail-card .news-rail-list a:hover { color: #d9eefb; }
-.news-rail-card .news-rail-live { background: #bfe0f4; }
-:root.dark .news-rail-card {
-  background-color: #275578;
-  background-image: linear-gradient(180deg, #356b92 0%, #275578 34%, #1f4767 72%, #183a56 100%);
-}
+.news-rail-card .muted { color: inherit; opacity: .78; }
+.news-rail-card .news-rail-list li { border-bottom-color: color-mix(in srgb, currentColor 18%, transparent); }
+.news-rail-card .news-rail-list a:hover { opacity: .85; }
+.news-rail-card .news-rail-live { background: currentColor; }
 .news-rail-head { display: flex; align-items: center; gap: 8px; }
 .news-rail-head h2 { font-size: .95rem; margin: 0; min-height: 0; padding: 0; border: 0; }
 .news-rail-head a {

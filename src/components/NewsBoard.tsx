@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Radio } from 'lucide-react'
+import { GlassLayer } from './liquid-glass'
 
 export type NewsItem = {
   id: string
@@ -110,8 +111,10 @@ export function NewsRail() {
     <>
     <div ref={sentinelRef} className="news-rail-sentinel" aria-hidden="true" />
     <aside className={`news-rail${snapping ? ' news-rail-snap' : ''}`} aria-label="实时资讯">
-      {/* 深蓝实色光泽胶囊质感（同站内 tinted 深蓝按钮）：深蓝底+顶部光泽，白字保可读 */}
-      <div className="news-rail-card">
+      {/* 直接复刻 Hero「浏览最新实测」GlassButton 的宿主代码：material="tinted" + bg-primary
+          text-primary-foreground + GlassLayer pull，质感与悬停/按压/拖拽动效走同一引擎 */}
+      <div data-glass-host="" className="news-rail-card bg-primary text-primary-foreground">
+        <GlassLayer material="tinted" pull />
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>
