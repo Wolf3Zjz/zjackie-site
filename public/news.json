@@ -1,6 +1,15 @@
 [
   {
     "id": "2026-12-18-aHR0cHM6Ly93",
+    "title": "Anthropic 英国员工平均薪酬约 120 万英镑（单源未证实）",
+    "summary": "Bloomberg Tech 报道 Anthropic 英国员工平均薪酬约 120 万英镑，原文付费墙未核细节，单源未证实；对照其 2024 年申报约 56 万英镑/人、OpenAI 伦敦员工去年约 230 万英镑。",
+    "source": "Bloomberg（单源未证实）",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
+    "publishedAt": "2026-12-18T10:34:48.721Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-18-aHR0cHM6Ly93",
     "title": "OpenAI 发布首份公共利益影响力报告：周活超 12 亿",
     "summary": "OpenAI12月17日发布重组后首份公共利益影响力报告：截至2026年10月周活超12亿，覆盖180个国家和地区；逾九成用免费方案，每周超3亿人问健康问题。数据自报未经独立审计。",
     "source": "IT之家 / OpenAI",
