@@ -834,7 +834,7 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
    1) 横条圆点随当天条目数无限增长（20+ 个），flex-shrink:0 把标题挤到看不见；
       手机端隐藏圆点、标题占满剩余宽度单条轮播可读，桌面端圆点封顶防溢出。
    2) 触摸端 :hover 粘滞 + tap 高亮让资讯栏一点变白：hover 效果只给真鼠标，
-      触摸点按无高亮、直接跳转（玻璃 swell 已在 NewsBoard 按 pointer 类型关）。
+      触摸点按无高亮、直接跳转（玻璃 swell 触摸端视觉层膨胀，见文末）。
    3) 资讯栏手机端挪到页面最底部（文章流与标签之后，order:99），
       列表高度封顶 340px，不再整屏嵌套滚动困住手指。 */
 .news-strip-dots { max-width: 72px; overflow: hidden; }
@@ -850,9 +850,12 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .news-rail-list { max-height: 340px; }
 }
 @media (hover: none), (pointer: coarse) {
-  /* 触摸反馈：按压条目出同圆角浅蓝卡面（同悬停卡配色），松手恢复，不变白 */
-  .news-rail-list li:active { background: var(--news-hover-bg); color: var(--news-hover-ink); border-radius: 24px; }
-  .news-rail-list li:active a, .news-rail-list li:active time, .news-rail-list li:active p { color: var(--news-hover-ink); opacity: 1; }
+  /* 触摸反馈：按压条目出同圆角浅蓝卡面（同悬停卡配色），松手恢复，不变白；
+     is-pressed 由 JS 记（:active 在触摸滚动容器里不触发），:active 作兜底 */
+  /* 特异性须压过上面的 li:not(.is-hovered) color:inherit，否则字色不翻 */
+  .news-rail-card .news-rail-list li:active, .news-rail-card .news-rail-list li.is-pressed { background: var(--news-hover-bg); color: var(--news-hover-ink); border-radius: 24px; }
+  .news-rail-card .news-rail-list li:active a, .news-rail-card .news-rail-list li:active time, .news-rail-card .news-rail-list li:active p,
+  .news-rail-card .news-rail-list li.is-pressed a, .news-rail-card .news-rail-list li.is-pressed time, .news-rail-card .news-rail-list li.is-pressed p { color: var(--news-hover-ink); opacity: 1; }
   .news-rail-list li:hover { transform: none; }
   .news-rail-card .news-rail-list a:hover,
   .news-rail-list a:hover { color: inherit; opacity: 1; }
@@ -865,8 +868,12 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   }
 }
 
-/* 资讯栏触摸滑动修复（2026-12-19 正正手机实证滑不动）：列表与卡面明确
-   pan-y，把上下滑动手势交给浏览器原生滚动；玻璃按压膨胀已在 NewsBoard
-   按 pointer 关（pressGrow），宿主 scale 不再取消 iOS 滚动手势。 */
+/* 资讯动效与滑动同时保持（2026-12-19 正正两轮实证：动效没了/滑不动，
+   要求同时保持）：顶栏、卡面、列表明确 pan-y，上下滑动交给浏览器原生
+   滚动；玻璃 swell/按压膨胀全端保留，触摸端只在 canvas 视觉层膨胀、
+   宿主不 scale（pressGrow=false 的新语义），不取消 iOS 滚动手势。 */
+.news-strip { touch-action: pan-y; }
 .news-rail-card { touch-action: pan-y; }
 .news-rail-list { touch-action: pan-y; }
+/* 条目按压浅蓝卡面平滑进出（同悬停卡配色），松手恢复，不变白 */
+.news-rail-list li { transition: color .25s ease, border-bottom-color .25s ease, background-color .18s ease; }

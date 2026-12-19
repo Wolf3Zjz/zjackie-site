@@ -186,9 +186,11 @@ export type GlassLayerProps = {
   swell?: boolean
   /** Press flash light (default). `false` keeps swell/press motion but no white glow — large touch surfaces. */
   pressLight?: boolean
-  /** Grow when pressed (default). `false` keeps hover/nod swell but a press does not scale the
-   *  host — for glass wrapping a scrollable area, where the press scale cancels the native
-   *  touch-scroll gesture on iOS and the inner list cannot be swiped. */
+  /** Grow when pressed (default): the host itself scales with the swell. `false` keeps the
+   *  full swell — hover, nod and press springs all run and the glass body expands in its
+   *  canvas (the visual layer) — but the host is never scaled. For glass wrapping a
+   *  scrollable area: scaling the host cancels the native touch-scroll gesture on iOS and
+   *  the inner list cannot be swiped, while the visual-only swell coexists with scrolling. */
   pressGrow?: boolean
   /**
    * Change it (a counter) and the glass answers once: it swells as if hovered and pressed for a
@@ -750,7 +752,11 @@ export function GlassLayer({
         const a = stepSpring(press, down ? 1 : 0, SPRINGS.press, dt)
         const b = stepSpring(growX, hov, SPRINGS.hoverX, dt)
         const c = stepSpring(growY, hov, SPRINGS.hoverY, dt)
-        const d = stepSpring(scale, target, SPRINGS.press, dt)
+        // pressGrow=false: the press/hover springs above still run and the lens expands
+        // in the canvas (k/grow are divided by this scale, so at 1 the glass body itself
+        // grows past the host's box), but the host scale stays 1 — scaling the host is
+        // what cancels iOS touch scrolling, the visual swell does not.
+        const d = stepSpring(scale, pressGrow ? target : 1, SPRINGS.press, dt)
         const apart = dropletRef.current === 'apart' && view.visible && !pressed
         const row = buds.length > 0
         let e = hasDroplet ? stepSpring(drop, apart ? 1 : 0, row ? (apart ? SPRINGS.budBody : SPRINGS.budIn) : apart ? SPRINGS.dropletOut : SPRINGS.dropletIn, dt) : false
@@ -769,7 +775,8 @@ export function GlassLayer({
         const by = bend * PULSE_BEND.amount * 2 * HOVER_GROW
         setBend(bend ? `${(1 + (by * (growX.x - bendFrom) * h) / Math.max(w, 1)).toFixed(4)} ${(1 + by * (growY.x - bendFrom)).toFixed(4)}` : '')
         // The engine writes the host's scale: this, times the stretch of a pull.
-        view.grow = scale.x
+        // Visual-only swell (pressGrow=false) never scales the host.
+        view.grow = pressGrow ? scale.x : 1
         const fading = 1 - colorT > 0.004
         colorT = fading ? colorT + (1 - colorT) * Math.min(1, dt * 14) : 1
         return a || b || c || d || e || greeting || nodding || nodDue || bend > 0 || fading || (clear && live && view.visible)
@@ -918,8 +925,15 @@ export function GlassLayer({
         const bezel = bevelWidth > 0 ? { depth: bevelWidth, bend: (tuned?.refraction ?? 2) * 0.5 * bevelWidth, zoom: tuned?.zoom, split: 0.2 * Math.max(0, tuned?.dispersion ?? 0.6), shine: tuned?.rimShine } : undefined
         // (One that bends the other way reads the page past its own edge: room for that.)
         const outward = bezel && bezel.bend < 0 ? Math.ceil(-bezel.bend) + 2 : 0
-        const besideFor = (stretch: number) => Math.max(8, Math.ceil(reach * (1 + stretch) - w / 2 + 2), melt, swing, beside, outward, budSide ? Math.ceil(Math.abs(budSide)) + 10 : 0)
-        const aboveFor = (stretch: number) => Math.max(10, Math.ceil(hy * (1 + stretch) - h / 2 + 2), melt, Math.ceil(beside / 3), outward, budRise ? Math.ceil(budRise) + 10 : 0)
+        // Visual-only swell (pressGrow=false): the glass body itself expands past the
+        // host's box, so reserve room for its fullest swell up front — a canvas sized
+        // to the resting glass would clip the expansion (and resizing it mid-swell
+        // would repaint from scratch every frame).
+        const swellK = Math.min(PRESS_SCALE, maxScale())
+        const reachPad = pressGrow ? reach : Math.max(reach, (w / 2) * swellK + grow)
+        const hyPad = pressGrow ? hy : Math.max(hy, (h / 2) * swellK + grow)
+        const besideFor = (stretch: number) => Math.max(8, Math.ceil(reachPad * (1 + stretch) - w / 2 + 2), melt, swing, beside, outward, budSide ? Math.ceil(Math.abs(budSide)) + 10 : 0)
+        const aboveFor = (stretch: number) => Math.max(10, Math.ceil(hyPad * (1 + stretch) - h / 2 + 2), melt, Math.ceil(beside / 3), outward, budRise ? Math.ceil(budRise) + 10 : 0)
         const padX = besideFor(most)
         const above = aboveFor(most)
         // Below the glass the canvas keeps room for its drop shadow. Glass that casts none (a card:
@@ -1257,13 +1271,20 @@ export function GlassLayer({
       dirty()
     })
     const unlit = () => lightOf.delete(host)
-    const onDown = () => {
-      if (!swell || !pressGrow || isDisabled()) return
+    const onDown = (e: PointerEvent) => {
+      if (!swell || isDisabled()) return
+      // Touch has no hover: a press also raises the hover swell, so the glass
+      // answers a finger the way it answers a mouse. With pressGrow=false this
+      // is visual-only (canvas), the host is not scaled and native scrolling
+      // is untouched; iOS fires pointercancel when the scroll takes over,
+      // which lets the swell spring back while the list keeps scrolling.
       pressed = true
+      if (e.pointerType !== 'mouse') hovered = true
       engine.wake()
     }
-    const onUp = () => {
+    const onUp = (e: PointerEvent) => {
       pressed = false
+      if (e.pointerType !== 'mouse') hovered = false
       engine.wake()
     }
     const onEnter = (e: PointerEvent) => {

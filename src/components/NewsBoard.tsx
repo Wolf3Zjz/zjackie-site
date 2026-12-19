@@ -64,10 +64,12 @@ function onVisible() {
   if (document.visibilityState === 'visible') loadNews()
 }
 
-// 液态玻璃动效全端保留（正正指出手机端动效没了）：swell/nod 不按 pointer 关；
-// 触摸端只关按压白光（pressLight，整卡变白的元凶）、拖拽拉扯（pull）与
-// 按压膨胀（pressGrow：宿主 scale 会取消 iOS 原生滚动手势，资讯列表滑不动，
-// 正正手机实证），真鼠标保持原样全开。
+// 液态玻璃动效全端保留且与滑动同时成立（正正两轮实证：先是动效没了、
+// 后是列表滑不动，要求同时保持）：swell/nod/按压弹簧不按 pointer 关，
+// 触摸按下同样膨胀；触摸端只关按压白光（pressLight，整卡变白的元凶）与
+// 拖拽拉扯（pull，会跟滚动手势抢），pressGrow=false 改为视觉层膨胀——
+// 玻璃体在 canvas 里长大、宿主不 scale（宿主 scale 才会取消 iOS 原生滚动
+// 手势），所以动效在、列表照样能滑。真鼠标保持原样全开（宿主跟随膨胀）。
 function useFinePointer() {
   const [fine, setFine] = useState(
     () => typeof window !== 'undefined' && window.matchMedia('(hover: hover) and (pointer: fine)').matches,
@@ -79,6 +81,29 @@ function useFinePointer() {
     return () => mq.removeEventListener('change', onChange)
   }, [])
   return fine
+}
+
+// 入视 nod：手机没有 hover，顶栏/资讯栏滑进视口时播一次 hover 同款 swell，
+// 让玻璃动效在触摸端也看得见（之后靠按压膨胀）。每次进入视口播一次，
+// 离开再回来重播；reduced-motion 时 GlassLayer 自己不播。
+function useVisibleNod<T extends HTMLElement>() {
+  const ref = useRef<T>(null)
+  const [nod, setNod] = useState(0)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    let wasVisible = false
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !wasVisible) setNod(n => n + 1)
+        wasVisible = entry.isIntersecting
+      },
+      { threshold: 0.35 },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+  return { ref, nod }
 }
 
 function stamp(iso: string) {
@@ -126,6 +151,7 @@ export function NewsStrip() {
     return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate()
   })
   const [paused, setPaused] = useState(false)
+  const { ref: stripRef, nod: stripNod } = useVisibleNod<HTMLAnchorElement>()
   if (list.length === 0) return null
   const current = list[0]
   // 左右滚动（marquee）：当天条目横向排成一条长带、复制一份无缝循环，
@@ -133,6 +159,7 @@ export function NewsStrip() {
   const loop = [...list, ...list]
   return (
     <a
+      ref={stripRef}
       data-glass-host=""
       className="news-strip bg-primary text-primary-foreground"
       href="#/news"
@@ -142,7 +169,7 @@ export function NewsStrip() {
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
-      <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} pressGrow={finePointer} restHeight={48} />
+      <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} pressGrow={finePointer} restHeight={48} nod={stripNod} />
       <Radio size={16} />
       <span className="news-strip-label">实时资讯</span>
       <span className="news-strip-viewport" aria-hidden="true">
@@ -197,6 +224,9 @@ export function NewsRail() {
   // 都递增 swellCount，触发 GlassLayer 的 nod（按钮悬停同款 swell；
   // 不用 pulse 按压幅度——窄卡上 scale 冲到 1.065 会被列表裁切）并用 WAAPI 给卡面补一段可见的
   // scale 膨胀回弹（独立 scale 属性，不与引擎 transform 打架）。
+  // 触摸按压浅蓝卡面：:active 在触摸滚动容器里不触发（浏览器等滚动判定），
+  // 改 JS 记按压条目，pointerup/cancel（滚动接管）即清，松手恢复不变白。
+  const [pressedIndex, setPressedIndex] = useState<number | null>(null)
   const hoverRef = useRef<{ index: number; top: number; height: number } | null>(null)
   const lastHoverRef = useRef<{ index: number; top: number; height: number } | null>(null)
   const hoverCardRef = useRef<HTMLDivElement>(null)
@@ -337,6 +367,22 @@ export function NewsRail() {
     io.observe(el)
     return () => io.disconnect()
   }, [])
+  // 入视 nod（同顶栏）：资讯栏滑进视口播一次 swell，手机端在页面底部，
+  // 滑到底就能看见玻璃膨胀；桌面端与 sticky 吸附 nod 共用同一计数。
+  useEffect(() => {
+    const el = cardRef.current
+    if (!el) return
+    let wasVisible = false
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !wasVisible) setNod(n => n + 1)
+        wasVisible = entry.isIntersecting
+      },
+      { threshold: 0.2 },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
   return (
     <>
     <div ref={sentinelRef} className="news-rail-sentinel" aria-hidden="true" />
@@ -381,11 +427,15 @@ export function NewsRail() {
             {recent.map((item, i) => (
               <li
                 key={`${item.id}-${i}`}
-                className={hover?.index === i ? 'is-hovered' : undefined}
+                className={[hover?.index === i ? 'is-hovered' : '', pressedIndex === i ? 'is-pressed' : ''].join(' ').trim() || undefined}
                 style={{ animationDelay: `${i * 70}ms` }}
                 onMouseEnter={e => showHover(i, e.currentTarget)}
                 onFocus={e => showHover(i, e.currentTarget)}
                 onBlur={() => setHoverState(null)}
+                onPointerDown={e => { if (e.pointerType !== 'mouse') setPressedIndex(i) }}
+                onPointerUp={() => setPressedIndex(null)}
+                onPointerCancel={() => setPressedIndex(null)}
+                onPointerLeave={() => setPressedIndex(null)}
               >
                 <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
                 <a href={item.url} target="_blank" rel="noreferrer">
