@@ -1,5 +1,185 @@
 [
   {
+    "id": "2026-12-19-ithome-375",
+    "title": "民间 PC 移植版《GTA 6》Mod 放飞：买房、全城热舞（单源未证实）",
+    "summary": "IT之家转述 Kotaku 12月18日报道：GTA 6 尚未官方登陆 PC，民间非官方 PC 移植已衍生大量 Mod，包括《堡垒之夜》舞蹈触发 NPC 群舞、房屋购买与装饰、领养宠物狗、多人联机与蛛网摆荡等尝试。单源未证实，未做二次交叉证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/375.htm",
+    "publishedAt": "2026-12-19T01:05:52.069Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-374",
+    "title": "Anthropic CEO 阿莫迪批评同行：有的 CEO“凌驾于法律之上”（单源未证实）",
+    "summary": "IT之家转述《商业内幕》18日报道：阿莫迪在播客采访中批评科技公司以个人为中心，称有些“不可或缺”的 CEO 即便做错事公司也不得不请回，“凌驾于法律之上”；他称自己更像 Anthropic 的守护者，希望淡化个人色彩。单源未证实，未做二次交叉证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/374.htm",
+    "publishedAt": "2026-12-19T01:05:51.969Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-bloomberg-amazon-vistra-nuclear",
+    "title": "亚马逊计划支持 Vistra 在宾夕法尼亚州的核电项目（单源未证实）",
+    "summary": "Bloomberg Tech 标题称亚马逊计划支持 Vistra 在宾夕法尼亚州的核电项目。哨兵 RSS 抓取，未做二次交叉证实，只按标题口径登记、不扩写。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+    "publishedAt": "2026-12-19T00:50:51.866Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-373",
+    "title": "波兰两大能源巨头先后遭网络攻击，加油站刷卡瘫痪（单源未证实）",
+    "summary": "IT之家标题称波兰两大能源巨头先后遭遇网络攻击，加油站刷卡瘫痪、客户数据面临泄露，政府启动危机应对机制。哨兵 RSS 抓取，未做二次交叉证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/373.htm",
+    "publishedAt": "2026-12-19T00:50:51.766Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-372",
+    "title": "美国国家安全局警告 AI 威胁后，微软将加速部署后量子加密（单源未证实）",
+    "summary": "IT之家标题称美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术。哨兵 RSS 抓取，未做二次交叉证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/372.htm",
+    "publishedAt": "2026-12-19T00:50:51.666Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-371",
+    "title": "iOS 27.4 拟为 iPhone Duo 带来“无感”密码自动填充（单源未证实）",
+    "summary": "IT之家标题称 iOS 27.4 拟为苹果 iPhone Duo 带来“无感”自动填充，填密码不用再戳屏幕确认。哨兵 RSS 抓取，未做二次交叉证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/371.htm",
+    "publishedAt": "2026-12-19T00:50:51.566Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-370",
+    "title": "苹果 1.107 亿美元专利罚单被撤，改判仅需象征性支付 2 美元（单源未证实）",
+    "summary": "IT之家标题称苹果在美国特拉华州 1.107 亿美元专利罚单被撤，法官改判仅需象征性支付 2 美元。哨兵 RSS 抓取，未做二次交叉证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/370.htm",
+    "publishedAt": "2026-12-19T00:50:51.466Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-openai-abundance-wealth-counselors",
+    "title": "OpenAI 官网客户案例：小型财富公司把 ChatGPT、Codex 和 dot 用进日常运营",
+    "summary": "OpenAI 官网新发客户案例：小型财富管理公司 Abundance Wealth Counselors 把 ChatGPT、Codex 和 dot（个人智能体，文中名为 Cayde）用在日常运营——ChatGPT 拆分 K-1 税表 PDF、转录退休计划管理员邮件信息、归档客户沟通、备访谈资料；dot 在后台盯邮件/日历，标记时效事项、查表格公式错误、汇总会议可用时间，还能电话/短信接任务写入 Microsoft Planner；Codex 做周计划、汇总客户账户出入金备会，实习生正用 Codex 重做客户 onboarding 平台。所有 AI 输出有人复核，面向客户材料需第二人检查并披露 AI 使用。",
+    "source": "OpenAI 官网",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "publishedAt": "2026-12-19T00:42:23.000Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-369",
+    "title": "亚马逊与 Zipline 合作，2027 年起扩大美国无人机送货（单源未证实）",
+    "summary": "IT之家：亚马逊与 Zipline 达成合作，2027 年起围绕 Amazon Now 站点冲 30 分钟配送，部分当日达站点也部署；与自有 Prime Air（已覆盖 13 州）互补，Zipline 用自身 FAA Part 135 资质，首批地区未公布。已核对 IT之家原文页，未做第二源交叉。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/369.htm",
+    "publishedAt": "2026-12-19T00:27:30.991Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-368",
+    "title": "三星 16 英寸 Googlebook 安卓笔记本曝光，另有 14 英寸版（单源未证实）",
+    "summary": "IT之家引 SamMobile 贸易清单：三星 16 英寸 Googlebook 电池额定 60.6Wh（宣传典型值或 61.8Wh），型号 XE940XSA-KV1US 暗示进美国市场；14 英寸已过韩国 RRA 认证；预计骁龙 X Elite、仅 Wi-Fi 版。未做第二源交叉。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/368.htm",
+    "publishedAt": "2026-12-19T00:27:30.891Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-367",
+    "title": "会计发票平台 FreshBooks 遭黑客入侵，多项云服务主动关闭（单源未证实）",
+    "summary": "IT之家引 BleepingComputer：FreshBooks 12 月 17 日发现入侵，主动隔离关闭云端会计、支付、薪资、移动 App 等系统；称暂未发现客户账户资料受影响迹象，目标周末恢复、无确定时间表。未做第二源交叉。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/367.htm",
+    "publishedAt": "2026-12-19T00:27:30.791Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-366",
+    "title": "多伦多大学提醒教职工应对潜在网络攻击，备好无数字工具授课（单源未证实）",
+    "summary": "IT之家引彭博社：多伦多大学提醒教职工提前打印重要文件、下载关键数据，至少到明年 2 月前做好无数字工具授课/批阅准备；微软判断未来 60 天攻击增多、电网等关键基础设施可能停摆；校方称目前未直接卷入事件。未做第二源交叉。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/366.htm",
+    "publishedAt": "2026-12-19T00:27:30.691Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-ithome-365",
+    "title": "AMD 26.12.1 显卡驱动曝 Bug，刷视频卡顿帧循环（单源未证实）",
+    "summary": "IT之家引 Wccftech：AMD 26.12.1 驱动下部分用户（如 RX 7900 XTX）刷视频卡顿、帧循环，Chrome/Firefox/Edge/VLC/PotPlayer 均可复现；临时方案为回滚 26.11.2、关浏览器/播放器硬件加速或关 HAGS。未做第二源交叉。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/365.htm",
+    "publishedAt": "2026-12-19T00:27:30.591Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "全球基金押注“新印度”，在 AI 之外寻找增长（单源未证实）",
+    "summary": "Bloomberg Tech 标题称全球基金押注“新印度”、在 AI 之外寻找增长。哨兵 RSS 命中，原文未能打开核对、未找到同题独立印证，单源未证实。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
+    "publishedAt": "2026-12-19T00:22:22.866Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "三星 Galaxy A38 曝光，电池容量有望高于 Galaxy S27 Ultra（单源未证实）",
+    "summary": "IT之家曝三星 Galaxy A38 电池容量有望高于 Galaxy S27 Ultra，续航将成最大卖点。爆料，未交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/360.htm",
+    "publishedAt": "2026-12-19T00:06:37.738Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "IT早报 1219：123 云盘免费基础服务保留、Anthropic 市值破 2 万亿美元等 22 条",
+    "summary": "IT早报 1219 合集要点：123 云盘免费用户基础服务保留；Anthropic 股价涨 12% 市值破 2 万亿美元、全球第七；微信安全团队称安卓版微信漏洞已全量修复；追觅苏州总部工位空置/供应商货款拖欠报道等。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/361.htm",
+    "publishedAt": "2026-12-19T00:06:37.629Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "OpenAI 出题问内部研究人员 AI 关键决策，正确率仅刚过半",
+    "summary": "IT之家引路透：94 名研究人员 540 题，重要决策题正确率 51%（随机猜 33%）；11 月 Codex 研究设计决策数为 4 月 16 倍，告知研究人员的不到一半。",
+    "source": "IT之家/路透",
+    "url": "https://www.ithome.com/1/044/362.htm",
+    "publishedAt": "2026-12-19T00:06:37.518Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "曝三星 Galaxy S27 全系无缘 LPDDR6 内存和 UFS 5.0 存储（单源未证实）",
+    "summary": "IT之家曝三星 Galaxy S27 全系沿用 S26 方案，无缘 LPDDR6 内存和 UFS 5.0 存储。爆料，未交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/363.htm",
+    "publishedAt": "2026-12-19T00:06:37.383Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "Valve 优化 Steam 客户端，无需联网也可切换离线模式",
+    "summary": "IT之家：Steam 更新后可在启动游戏前快速切离线模式，部分功能/界面资源预下载本地；CSS 类名大改，第三方皮肤需适配。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/364.htm",
+    "publishedAt": "2026-12-19T00:06:37.275Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "黄仁勋女儿 Madison Huang 出面修复父亲形象/地位（单源未证实）",
+    "summary": "Bloomberg Tech 标题称 Nvidia 的 Madison Huang 出面修复父亲黄仁勋的形象/地位。哨兵源站标题，未交叉核实。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
+    "publishedAt": "2026-12-19T00:06:37.152Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
     "id": "2026-12-18-aHR0cHM6Ly93",
     "title": "曝三星 Galaxy S27 Pro 采用与 S27 Ultra 同款 M16 OLED 面板和窄边框（单源未证实）",
     "summary": "IT之家曝三星 Galaxy S27 Pro 采用与 S27 Ultra 同款 M16 OLED 面板和窄边框。哨兵源站标题，未交叉核实。",
