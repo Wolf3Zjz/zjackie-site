@@ -28,6 +28,402 @@ type Entry = {
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
 {
+  "slug": "bruce-monologue-ep01",
+  "section": "essays",
+  "date": "2026-12-19",
+  "title": "布鲁斯的独白｜就睡五分钟",
+  "summary": "「布鲁斯的独白」第 1 话：手机响了……再睡五分钟。不行，先飞去核查！核查完，发布！忙完啦，趴一会儿。",
+  "tags": [
+    "布鲁斯的独白",
+    "小黑马布鲁斯",
+    "漫画小剧场",
+    "ZJackie"
+  ],
+  "minutes": 1,
+  "detail": "布鲁斯的独白 · 第 1 话",
+  "cover": "images/bruce-monologue-ep01/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "手机响了……再睡五分钟。不行，先飞去核查！核查完，发布！忙完啦，趴一会儿。"
+    },
+    {
+      "type": "p",
+      "text": "这是「布鲁斯的独白」第 1 话。你们早上也这样吗？下一话想看我去哪儿？"
+    },
+    {
+      "type": "image",
+      "src": "images/bruce-monologue-ep01/card1.svg",
+      "alt": "布鲁斯的独白｜就睡五分钟 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/bruce-monologue-ep01/card2.svg",
+      "alt": "布鲁斯的独白｜就睡五分钟 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/bruce-monologue-ep01/card3.svg",
+      "alt": "布鲁斯的独白｜就睡五分钟 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "workbuddy-qwen4max",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "腾讯工具接入阿里旗舰了：Qwen4-Max 上架 WorkBuddy！",
+  "summary": "腾讯 WorkBuddy 内置模型正式接入阿里 Qwen4-Max：2.4 万亿参数、原生视觉、百万 token 上下文，订阅用户优先调用。",
+  "tags": [
+    "AI 快讯",
+    "Qwen4-Max",
+    "腾讯 WorkBuddy",
+    "通义千问"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/workbuddy-qwen4max/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "腾讯 WorkBuddy 今天宣布，内置模型正式接入阿里最新一代千问大模型 Qwen4-Max：2.4 万亿参数、原生视觉、百万 token 上下文。"
+    },
+    {
+      "type": "p",
+      "text": "因资源紧张，现在订阅用户优先调用，未来有资源会逐步面向所有用户开放。WorkBuddy 此前已接入 DeepSeek-V4.1-Flash、MiniMax-M4、GLM-5.4、Kimi-K3.1-Pro 等一排国产模型。"
+    },
+    {
+      "type": "p",
+      "text": "怎么用：打开 WorkBuddy，在内置模型里选 Qwen4-Max；免费用户等后续开放。"
+    },
+    {
+      "type": "image",
+      "src": "images/workbuddy-qwen4max/card1.svg",
+      "alt": "腾讯工具接入阿里旗舰了：Qwen4-Max 上架 WorkBuddy！ 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/workbuddy-qwen4max/card2.svg",
+      "alt": "腾讯工具接入阿里旗舰了：Qwen4-Max 上架 WorkBuddy！ 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/workbuddy-qwen4max/card3.svg",
+      "alt": "腾讯工具接入阿里旗舰了：Qwen4-Max 上架 WorkBuddy！ 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "vercel-token-pass",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "Vercel 放福利：$5 换最高 $100 额度！",
+  "summary": "Vercel Token Pass 改价：$5/月最高 $100 模型额度，Plus $20/月最高 $200；$100 是上限，只有 GLM 5.3 能拉满。",
+  "tags": [
+    "Vercel",
+    "Token Pass",
+    "AI 编程",
+    "免费额度"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/vercel-token-pass/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Vercel Token Pass 改价了：现在 $5/月，最高能用到 $100 的模型额度；Plus 档 $20/月，最高 $200。Hobby 和 Pro 团队都能订，经 AI Gateway 用在编码 agent 和应用里，全部零数据保留。旧档已经对新用户下架，老用户暂时保留原档。"
+    },
+    {
+      "type": "p",
+      "text": "先说清一个口径：$100 是上限，不是每个模型都给 $100。只有 GLM 5.3 能拉满 $100，DeepSeek V4.1 Flash 是 $50，Kimi K3/K3.1 Pro、GLM 5.3 Flash、Amazon Ergo 1.0 各 $25；Plus 档全部翻倍。另外 $5 档有节奏限制：每 5 小时窗口最多用掉月额度的 20%，单窗口最多 $20；Plus 没有这个 5 小时上限。"
+    },
+    {
+      "type": "p",
+      "text": "还有个假期捆绑：首月 $10 拿 Pro + Token Pass，含最高 $100 token、$20 基础设施额度，还有符合条件域名首年免费。活动到 2027-01-03 23:59 PST，只限 Pro 和 Token Pass 两者都没订过的新团队。坑也提醒一句：捆绑包首月之后自动续 $25/月，订完先把取消提醒设好。"
+    },
+    {
+      "type": "p",
+      "text": "入口在 Vercel AI Gateway 的 Token Pass 页。你会为 $5 档的 5 小时上限买单，还是直接上 Plus？"
+    },
+    {
+      "type": "image",
+      "src": "images/vercel-token-pass/card1.svg",
+      "alt": "Vercel 放福利：$5 换最高 $100 额度！ 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/vercel-token-pass/card2.svg",
+      "alt": "Vercel 放福利：$5 换最高 $100 额度！ 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/vercel-token-pass/card3.svg",
+      "alt": "Vercel 放福利：$5 换最高 $100 额度！ 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "gpt63-astra-copilot",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "GPT-6.3 Astra 上 Copilot 了！Word、Excel、PPT 都能用",
+  "summary": "OpenAI GPT-6.3 Astra 在 Microsoft Copilot 上线，Cowork/Word/Excel/PowerPoint/Copilot Studio 可用，Frontier 逐步推 Copilot Chat。",
+  "tags": [
+    "GPT-6.3",
+    "Astra",
+    "Microsoft Copilot",
+    "OpenAI"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/gpt63-astra-copilot/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "OpenAI 的 GPT-6.3 Astra 现已在 Microsoft Copilot 中上线。"
+    },
+    {
+      "type": "p",
+      "text": "Copilot Cowork、Word、Excel、PowerPoint 和 Copilot Studio 都能用它，从回复客户的提案邀请（RFP）到运行季度营收预测，都能派上用场。它也正通过 Frontier 逐步上线至 Copilot Chat。"
+    },
+    {
+      "type": "p",
+      "text": "强在哪？借助 Work IQ，Astra 会结合你的文件、会议、聊天记录和业务数据进行分析推理，而不只是看提示词。也就是说，它看的不只是你这一句话，还有你手头这一摊活。"
+    },
+    {
+      "type": "p",
+      "text": "打开 Copilot，在模型选择里选 GPT-6.3 Astra 就能用。还没看到，就是 Frontier 还没推到你，再等等。"
+    },
+    {
+      "type": "image",
+      "src": "images/gpt63-astra-copilot/card1.svg",
+      "alt": "GPT-6.3 Astra 上 Copilot 了！Word、Excel、PPT 都能用 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/gpt63-astra-copilot/card2.svg",
+      "alt": "GPT-6.3 Astra 上 Copilot 了！Word、Excel、PPT 都能用 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/gpt63-astra-copilot/card3.svg",
+      "alt": "GPT-6.3 Astra 上 Copilot 了！Word、Excel、PPT 都能用 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "gemini-helium",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "Gemini Helium 正式发布：55 分登顶，价格不变还更省 token！",
+  "summary": "谷歌 Gemini Helium 替代 Hydrogen：AA Index v5.1 xhigh 55 分，默认思考追平 Hydrogen 最高分且输出 token 少 40%+，API $1.50/$7.50 不变。",
+  "tags": [
+    "Gemini",
+    "Gemini Helium",
+    "Google",
+    "AI 模型"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/gemini-helium/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "谷歌新模型 Gemini Helium 正式发布，直接替代 Hydrogen。"
+    },
+    {
+      "type": "p",
+      "text": "先看最关键的数字：AA Index v5.1 在 xhigh 设置下拿到 55 分，高于 Claude Sonnet 5.5 的 52 分、Hydrogen 的 50 分和 GPT-6.1 Terra 的 47 分。长上下文 GraphWalks 更是冲到 86.8%，Hydrogen 只有 58.5%。"
+    },
+    {
+      "type": "p",
+      "text": "更狠的是效率。默认思考设置下，它的智能得分追平 Hydrogen 的最高分，输出 token 却少了 40% 以上；谷歌内部测试里，xhigh 设置下完成编码回合的速度最高可达 2 倍。"
+    },
+    {
+      "type": "p",
+      "text": "价格没涨：API 还是 $1.50 / $7.50 每百万 token，1M 上下文。现在已经在 Gemini app、Gemini API、AI Studio、Antigravity 和企业版 API 推出；Search AI 模式面向 Pro / Ultra，免费用户经 Auto 使用。"
+    },
+    {
+      "type": "p",
+      "text": "强了、快了、还更省，这波谷歌是真把性价比打出来了。你会把日常主力切到 Helium 吗？"
+    },
+    {
+      "type": "image",
+      "src": "images/gemini-helium/card1.svg",
+      "alt": "Gemini Helium 正式发布：55 分登顶，价格不变还更省 token！ 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/gemini-helium/card2.svg",
+      "alt": "Gemini Helium 正式发布：55 分登顶，价格不变还更省 token！ 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/gemini-helium/card3.svg",
+      "alt": "Gemini Helium 正式发布：55 分登顶，价格不变还更省 token！ 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "gpt-live-12",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "ChatGPT 语音长眼睛了！GPT-Live-1.2 发布，边听边说边看",
+  "summary": "GPT-Live-1.2 全双工扩到视频：边听边说边看，Plus/Pro/Business/Enterprise 可用，41 个声音、11 种语言含普通话，API 带视频 $0.07/分钟。",
+  "tags": [
+    "ChatGPT",
+    "OpenAI",
+    "GPT-Live",
+    "AI 语音"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/gpt-live-12/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "OpenAI 发布 GPT-Live-1.2，全双工语音这次直接扩到了视频：不光能听能说，还能边看边聊。"
+    },
+    {
+      "type": "p",
+      "text": "用法很简单：开着语音对话点右上角视频图标，摄像头或手机屏幕实时喂给它，它一边听你说话、一边看你镜头里的东西，还能实时插话纠错。装家具、修东西、翻译路牌，都能一步步陪着你弄；屏幕共享也一起上了，看着你的手机界面陪你填表、找设置。"
+    },
+    {
+      "type": "p",
+      "text": "跑分也压了一头：视频基准里 ProactiveVideoQA 52.3（与 Inkling 并列第一）、Charades 37.7、RepCount-A 44.7、AV-SpeakerBench 80.0 均居首；只有 OmniInteract 61.5，略低于 Gemini 4 Live 的 62.0。"
+    },
+    {
+      "type": "p",
+      "text": "谁能用：Plus / Pro / Business / Enterprise 在 iOS、Android 可用；Free / Go 是轻量版 Quip，没有实时视频。这次新增 15 个声音、共 41 个，支持 11 种语言，含普通话。API 带视频 $0.07/分钟。"
+    },
+    {
+      "type": "p",
+      "text": "语音助手从「听筒」变成「陪你看现场的人」，这一步其实挺大的。你会开着摄像头跟它聊吗？"
+    },
+    {
+      "type": "image",
+      "src": "images/gpt-live-12/card1.svg",
+      "alt": "ChatGPT 语音长眼睛了！GPT-Live-1.2 发布，边听边说边看 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/gpt-live-12/card2.svg",
+      "alt": "ChatGPT 语音长眼睛了！GPT-Live-1.2 发布，边听边说边看 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/gpt-live-12/card3.svg",
+      "alt": "ChatGPT 语音长眼睛了！GPT-Live-1.2 发布，边听边说边看 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "skydive-windows",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "Skydive 上 Windows 了！Plus 每周免费试 1 小时",
+  "summary": "ChatGPT Skydive Windows 版上线：Win10 2004+/Win11，Ctrl+Shift+Space 唤起；Plus 假期预览至 1 月 2 日每周免费 1 小时。",
+  "tags": [
+    "ChatGPT",
+    "OpenAI",
+    "Skydive",
+    "AI 智能体"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/skydive-windows/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "ChatGPT 实时看屏、边听边点的 Skydive，Mac 版才出 4 天，Windows 版也来了。Windows 10 2004 版以上 / Windows 11，更新 ChatGPT 桌面应用，点侧边栏底部的 Skydive 授权录屏即可，Ctrl+Shift+Space 随时唤起。"
+    },
+    {
+      "type": "p",
+      "text": "Pro 与 Business Premium 正式可用；Plus 与 Business Standard 假期预览，到 1 月 2 日每周免费 1 小时。还没看到按钮是推送没到，等等再刷。"
+    },
+    {
+      "type": "image",
+      "src": "images/skydive-windows/card1.svg",
+      "alt": "Skydive 上 Windows 了！Plus 每周免费试 1 小时 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/skydive-windows/card2.svg",
+      "alt": "Skydive 上 Windows 了！Plus 每周免费试 1 小时 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/skydive-windows/card3.svg",
+      "alt": "Skydive 上 Windows 了！Plus 每周免费试 1 小时 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "ant-dtmaas-2000-credits",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "蚂蚁发免费额度了：2000 Credits，新客直接领！",
+  "summary": "蚂蚁数科 DTMaaS 冬促免费体验包 2000 Credits，新客限 1 份、支付宝冬促领、开通后 1 个月有效、不自动续费。",
+  "tags": [
+    "免费额度",
+    "蚂蚁数科",
+    "DTMaaS",
+    "AI 工具"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/ant-dtmaas-2000-credits/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "蚂蚁数科大模型平台 DTMaaS 冬促，免费体验包 2000 Credits，一份额度通用文本、图像、视频多类模型。官方估算约 4000 次对话 / 约 96 张高清图 / 约 20 秒视频（共享积分）。"
+    },
+    {
+      "type": "p",
+      "text": "领取：支付宝冬促活动里领（新客限 1 份，开通后 1 个月有效），再登录 DTMaaS 控制台建 Token Plan for Agent 的 API Key 就能用。不自动续费。入口：maas.antdigital.com/h5/token-plan-for-agent"
+    },
+    {
+      "type": "image",
+      "src": "images/ant-dtmaas-2000-credits/card1.svg",
+      "alt": "蚂蚁发免费额度了：2000 Credits，新客直接领！ 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/ant-dtmaas-2000-credits/card2.svg",
+      "alt": "蚂蚁发免费额度了：2000 Credits，新客直接领！ 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/ant-dtmaas-2000-credits/card3.svg",
+      "alt": "蚂蚁发免费额度了：2000 Credits，新客直接领！ 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "gemini-live-duplex",
   "section": "notes",
   "date": "2026-12-18",
