@@ -28,6 +28,55 @@ type Entry = {
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
 {
+  "slug": "cascade3",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "英伟达开源编码模型 Cascade-3：30B 只激活 3B，终端榜 85.3 逼近 Qwen4！",
+  "summary": "NVIDIA 发布 Nemotron-Labs Cascade-3：30B 总参只激活约 3B，专攻智能体编码，1M 上下文，权重已上 Hugging Face 开放下载。",
+  "tags": [
+    "AI 快讯",
+    "英伟达",
+    "NVIDIA",
+    "开源模型",
+    "AI 编程"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/cascade3/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "NVIDIA 发布 Nemotron-Labs Cascade-3，权重已上 Hugging Face：30B 总参、每步只激活约 3B，专攻智能体编码——用近 100 万个智能体环境与任务训练，覆盖软件工程、终端、前端、安全和 3D 创作。1M 上下文，OpenMDW-1.1 开放许可。"
+    },
+    {
+      "type": "p",
+      "text": "厂商口径分数：Terminal Bench 2.1 得 85.3，逼近同表 Qwen4 35B-A3B 的 85.7；SWE Verified 75.7。提醒一句：全是英伟达自测、未独立复测，知识类 HLE 只有 15.4，它是干活的、不是百科。"
+    },
+    {
+      "type": "p",
+      "text": "怎么用：Hugging Face 搜 nvidia/Nemotron-Labs-Cascade-3-30B-A3B，vLLM 0.25.1+ 单卡部署、OpenAI 兼容接口，支持 Claude Code、OpenCode、OpenHands。先泼冷水：官方测试硬件只有 H100/H200/GB200，消费卡等量化版再说。原文：huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+      "type": "image",
+      "src": "images/cascade3/card1.svg",
+      "alt": "英伟达开源编码模型 Cascade-3：30B 只激活 3B，终端榜 85.3 逼近 Qwen4！ 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/cascade3/card2.svg",
+      "alt": "英伟达开源编码模型 Cascade-3：30B 只激活 3B，终端榜 85.3 逼近 Qwen4！ 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/cascade3/card3.svg",
+      "alt": "英伟达开源编码模型 Cascade-3：30B 只激活 3B，终端榜 85.3 逼近 Qwen4！ 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "zcode-glm54",
   "section": "notes",
   "date": "2026-12-19",
