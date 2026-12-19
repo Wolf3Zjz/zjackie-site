@@ -64,6 +64,21 @@ function onVisible() {
   if (document.visibilityState === 'visible') loadNews()
 }
 
+// 触摸设备禁用液态玻璃 hover/press 膨胀：手指一点整卡变白（正正手机实证），
+// 只有真鼠标（hover + fine pointer）才开 swell，触摸点按保持原样直接跳转
+function useFinePointer() {
+  const [fine, setFine] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia('(hover: hover) and (pointer: fine)').matches,
+  )
+  useEffect(() => {
+    const mq = window.matchMedia('(hover: hover) and (pointer: fine)')
+    const onChange = () => setFine(mq.matches)
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [])
+  return fine
+}
+
 function stamp(iso: string) {
   const d = new Date(iso)
   const pad = (n: number) => String(n).padStart(2, '0')
@@ -101,6 +116,7 @@ export function NewsBoard() {
 
 export function NewsStrip() {
   const { items } = useNews()
+  const finePointer = useFinePointer()
   // 横条只显示当天（本地日期）的资讯，有多少滚多少；当天没有则不显示横条
   const now = new Date()
   const list = (items ?? []).filter(item => {
@@ -133,7 +149,7 @@ export function NewsStrip() {
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
-      <GlassLayer material="tinted" pull restHeight={48} />
+      <GlassLayer material="tinted" pull restHeight={48} swell={finePointer} />
       <Radio size={16} />
       <span className="news-strip-label">实时资讯</span>
       <span className="news-strip-viewport" aria-hidden="true">
@@ -164,6 +180,7 @@ export function NewsStrip() {
 // 显示最近三天全部条目（不设条数上限），超期自动下架，列表内部可滚动，每 60 秒自动更新。
 export function NewsRail() {
   const { items, failed } = useNews()
+  const finePointer = useFinePointer()
   const cutoff = Date.now() - 3 * 24 * 60 * 60 * 1000
   const recent = (items ?? []).filter(item => new Date(item.publishedAt).getTime() >= cutoff)
   // sticky 吸附瞬间：哨兵越过 sticky 顶线（96px）即吸附，触发与悬停完全相同的
@@ -339,7 +356,7 @@ export function NewsRail() {
           restHeight=48 是按钮的绝对高度（h-12）：边缘厚度、高光、阴影、swell 幅度
           都按按钮的绝对像素绘制，不随卡片尺寸按比例放大（否则边会厚得不适）。 */}
       <div ref={cardRef} data-glass-host="" className="news-rail-card bg-primary text-primary-foreground">
-        <GlassLayer material="tinted" pull restHeight={48} nod={nod} />
+        <GlassLayer material="tinted" pull restHeight={48} nod={nod} swell={finePointer} />
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>
@@ -368,7 +385,7 @@ export function NewsRail() {
                   height: (hover ?? lastHoverRef.current)!.height,
                 }}
               >
-                <GlassLayer material="tinted" pull restHeight={48} nod={swellCount} />
+                <GlassLayer material="tinted" pull restHeight={48} nod={swellCount} swell={finePointer} />
               </div>
             )}
             {recent.map((item, i) => (

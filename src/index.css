@@ -827,3 +827,35 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .news-rail-hover-card { animation: none; transition: none; }
   .news-rail-list li { transition: none; }
 }
+
+/* 手机端适配修复（2026-12-19 正正手机截图实证）：
+   1) 横条圆点随当天条目数无限增长（20+ 个），flex-shrink:0 把标题挤到看不见；
+      手机端隐藏圆点、标题占满剩余宽度单条轮播可读，桌面端圆点封顶防溢出。
+   2) 触摸端 :hover 粘滞 + tap 高亮让资讯栏一点变白：hover 效果只给真鼠标，
+      触摸点按无高亮、直接跳转（玻璃 swell 已在 NewsBoard 按 pointer 类型关）。
+   3) 资讯栏在单列布局沉到页面最底部：手机端提到文章流之前（横条/快捷入口之后），
+      列表高度封顶 340px，不再整屏嵌套滚动困住手指。 */
+.news-strip-dots { max-width: 72px; overflow: hidden; }
+.news-strip, .news-rail-card { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+@media (max-width: 40rem) {
+  .news-strip { gap: 8px; padding: 10px 14px; }
+  .news-strip-dots { display: none; }
+  .news-strip-viewport { flex: 1 1 auto; }
+  .news-strip-title { font-size: .92rem; }
+  .home-grid { display: flex; flex-direction: column; gap: 10px; }
+  .home-grid .index { display: contents; }
+  .home-grid .news-rail { order: -1; margin-top: 10px; }
+  .news-rail-list { max-height: 340px; }
+}
+@media (hover: none), (pointer: coarse) {
+  .news-rail-list li:hover { transform: none; }
+  .news-rail-card .news-rail-list a:hover,
+  .news-rail-list a:hover { color: inherit; opacity: 1; }
+  .news-rail-head a:hover { transform: none; }
+  .news-rail-card:hover .news-rail-thumb {
+    background: color-mix(in srgb, currentColor 6%, transparent);
+  }
+  .news-rail-card:hover .news-rail-list::-webkit-scrollbar-thumb {
+    background-image: linear-gradient(color-mix(in srgb, currentColor 6%, transparent), color-mix(in srgb, currentColor 6%, transparent));
+  }
+}
