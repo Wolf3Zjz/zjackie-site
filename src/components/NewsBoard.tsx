@@ -64,9 +64,10 @@ function onVisible() {
   if (document.visibilityState === 'visible') loadNews()
 }
 
-// 液态玻璃动效全端保留（正正指出手机端动效没了）：swell 不再按 pointer 关，
-// 触摸按压照样膨胀回弹；只关触摸端的按压白光（pressLight，整卡变白的元凶）
-// 与拖拽拉扯（pull，滚动时拖卡），真鼠标保持原样全开。
+// 液态玻璃动效全端保留（正正指出手机端动效没了）：swell/nod 不按 pointer 关；
+// 触摸端只关按压白光（pressLight，整卡变白的元凶）、拖拽拉扯（pull）与
+// 按压膨胀（pressGrow：宿主 scale 会取消 iOS 原生滚动手势，资讯列表滑不动，
+// 正正手机实证），真鼠标保持原样全开。
 function useFinePointer() {
   const [fine, setFine] = useState(
     () => typeof window !== 'undefined' && window.matchMedia('(hover: hover) and (pointer: fine)').matches,
@@ -141,7 +142,7 @@ export function NewsStrip() {
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
-      <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} restHeight={48} />
+      <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} pressGrow={finePointer} restHeight={48} />
       <Radio size={16} />
       <span className="news-strip-label">实时资讯</span>
       <span className="news-strip-viewport" aria-hidden="true">
@@ -345,7 +346,7 @@ export function NewsRail() {
           restHeight=48 是按钮的绝对高度（h-12）：边缘厚度、高光、阴影、swell 幅度
           都按按钮的绝对像素绘制，不随卡片尺寸按比例放大（否则边会厚得不适）。 */}
       <div ref={cardRef} data-glass-host="" className="news-rail-card bg-primary text-primary-foreground">
-        <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} restHeight={48} nod={nod} />
+        <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} pressGrow={finePointer} restHeight={48} nod={nod} />
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>
@@ -374,7 +375,7 @@ export function NewsRail() {
                   height: (hover ?? lastHoverRef.current)!.height,
                 }}
               >
-                <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} restHeight={48} nod={swellCount} />
+                <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} pressGrow={finePointer} restHeight={48} nod={swellCount} />
               </div>
             )}
             {recent.map((item, i) => (

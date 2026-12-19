@@ -864,3 +864,9 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
     background-image: linear-gradient(color-mix(in srgb, currentColor 6%, transparent), color-mix(in srgb, currentColor 6%, transparent));
   }
 }
+
+/* 资讯栏触摸滑动修复（2026-12-19 正正手机实证滑不动）：列表与卡面明确
+   pan-y，把上下滑动手势交给浏览器原生滚动；玻璃按压膨胀已在 NewsBoard
+   按 pointer 关（pressGrow），宿主 scale 不再取消 iOS 滚动手势。 */
+.news-rail-card { touch-action: pan-y; }
+.news-rail-list { touch-action: pan-y; }

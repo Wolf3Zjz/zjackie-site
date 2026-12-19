@@ -186,6 +186,10 @@ export type GlassLayerProps = {
   swell?: boolean
   /** Press flash light (default). `false` keeps swell/press motion but no white glow — large touch surfaces. */
   pressLight?: boolean
+  /** Grow when pressed (default). `false` keeps hover/nod swell but a press does not scale the
+   *  host — for glass wrapping a scrollable area, where the press scale cancels the native
+   *  touch-scroll gesture on iOS and the inner list cannot be swiped. */
+  pressGrow?: boolean
   /**
    * Change it (a counter) and the glass answers once: it swells as if hovered and pressed for a
    * moment. Meanwhile the host has `--glass-bend`, for content that
@@ -527,6 +531,7 @@ export function GlassLayer({
   disabled = false,
   swell = true,
   pressLight = true,
+  pressGrow = true,
   pulse,
   pulseHold,
   nod,
@@ -1253,7 +1258,7 @@ export function GlassLayer({
     })
     const unlit = () => lightOf.delete(host)
     const onDown = () => {
-      if (!swell || isDisabled()) return
+      if (!swell || !pressGrow || isDisabled()) return
       pressed = true
       engine.wake()
     }
@@ -1341,7 +1346,7 @@ export function GlassLayer({
       nodRef.current = null
       unlit()
     }
-  }, [material, backdrop, live, roomX, roomY, fixedWidth, except, trigger, disabled, swell, pressLight, pull])
+  }, [material, backdrop, live, roomX, roomY, fixedWidth, except, trigger, disabled, swell, pressLight, pressGrow, pull])
 
   return (
     <>
