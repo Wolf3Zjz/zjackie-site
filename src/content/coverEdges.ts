@@ -9,4 +9,13 @@ export const COVER_EDGES: Record<string, [string, string]> = {
   'images/chatgpt-dotmail/card1.svg': ['rgb(228 229 225)', 'rgb(228 229 225)'],
   'images/mistral5/card1.svg': ['rgb(228 229 225)', 'rgb(228 229 225)'],
   'images/gemini-live-duplex/card1.svg': ['rgb(1 21 60)', 'rgb(120 182 234)'],
+  'images/bruce-monologue-ep01/card1.svg': ['rgb(31 59 91)', 'rgb(37 74 117)'],
+  'images/workbuddy-qwen4max/card1.svg': ['rgb(87 114 141)', 'rgb(103 145 179)'],
+  'images/vercel-token-pass/card1.svg': ['rgb(87 114 141)', 'rgb(104 145 179)'],
+  'images/gpt63-astra-copilot/card1.svg': ['rgb(228 229 225)', 'rgb(228 229 225)'],
+  'images/gemini-helium/card1.svg': ['rgb(87 114 141)', 'rgb(103 145 179)'],
+  'images/gpt-live-12/card1.svg': ['rgb(87 114 141)', 'rgb(104 145 179)'],
+  'images/skydive-windows/card1.svg': ['rgb(87 114 141)', 'rgb(103 145 179)'],
+  'images/ant-dtmaas-2000-credits/card1.svg': ['rgb(228 229 225)', 'rgb(228 229 225)'],
+  'images/zcode-glm54/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
 }

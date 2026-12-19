@@ -28,6 +28,55 @@ type Entry = {
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
 {
+  "slug": "zcode-glm54",
+  "section": "notes",
+  "date": "2026-12-19",
+  "title": "今晚零点开抢：ZCode 送 1 亿 GLM-5.4 Token！",
+  "summary": "智谱 ZCode 周末限免第二批 12 月 20 日 00:00 开抢：每份 1 亿 GLM-5.4 Token，限量先到先得，12 月 21 日 09:00 过期。",
+  "tags": [
+    "AI 快讯",
+    "GLM-5.4",
+    "智谱",
+    "ZCode",
+    "免费额度"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/zcode-glm54/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "智谱 ZCode 周末限免第二批今晚（12月20日 00:00）开抢：每份 1 亿 GLM-5.4 Token，限量先到先得。第一批 12月18日 21:00 已发完，没抢到的这是最后机会。"
+    },
+    {
+      "type": "p",
+      "text": "注意：每账号每设备两批合计限领 1 次；额度只能在 ZCode 客户端内切 Start Plan 服务商用，不是通用 API 余额；12月21日 09:00 过期。"
+    },
+    {
+      "type": "p",
+      "text": "怎么领：更新 ZCode 最新版并登录，零点在客户端弹窗领取，入口 zcode.z.ai。提前登好蹲弹窗，限量发完就没。"
+    },
+    {
+      "type": "image",
+      "src": "images/zcode-glm54/card1.svg",
+      "alt": "今晚零点开抢：ZCode 送 1 亿 GLM-5.4 Token！ 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/zcode-glm54/card2.svg",
+      "alt": "今晚零点开抢：ZCode 送 1 亿 GLM-5.4 Token！ 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/zcode-glm54/card3.svg",
+      "alt": "今晚零点开抢：ZCode 送 1 亿 GLM-5.4 Token！ 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "bruce-monologue-ep01",
   "section": "essays",
   "date": "2026-12-19",
