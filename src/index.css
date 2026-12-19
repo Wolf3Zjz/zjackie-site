@@ -850,6 +850,9 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .news-rail-list { max-height: 340px; }
 }
 @media (hover: none), (pointer: coarse) {
+  /* 触摸反馈：按压条目出同圆角浅蓝卡面（同悬停卡配色），松手恢复，不变白 */
+  .news-rail-list li:active { background: var(--news-hover-bg); color: var(--news-hover-ink); border-radius: 24px; }
+  .news-rail-list li:active a, .news-rail-list li:active time, .news-rail-list li:active p { color: var(--news-hover-ink); opacity: 1; }
   .news-rail-list li:hover { transform: none; }
   .news-rail-card .news-rail-list a:hover,
   .news-rail-list a:hover { color: inherit; opacity: 1; }

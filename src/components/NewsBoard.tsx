@@ -64,8 +64,9 @@ function onVisible() {
   if (document.visibilityState === 'visible') loadNews()
 }
 
-// 触摸设备禁用液态玻璃 hover/press 膨胀：手指一点整卡变白（正正手机实证），
-// 只有真鼠标（hover + fine pointer）才开 swell，触摸点按保持原样直接跳转
+// 液态玻璃动效全端保留（正正指出手机端动效没了）：swell 不再按 pointer 关，
+// 触摸按压照样膨胀回弹；只关触摸端的按压白光（pressLight，整卡变白的元凶）
+// 与拖拽拉扯（pull，滚动时拖卡），真鼠标保持原样全开。
 function useFinePointer() {
   const [fine, setFine] = useState(
     () => typeof window !== 'undefined' && window.matchMedia('(hover: hover) and (pointer: fine)').matches,
@@ -140,7 +141,7 @@ export function NewsStrip() {
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
-      <GlassLayer material="tinted" pull restHeight={48} swell={finePointer} />
+      <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} restHeight={48} />
       <Radio size={16} />
       <span className="news-strip-label">实时资讯</span>
       <span className="news-strip-viewport" aria-hidden="true">
@@ -344,7 +345,7 @@ export function NewsRail() {
           restHeight=48 是按钮的绝对高度（h-12）：边缘厚度、高光、阴影、swell 幅度
           都按按钮的绝对像素绘制，不随卡片尺寸按比例放大（否则边会厚得不适）。 */}
       <div ref={cardRef} data-glass-host="" className="news-rail-card bg-primary text-primary-foreground">
-        <GlassLayer material="tinted" pull restHeight={48} nod={nod} swell={finePointer} />
+        <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} restHeight={48} nod={nod} />
         <div className="news-rail-head">
           <span className="news-rail-live" aria-hidden="true" />
           <h2>实时资讯</h2>
@@ -373,7 +374,7 @@ export function NewsRail() {
                   height: (hover ?? lastHoverRef.current)!.height,
                 }}
               >
-                <GlassLayer material="tinted" pull restHeight={48} nod={swellCount} swell={finePointer} />
+                <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} restHeight={48} nod={swellCount} />
               </div>
             )}
             {recent.map((item, i) => (

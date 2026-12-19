@@ -184,6 +184,8 @@ export type GlassLayerProps = {
   disabled?: boolean
   /** Swell on hover and grow when pressed (default). `false` keeps the glass still under the pointer. */
   swell?: boolean
+  /** Press flash light (default). `false` keeps swell/press motion but no white glow — large touch surfaces. */
+  pressLight?: boolean
   /**
    * Change it (a counter) and the glass answers once: it swells as if hovered and pressed for a
    * moment. Meanwhile the host has `--glass-bend`, for content that
@@ -524,6 +526,7 @@ export function GlassLayer({
   trigger,
   disabled = false,
   swell = true,
+  pressLight = true,
   pulse,
   pulseHold,
   nod,
@@ -706,7 +709,7 @@ export function GlassLayer({
       visible: false,
       // What this glass is, for the light of a press (see GLOW in engine.ts): one that swells is a
       // button and takes the flash of a press; one that holds still (a card) is a surface.
-      button: swell,
+      button: swell && pressLight,
       // A button is pulled after the pointer that holds it (PULL); glass that holds still (a card) is not.
       pull: pull && swell,
       grow: 1,
@@ -1338,7 +1341,7 @@ export function GlassLayer({
       nodRef.current = null
       unlit()
     }
-  }, [material, backdrop, live, roomX, roomY, fixedWidth, except, trigger, disabled, swell, pull])
+  }, [material, backdrop, live, roomX, roomY, fixedWidth, except, trigger, disabled, swell, pressLight, pull])
 
   return (
     <>
