@@ -1,6 +1,204 @@
 [
   {
     "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "跨越 70 年、约 50 TB 档案失而复得：Nine PBS 起诉云存储商与铁山公司取回历史影像（单源未证实）",
+    "summary": "美国圣路易斯公共电视台 Nine PBS 在云存储商 Open Source Storage 停运切断访问后，先后起诉该商与数据中心运营商铁山公司，最终取回约 50 TB、超 11,000 个文件的历史影像档案（转述 Ars Technica）。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/414.htm",
+    "publishedAt": "2026-12-19T04:07:34.148Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》圣诞限时免费领（单源未证实）",
+    "summary": "官方称无需购买游戏本体也能独立游玩；本体冬促 -80% 至 21.6 元，至 2027-01-05。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/413.htm",
+    "publishedAt": "2026-12-19T04:07:34.013Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "107 万篇新闻洞察：AI 辅助写稿快 7.6%，但可见信源少 6%、读者点赞少 17.3%（单源未证实）",
+    "summary": "卑诗大学尚德商学院研究韩国 111 家媒体 107 万多篇文章：AI 辅助写稿出稿快 7.6%，但可见信源减少 6%，读者点赞少 17.3%、评论少 23.2%；发表于《MIS 季刊》。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/412.htm",
+    "publishedAt": "2026-12-19T04:07:33.893Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "Steam 喜加一：《吸血鬼幸存者》开发商 poncle 复古派对新作《Vampire Party》首发限免 48 小时（单源未证实）",
+    "summary": "12月18日在 Steam 推出，最多4人同场3D派对游戏；国区原价6元，北京时间12月21日零点前免费领取并永久保留，低多边形 PS1/N64 风，目前仅英文界面。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/411.htm",
+    "publishedAt": "2026-12-19T03:51:13.788Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "特斯拉美国官网小幅改版，重构 Model 3 与 Model Y 产品页面（单源未证实）",
+    "summary": "美国官网新版采用主展示页+各配置独立页结构，分别展示售价、续航、性能、配置；中国官网暂未变更。Model Y L Premium 起售价 63,990 美元，EPA 预估续航 332 英里。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/410.htm",
+    "publishedAt": "2026-12-19T03:51:13.688Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "启境汽车第 10000 台新车交付，韩天宇成为 GX7 车主（单源未证实）",
+    "summary": "GX7 为品牌第二款量产车，11月8日开启集中交付，全系标配华为乾崑智驾 ADS 5、鸿蒙座舱 6，1.5T 增程，综合续航最高 1580 公里。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/409.htm",
+    "publishedAt": "2026-12-19T03:37:21.038Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "Anthropic 宣布：从下一代 Opus 起，Claude 将屏蔽大语言模型预训练相关研究（单源未证实）",
+    "summary": "屏蔽范围覆盖预训练数据、分词器、架构、优化器、扩展规律等所有规模；自 Claude Fable 5.2 起已调整训练以放缓 LLM 研发能力提升，非 LLM 任务不受影响。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/408.htm",
+    "publishedAt": "2026-12-19T03:37:20.921Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为 Robotaxi 拓展做准备（单源未证实）",
+    "summary": "特斯拉 12月14日在瑞士申请该商标（待审核），涵盖自动驾驶电动车、网约车预订软件、车队管理、运输与租赁/共享等；FSD 监管许可申请预计年底前有决定。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/407.htm",
+    "publishedAt": "2026-12-19T03:37:20.810Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "江淮汽车公告：尊界 V800 制动踏板支架断裂主因是结构强度设计问题，已启动召回（单源未证实）",
+    "summary": "三部门通报称主因是结构强度设计问题，未发现制造/装配/适配/老化等其他因素；江淮已改进设计并立即启动召回，初步评估对当期经营业绩不产生重大影响。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/406.htm",
+    "publishedAt": "2026-12-19T03:37:20.699Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "开源项目 Dive Makeup 登场，被称作 OpenAI 电脑操控智能体 Skydive 的开源平替（单源未证实）",
+    "summary": "纯 Go、Apache-2.0、运行时内存约 30MB，最新版 0.5.1、778 Star；默认只读屏幕注释教程，用户主动开启才接管键鼠，写入需批准，密码/锁屏界面自动暂停捕获。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/405.htm",
+    "publishedAt": "2026-12-19T03:37:20.591Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "消息称“虚假招聘面试”成黑客新型攻击手段，多家企业出现重大网络安全事故（单源未证实）",
+    "summary": "伪装 HR 诱骗员工下载含恶意代码的面试项目，1Password、币安均中招。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/404.htm",
+    "publishedAt": "2026-12-19T03:06:18.136Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "“天书代码”甩给学术界后 Anthropic 数学家致歉：一半怪我，一半怪 Claude AI（单源未证实）",
+    "summary": "Levent Alpöge 就黎曼猜想证明的混乱发帖向数学界道歉。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/403.htm",
+    "publishedAt": "2026-12-19T03:06:18.024Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防 AI 作弊（单源未证实）",
+    "summary": "2027 考研报名 347 万，初试今明两天，教育部将加强检测智能作弊设备、严防“AI 作弊”。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/402.htm",
+    "publishedAt": "2026-12-19T03:06:17.904Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "Epic 游戏商店突然下架《幻兽帕鲁》，联动《堡垒之夜》活动也被叫停（单源未证实）",
+    "summary": "Epic 称自身操作失误，已购玩家退款并免费赠送，联动《堡垒之夜》活动同时叫停。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/401.htm",
+    "publishedAt": "2026-12-19T03:06:17.789Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台纳德拉，称只是面子工程（单源未证实）",
+    "summary": "Copilot Cowork“11 人团队”宣传遭前员工反驳，前顾问称其只是做了面子工程。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/400.htm",
+    "publishedAt": "2026-12-19T03:06:17.654Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "台湾 AI 驱动的融资热潮出现扩大裂痕（单源未证实）",
+    "summary": "Bloomberg Tech 报道台湾 AI 驱动的融资热潮出现扩大裂痕；哨兵 RSS 命中标题与链接，Bloomberg 原页无法打开核正文，暂未获第二源印证细节。单源未证实。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+    "publishedAt": "2026-12-19T02:51:15.492Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "研究显示《圣经》中的“伯利恒之星”可能并非真实天文现象，而是叙事演绎元素（单源未证实）",
+    "summary": "IT之家转 space.com：MIT 研究人员 Aaron M. Adair 模拟约 5.29 亿种轨道配置并分析 24 部古希腊天文文献，均无法符合马太福音描述；成果发于《npj Heritage Science》。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/399.htm",
+    "publishedAt": "2026-12-19T02:36:23.661Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "尊界汽车召回计划公布：免费上门取送车、制动系统终身质保等（单源未证实）",
+    "summary": "尊界 V800 制动踏板总成支架断裂通报后召回方案公布：12月19日起更换优化后制动踏板总成，免费上门取送、赠 20,000 App 积分，制动系统终身质保。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/398.htm",
+    "publishedAt": "2026-12-19T02:36:23.058Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "文远知行启动右舵版 Robotaxi 量产，首批面向新加坡及中国香港（单源未证实）",
+    "summary": "基于与吉利远程合作的 GXR，右舵版适配靠左行驶，满负荷每 5 分钟下线一辆，预计 2027 年右舵上路 200-300 辆。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/397.htm",
+    "publishedAt": "2026-12-19T02:36:22.554Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "非营利组织呼吁谷歌开放关闭 AI 搜索权限，并推出插件屏蔽 AI 概览（单源未证实）",
+    "summary": "IT之家转 TechCrunch：EFF 呼吁谷歌把关闭 AI 搜索的选择权给所有用户，并推出扩展“Just the Links”屏蔽谷歌/必应 AI 摘要。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/396.htm",
+    "publishedAt": "2026-12-19T02:36:21.776Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "谷歌 Gemini Helium 跑分出炉：追平 Claude Opus 5.5、成本约 1/3（单源未证实）",
+    "summary": "IT之家转 Artificial Analysis：Helium 智能指数 v5.1 xhigh 档 55 分，与 Claude Opus 5.5 持平，单任务成本 3.80 美元 vs 11.99 美元，幻觉率升至 18%。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/395.htm",
+    "publishedAt": "2026-12-19T02:36:21.246Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "Claude Mythos 5.2 昨日错误率上升，影响约 19 分钟（单源未证实）",
+    "summary": "据 Anthropic 状态页（IT之家转述）：Claude Mythos 5.2 与 Fable 5.2 于 12月18日北京时间 23:08-23:27 错误率上升，23:59 标记已解决。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/394.htm",
+    "publishedAt": "2026-12-19T02:36:20.751Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
     "title": "澳大利亚折扣零售商 Kmart 加入遭黑客攻击品牌名单，矛头指向 Yotpo（单源未证实）",
     "summary": "Bloomberg Tech 报道称，澳大利亚折扣零售商 Kmart 加入遭黑客攻击的品牌名单，相关品牌将矛头指向 Yotpo。单源未证实，未做二次交叉证实。",
     "source": "Bloomberg Tech",
