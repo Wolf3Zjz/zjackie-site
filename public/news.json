@@ -1,6 +1,24 @@
 [
   {
     "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "The Verge 年终播客：AI 变强了，反弹也更猛了",
+    "summary": "The Verge 年终播客标题涉及 Anthropic、OpenAI、Jensen Huang / NVIDIA 的 2026 年终回顾；单源未证实，仅 RSS 标题，原文页未能打开核详情。",
+    "source": "The Verge（单源未证实）",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "publishedAt": "2026-12-19T15:06:29.624Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
+    "title": "Anthropic 开源类 Rust 语言 Rattle，面向 LLM 生成代码的正确性证明",
+    "summary": "Anthropic 12 月 17 日在 GitHub 开源 Rattle：类 Rust 依赖类型语言，目标把正确性证明延伸到 x86-64 Linux 可执行文件字节层面，含 AnTT 定理证明器；仍是研究预览，未维护、未经安全审计，官方警告不要用于生产环境。",
+    "source": "IT之家（已多源交叉证实）",
+    "url": "https://www.ithome.com/1/044/616.htm",
+    "publishedAt": "2026-12-19T15:06:29.497Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-19-aHR0cHM6Ly93",
     "title": "BLG 连斩 4 支韩国队夺冠，《英雄联盟》S16 中国 LPL 纪录片《风起今朝》今日播出",
     "summary": "纪录片今晚 19:00 已在 B 站上线；BLG 决赛 3:1 胜 GEN，连斩 HLE、DK、T1、GEN，LPL 时隔 1834 天再夺 S 赛冠军；单源未证实。",
     "source": "IT之家（单源未证实）",
