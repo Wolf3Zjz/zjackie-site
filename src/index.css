@@ -582,18 +582,20 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 .news-strip { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 18px; margin: 18px 0 4px; border-radius: 24px; }
 .news-strip-label { flex-shrink: 0; font-weight: 650; color: inherit; }
 .news-strip time { color: inherit; opacity: .78; }
-.news-strip-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.news-strip-title { white-space: nowrap; }
 .news-strip time { margin-left: auto; flex-shrink: 0; }
-/* 内容滚动轮播：视口只露一行，轨道逐条上滚；行高与视口等高，translateY 按行推进 */
-.news-strip-viewport { flex: 1; min-width: 0; height: 1.5em; overflow: hidden; }
-.news-strip-track { display: flex; flex-direction: column; transition: transform .65s cubic-bezier(.22, 1, .36, 1); will-change: transform; }
-.news-strip-row { display: flex; align-items: center; gap: 10px; height: 1.5em; flex-shrink: 0; }
+/* 左右滚动（marquee）：当天条目横排成长带、复制一份，translateX -50% 无缝循环，标题完整不截断 */
+.news-strip-viewport { flex: 1; min-width: 0; height: 1.5em; overflow: hidden; display: flex; align-items: center; mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
+.news-strip-track { display: flex; flex-direction: row; align-items: center; width: max-content; animation: news-marquee linear infinite; will-change: transform; }
+@keyframes news-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.news-strip-row { display: inline-flex; align-items: center; gap: 10px; height: 1.5em; flex-shrink: 0; padding-right: 28px; }
+.news-strip-sep { opacity: .5; }
 .news-strip-row .news-strip-title { min-width: 0; }
 .news-strip-dots { display: inline-flex; gap: 4px; flex-shrink: 0; }
 .news-strip-dots span { width: 5px; height: 5px; border-radius: 50%; background: currentColor; opacity: .35; transition: opacity .3s ease, transform .3s ease; }
 .news-strip-dots span.is-active { opacity: 1; transform: scale(1.25); }
 @media (prefers-reduced-motion: reduce) {
-  .news-strip-track { transition: none; }
+  .news-strip-track { animation: none; }
 }
 .news-board { list-style: none; margin: 8px 0 0; padding: 0; }
 .news-item { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
@@ -833,7 +835,7 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
       手机端隐藏圆点、标题占满剩余宽度单条轮播可读，桌面端圆点封顶防溢出。
    2) 触摸端 :hover 粘滞 + tap 高亮让资讯栏一点变白：hover 效果只给真鼠标，
       触摸点按无高亮、直接跳转（玻璃 swell 已在 NewsBoard 按 pointer 类型关）。
-   3) 资讯栏在单列布局沉到页面最底部：手机端提到文章流之前（横条/快捷入口之后），
+   3) 资讯栏手机端挪到页面最底部（文章流与标签之后，order:99），
       列表高度封顶 340px，不再整屏嵌套滚动困住手指。 */
 .news-strip-dots { max-width: 72px; overflow: hidden; }
 .news-strip, .news-rail-card { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
@@ -844,7 +846,7 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
   .news-strip-title { font-size: .92rem; }
   .home-grid { display: flex; flex-direction: column; gap: 10px; }
   .home-grid .index { display: contents; }
-  .home-grid .news-rail { order: -1; margin-top: 10px; }
+  .home-grid .news-rail { order: 99; margin-top: 18px; }
   .news-rail-list { max-height: 340px; }
 }
 @media (hover: none), (pointer: coarse) {

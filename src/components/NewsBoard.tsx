@@ -123,22 +123,13 @@ export function NewsStrip() {
     const d = new Date(item.publishedAt)
     return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate()
   })
-  const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
-  // 内容滚动轮播：多条资讯逐条上滚轮换，悬停/聚焦暂停方便点，
-  // 尊重 prefers-reduced-motion（不自动滚动，只显示最新一条）
-  useEffect(() => {
-    if (list.length < 2 || paused) return
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const timer = window.setInterval(() => setIndex(i => (i + 1) % list.length), 4000)
-    return () => window.clearInterval(timer)
-  }, [list.length, paused])
   if (list.length === 0) return null
-  const current = list[index % list.length]
+  const current = list[0]
+  // 左右滚动（marquee）：当天条目横向排成一条长带、复制一份无缝循环，
+  // 标题完整不截断；悬停/聚焦暂停。时长随条目数缩放，保持匀速可读。
+  const loop = [...list, ...list]
   return (
-    // 同资讯卡：直接复刻 Hero「浏览最新实测」GlassButton 宿主（tinted + bg-primary
-    // text-primary-foreground + GlassLayer pull，restHeight=48 绝对像素），
-    // 颜色、质感、悬停/按压/拖拽动效、日夜模式与按钮完全一致。
     <a
       data-glass-host=""
       className="news-strip bg-primary text-primary-foreground"
@@ -155,23 +146,20 @@ export function NewsStrip() {
       <span className="news-strip-viewport" aria-hidden="true">
         <span
           className="news-strip-track"
-          style={{ transform: `translateY(-${(index % list.length) * 1.5}em)` }}
+          style={{
+            animationDuration: `${Math.max(24, list.length * 7)}s`,
+            animationPlayState: paused ? 'paused' : 'running',
+          }}
         >
-          {list.map(item => (
-            <span key={item.id} className="news-strip-row">
+          {loop.map((item, i) => (
+            <span key={`${item.id}-${i}`} className="news-strip-row">
               <span className="news-strip-title">{item.title}</span>
               <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
+              <span className="news-strip-sep">·</span>
             </span>
           ))}
         </span>
       </span>
-      {list.length > 1 && (
-        <span className="news-strip-dots" aria-hidden="true">
-          {list.map((item, i) => (
-            <span key={item.id} className={i === index % list.length ? 'is-active' : ''} />
-          ))}
-        </span>
-      )}
     </a>
   )
 }
