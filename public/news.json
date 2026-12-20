@@ -1,6 +1,15 @@
 [
   {
     "id": "2026-12-20-aHR0cHM6Ly93",
+    "title": "AMD 刊发两份安全公告：近 40 个漏洞涉多条产品线，RDNA 1/2 等不计划修复",
+    "summary": "AMD 本月 8 日刊发两份安全公告（AMD-SB-6017 / AMD-SB-6023），解释 Radeon RX 7000 系列固件更新原因；跨多条产品线合计近 40 个漏洞，单一产品不涉及全部。RDNA 1/2 独显及 Radeon PRO VII、RX Vega 不计划修复，Instinct MI 缓解措施已于 2024~2026 年陆续推送。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/822.htm",
+    "publishedAt": "2026-12-20T13:43:20.160Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-20-aHR0cHM6Ly93",
     "title": "比亚迪方程豹钛 6 测试车谍照曝光",
     "summary": "公众号“迪粉之家”分享钛 6 测试车谍照：方盒子外观、贯穿式 LED 灯带、车顶激光雷达，预计支持高阶辅助驾驶；定位介于钛 3 与钛 7 之间，计划 2027 年上半年推出。",
     "source": "IT之家",
@@ -2941,14 +2950,5 @@
     "summaryBy": "Grok（grok-4.7）",
     "title": "卢特尼克参议院听证会为芯片出口管制辩护",
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing"
-  },
-  {
-    "id": "2026-12-17-vision-pro-scaleback",
-    "publishedAt": "2026-12-17T21:18:00+08:00",
-    "source": "Bloomberg / 9to5Mac",
-    "summary": "据彭博社报道，苹果正大幅收缩Vision Pro的销售与研发，大量员工转岗至智能眼镜、Siri等项目。这款约3万元的头显上市不到3年。",
-    "summaryBy": "Grok（grok-4.7）",
-    "title": "苹果大幅收缩 Vision Pro 销售与研发",
-    "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/"
   }
 ]
