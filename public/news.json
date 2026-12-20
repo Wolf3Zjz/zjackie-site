@@ -1,6 +1,24 @@
 [
   {
     "id": "2026-12-20-aHR0cHM6Ly93",
+    "title": "知名键盘制造商 Keychron 官网下载链接遭篡改，官方紧急提醒卸载",
+    "summary": "IT之家报道（单源未证实）：Keychron称2026年12月5日至9日期间官网 Assist 和 QMK Toolbox 下载链接遭篡改，此期间下载者应立即卸载；官方已公布非正版SHA-256哈希供比对，匹配则卸载、删残留并安全扫描，尚未解释篡改原因。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/834.htm",
+    "publishedAt": "2026-12-20T14:50:25.422Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-20-aHR0cHM6Ly93",
+    "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
+    "summary": "IT之家援引新华社（单源未证实）：北京人形机器人创新中心称中试验证平台已实现“机器人造机器人”，国内率先落地“机器人智造机器人”产线，完成头部轴承压装、芯片安装、航插头装配等7项核心工艺自主精密作业；平台占地9700平方米、500台套设备、年产能5000台套，平均1小时完成一台整机组装。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/835.htm",
+    "publishedAt": "2026-12-20T14:50:25.278Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-20-aHR0cHM6Ly93",
     "title": "印度航空指控员工、经销商“组团”盗卖飞机零部件，损失约 2,500 万卢比",
     "summary": "路透社报道、IT之家转引（单源未证实）：印航向警方报案，指控现任/前任员工盗窃德里机场工程仓库安全关键零部件转卖经销商，名单含 9 名现任/前任员工等，估损约 2,500 万卢比（约合 181.7 万元人民币），目前为报案指控、未经司法认定。",
     "source": "IT之家",
@@ -3031,14 +3049,5 @@
     "url": "https://www.reuters.com/world/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-2026-12-17/",
     "publishedAt": "2026-12-18T08:01:11.176Z",
     "summaryBy": "Grok（grok-4.7）"
-  },
-  {
-    "id": "2026-12-17-lutnick-chip-hearing",
-    "publishedAt": "2026-12-17T22:33:00+08:00",
-    "source": "Bloomberg / WSJ / TechCrunch",
-    "summary": "美商务部长卢特尼克在参议院银行委员会听证会上为芯片出口管制执法辩护。议员追问英伟达先进AI芯片经东南亚流向中国及实体清单延迟问题。",
-    "summaryBy": "Grok（grok-4.7）",
-    "title": "卢特尼克参议院听证会为芯片出口管制辩护",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing"
   }
 ]
