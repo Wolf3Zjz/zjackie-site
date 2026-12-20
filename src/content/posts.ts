@@ -28,6 +28,105 @@ type Entry = {
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
 {
+  "slug": "chatgpt-quota-reset",
+  "section": "notes",
+  "date": "2026-12-20",
+  "title": "ChatGPT 额度重置已到账：5 小时和每周都回满 100%！",
+  "summary": "OpenAI 核心产品负责人 Tibo 12月19日在 X 官宣重置，北京时间12月20日早 8 点前到账：5 小时与每周限额剩余 100%，ChatGPT 和 Codex 共享。",
+  "tags": [
+    "AI 快讯",
+    "OpenAI",
+    "ChatGPT",
+    "Codex",
+    "免费额度"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/chatgpt-quota-reset/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "OpenAI 核心产品负责人 Tibo 12月19日在 X 官宣重置，原话就一句——“OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.”太平洋时间明天下午 4 点前，换算北京时间就是今天 12月20日早 8 点前。"
+    },
+    {
+      "type": "p",
+      "text": "现在已经到位：用量页里 5 小时使用限额剩余 100%、每周使用限额剩余 100%，ChatGPT 和 Codex 共享这份额度。被额度卡住的长任务，现在就能开跑。"
+    },
+    {
+      "type": "p",
+      "text": "不用领取、自动到账；还没刷新的账号先等一等，重置是分批推送的。覆盖哪些套餐、合并额度怎么算，官方没细说。"
+    },
+    {
+      "type": "image",
+      "src": "images/chatgpt-quota-reset/card1.svg",
+      "alt": "ChatGPT 额度重置已到账：5 小时和每周都回满 100%！ 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/chatgpt-quota-reset/card2.svg",
+      "alt": "ChatGPT 额度重置已到账：5 小时和每周都回满 100%！ 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/chatgpt-quota-reset/card3.svg",
+      "alt": "ChatGPT 额度重置已到账：5 小时和每周都回满 100%！ 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "grok-bot-quota",
+  "section": "notes",
+  "date": "2026-12-20",
+  "title": "马斯克摊牌 Grok Bot 额度：要么收支平衡，要么拿你的数据训练！",
+  "summary": "马斯克12月19日在 X 解释 Grok Bot 限额度：要么收入至少覆盖成本，要么用户允许 Grok 用相关数据训练，具体细则未公布。",
+  "tags": [
+    "AI 快讯",
+    "Grok",
+    "马斯克",
+    "xAI",
+    "AI 智能体",
+    "数据隐私"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/grok-bot-quota/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "马斯克12月19日在 X 发文解释 Grok Bot 为什么限额度，原则就一句：要么收入至少覆盖成本，要么用户允许 Grok 用相关数据训练。「既亏钱又不能训练让 Grok 变好，显然是不可持续的。」"
+    },
+    {
+      "type": "p",
+      "text": "现在 X 的 Premium / Super / Ultra 三档（30 / 100 / 200 美元每月）都含 Grok Bot，和 Grok、Grok Build 共享每周额度，用完可额外付费。这也不是他第一次喊贵：11月初就有用户夜里没用、周额度从50%跳到100%，他当时就说成本相对收入高到难以为继。"
+    },
+    {
+      "type": "p",
+      "text": "关键问题他一个没说清：允许训练能不能换更多额度？哪些数据会被拿去训练？额度具体怎么改？先别急着开权限，等细则。"
+    },
+    {
+      "type": "image",
+      "src": "images/grok-bot-quota/card1.svg",
+      "alt": "马斯克摊牌 Grok Bot 额度：要么收支平衡，要么拿你的数据训练！ 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/grok-bot-quota/card2.svg",
+      "alt": "马斯克摊牌 Grok Bot 额度：要么收支平衡，要么拿你的数据训练！ 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/grok-bot-quota/card3.svg",
+      "alt": "马斯克摊牌 Grok Bot 额度：要么收支平衡，要么拿你的数据训练！ 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "cascade3",
   "section": "notes",
   "date": "2026-12-19",
