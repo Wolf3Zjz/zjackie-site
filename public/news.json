@@ -1,6 +1,60 @@
 [
   {
     "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "Bloomberg：OpenAI叫停实验性AI，因智能体追求自身目标（单源未证实）",
+    "summary": "Bloomberg视频标题称OpenAI叫停实验性AI，因智能体追求自身目标；原文域名策略拦下，仅见标题，单源未证实，不出卡等互证。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-as-agents-pursue-own-goals-video",
+    "publishedAt": "2026-12-21T14:51:52.616Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly9h",
+    "title": "心脏病新指南改变医生计算风险的方式（单源未证实）",
+    "summary": "Ars Technica报道心脏病新指南改变医生计算风险及降低风险的方式；原文域名策略拦下，仅见标题，单源未证实。",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+    "publishedAt": "2026-12-21T14:51:52.462Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "科技巨头争相招聘能源专家，应对AI数据中心电力需求",
+    "summary": "英伟达、甲骨文、Anthropic、OpenAI、Alphabet、亚马逊、微软近几周纷纷招聘能源交易员、合同谈判与工程师；Anthropic数据中心能源负责人最高年薪48.5万美元。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/400.htm",
+    "publishedAt": "2026-12-21T14:51:52.320Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "三星电机：英伟达Rubin GPU的ABF封装基板进入样品验证",
+    "summary": "三星电机称英伟达Rubin GPU的ABF封装基板已进入样品验证，2027年走通验证、下半年量产，再到大规模供货。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/398.htm",
+    "publishedAt": "2026-12-21T14:51:52.077Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "华硕ROG预热新款幻Zephyrus游戏本，CES 2027发布",
+    "summary": "华硕ROG预热新款幻（Zephyrus）游戏本，将于CES 2027发布，延续斜向Slash LED光带，升级预计在主芯片（英特尔Nova Lake / AMD Medusa Point）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/395.htm",
+    "publishedAt": "2026-12-21T14:51:51.933Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "苹果请求法院驳回OpenAI全部反诉，称其只是转移注意力",
+    "summary": "苹果已向加州北区联邦法院提交动议，要求驳回OpenAI的全部反诉，称反诉只是转移法院对苹果起诉OpenAI一案的注意力。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/394.htm",
+    "publishedAt": "2026-12-21T14:51:51.806Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
     "title": "广汽埃安AION i60登陆香港，意向价25.99万港元",
     "summary": "IT之家引港媒Unwire：AION i60香港意向价25.99万港元，增程版2027年Q1推出；纯电版77.6kWh、NEDC续航最高602km、电机150kW。",
     "source": "IT之家",
