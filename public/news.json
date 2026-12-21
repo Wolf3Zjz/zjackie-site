@@ -1,6 +1,69 @@
 [
   {
     "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "广汽埃安AION i60登陆香港，意向价25.99万港元",
+    "summary": "IT之家引港媒Unwire：AION i60香港意向价25.99万港元，增程版2027年Q1推出；纯电版77.6kWh、NEDC续航最高602km、电机150kW。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/390.htm",
+    "publishedAt": "2026-12-21T14:35:55.184Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "OpenAI与Anthropic被曝拟出售未公开前沿模型访问权（单源未证实）",
+    "summary": "IT之家引Axios知情人士：两家拟定制化付费开放未发布前沿模型，部分交易或达数亿美元；OpenAI回应称广泛可访问承诺未变。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/392.htm",
+    "publishedAt": "2026-12-21T14:35:55.066Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "研究人员称中国黑客劫持The Intercept爆料热线",
+    "summary": "Drop Site News同日印证：其Signal爆料线长期闲置后被疑似中国情报人员接管、冒充机构联系潜在线人，Hewa Network调查指认；The Intercept尚未公开警告读者。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-hackers-hijacked-intercept-s-tip-line-researchers-say",
+    "publishedAt": "2026-12-21T14:35:54.955Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "X-energy与Amazon合作宾州12台小型核反应堆，最高960MW",
+    "summary": "X-energy与Vistra拟在宾州Beaver Valley建12台Xe-100小型模块化反应堆、最高960MW，Amazon共同出资、可行后签长期购电协议；Reuters与公司公告交叉印证。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors",
+    "publishedAt": "2026-12-21T14:35:54.841Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "Stellantis退出CES 2027，CEO开幕主题演讲取消",
+    "summary": "CEO Antonio Filosa原定1月6日开幕主题演讲取消，系削减成本、聚焦FaSTLAne 2030核心业务；The Autopian已获Stellantis发言人确认。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/stellantis-pulls-out-of-ces-as-ceo-filosa-accelerates-on-cuts",
+    "publishedAt": "2026-12-21T14:35:54.722Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "法国欧洲事务代表预计俄罗斯在欧洲混合攻击将增多（单源未证实）",
+    "summary": "Benjamin Haddad称俄可能升级混合攻击、破坏、网络攻击及对民主的干预。仅Bloomberg视频摘要，单源未证实。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/haddad-expect-more-hybrid-attacks-from-russia-in-europe-video",
+    "publishedAt": "2026-12-21T14:35:54.592Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "波兰要求国有企业加强网络安全，此前Orlen遭重大攻击",
+    "summary": "Reuters交叉印证：上周PKN Orlen遭重大网络攻击致运营受扰，Tauron也在调查售电单位疑似客户数据泄露；波兰政府称AI让攻击更复杂，国有企业须增加网络安全投入。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/poland-tells-state-firms-to-boost-it-security-after-orlen-attack",
+    "publishedAt": "2026-12-21T14:35:54.451Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
     "title": "赛豆科技AIVA总裁李博回应与火山引擎合作：深度共创、无股权合作（单源未证实）",
     "summary": "IT之家转蓝鲸汽车：李博称双方为深度共创、联合定义、联合开发模式，没有相关股权合作；首款车AIVA ME7预售25万-35万元，首搭豆包座舱助手双擎版。单源未证实。",
     "source": "IT之家",
