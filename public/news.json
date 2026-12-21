@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-21-aHR0cHM6Ly9v",
+    "title": "OpenAI发布Voyager计划，首个模型GPT-Ada面向选定企业/研究机构",
+    "summary": "Voyager面向选定企业/研究机构提前开放最先进能力，GPT-Ada可经Codex、OpenAI API与合作平台使用。官网称其从零设计64位乱序RISC-V核，最高推理下90%设计达标、估算吞吐平均为参考核5.0倍；GPU kernel优化可把同等流量1亿美元硬件账单降至最低2800万美元（SemiAnalysis验证口径）。",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/voyager",
+    "publishedAt": "2026-12-21T14:14:22.234Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly9v",
+    "title": "GPT-Ada助物理学家推进数十年难题，OpenAI发两篇新预印本",
+    "summary": "两篇新预印本：一是M理论中迄今最简的加速膨胀宇宙模型；二是空间格点加连续时间下模拟完整标准模型实时动力学的方法。",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "publishedAt": "2026-12-21T14:14:22.095Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly9v",
+    "title": "OpenAI展示GPT-Ada游戏开发：两周把动画短片做成Unreal可玩游戏",
+    "summary": "OpenAI官网称GPT-Ada两周内做了两个游戏：把动画短片CRITTERZ做成Unreal可玩游戏（研究预览约1.8GB），及原创Bite Size Town；数百个可破坏物件，单资产从约一周压缩到4小时。",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "publishedAt": "2026-12-21T14:14:21.965Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "Amazon与Instinct合作agentic购物，Alexa for Shopping接入iMessage/RCS",
+    "summary": "即日起美国Instinct用户经iMessage/RCS可通过Alexa for Shopping获得Amazon商品推荐，无需绑定Amazon账号；经Amazon Shopping MCP实现agent-to-agent，结账回Amazon app/网站。",
+    "source": "Amazon",
+    "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss",
+    "publishedAt": "2026-12-21T14:14:21.794Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "Prime Video与Amazon MGM Studios盘点AI应用：唇形同步、SD转HD等",
+    "summary": "Amazon官网汇总Prime 360、Prime Insights、唇形同步、Shop the Show、SD转HD（60+部MGM作品）与MGM AI辅助创作套件等，多为已有功能盘点。",
+    "source": "Amazon",
+    "url": "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai?utm_source=rss",
+    "publishedAt": "2026-12-21T14:14:21.671Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "波兰监管警告AI辅助网络攻击威胁支付fintech",
+    "summary": "波兰金融监管局KNF称AI辅助攻击正威胁随银行外包数字支付而壮大的fintech，已检测到更多针对波兰金融机构的入侵尝试。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/poland-s-regulator-warns-cyberattacks-threaten-payment-fintechs",
+    "publishedAt": "2026-12-21T14:14:21.549Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "同德时隔17年再推AMD平台，锐龙AI Max+ 395迷你主机（单源未证实）",
+    "summary": "IT之家引VideoCardz：XTR Station 395/ELITE为16核Zen 5、Radeon 8060S、120W，64GB/1TB与128GB/2TB两档，称支持Q4量化235B+大模型互联。未另行交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/387.htm",
+    "publishedAt": "2026-12-21T14:14:21.427Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "铠侠启动太空SSD固件研发，面向近地轨道抗辐射自恢复",
+    "summary": "项目获日本宇宙战略基金资助，面向近地轨道，用商用SSD加固件实现抗宇宙射线软错误与高温自恢复；未公布型号、容量与商用时间。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/386.htm",
+    "publishedAt": "2026-12-21T14:14:21.302Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
     "id": "2026-12-21-aHR0cHM6Ly93",
     "title": "彭博：OpenAI将向精选客户开放未发布强力AI模型（单源未证实）",
     "summary": "彭博报道称OpenAI让一小批公司和研究机构使用其未发布的强力模型，属新计划的一部分；正文付费墙，只核到标题与导语，未见OpenAI官方确认。",
