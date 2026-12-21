@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "赛豆科技AIVA总裁李博回应与火山引擎合作：深度共创、无股权合作（单源未证实）",
+    "summary": "IT之家转蓝鲸汽车：李博称双方为深度共创、联合定义、联合开发模式，没有相关股权合作；首款车AIVA ME7预售25万-35万元，首搭豆包座舱助手双擎版。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/388.htm",
+    "publishedAt": "2026-12-21T14:20:59.347Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "日本三井住友信托银行信息可能泄露，约377万条记录（单源未证实）",
+    "summary": "IT之家转述该行公告：Life Guide及相关系统遭非法访问，可能泄露约377万条记录，含养老金与定期储蓄系统信息；系统已隔离暂停，暂未确认资产受损或信息被非法使用。单源未证实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/389.htm",
+    "publishedAt": "2026-12-21T14:20:59.222Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
     "id": "2026-12-21-aHR0cHM6Ly9v",
     "title": "OpenAI发布Voyager计划，首个模型GPT-Ada面向选定企业/研究机构",
     "summary": "Voyager面向选定企业/研究机构提前开放最先进能力，GPT-Ada可经Codex、OpenAI API与合作平台使用。官网称其从零设计64位乱序RISC-V核，最高推理下90%设计达标、估算吞吐平均为参考核5.0倍；GPU kernel优化可把同等流量1亿美元硬件账单降至最低2800万美元（SemiAnalysis验证口径）。",
