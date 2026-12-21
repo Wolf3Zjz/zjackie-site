@@ -21,4 +21,5 @@ export const COVER_EDGES: Record<string, [string, string]> = {
   'images/cascade3/card1.svg': ['rgb(90 117 144)', 'rgb(101 142 177)'],
   'images/chatgpt-quota-reset/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
   'images/grok-bot-quota/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
+  'images/openai-eim1/card1.svg': ['rgb(89 117 143)', 'rgb(100 142 177)'],
 }
