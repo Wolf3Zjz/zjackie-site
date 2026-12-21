@@ -31,7 +31,7 @@ const entries: Entry[] = [
   "slug": "research-workflow-guide",
   "section": "notes",
   "date": "2026-12-21",
-  "title": "别把大模型当搜索引擎用，六步搭起科研工作流",
+  "title": "《别把大模型当搜索引擎用，六步搭起科研工作流》",
   "summary": "聊天窗口只适合商量和干活，不适合当实验记录本。先看成品、再讲好处、三步搭起科研记录库，附日常用法、避坑清单和科研搭库向导 Skill。",
   "tags": [
     "AI",
