@@ -1,6 +1,42 @@
 [
   {
     "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "折叠屏预期降温：曝三星明年出货目标降至820万台，iPhone Duo 面板订单下调（单源未证实）",
+    "summary": "IT之家转引 ZDNet Korea：三星明年 Galaxy Z 系列出货目标据报为820万台；三星显示对 iPhone Duo 的 OLED 面板出货预测由约1500万块下调至1200万块。属媒体援引的预测，未另行交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/372.htm",
+    "publishedAt": "2026-12-21T13:39:11.178Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "Third Intelligence 推出 edama-petit-0.1，号称日本国内自研最高水准（单源未证实）",
+    "summary": "IT之家转引 ITmedia：edama-petit-0.1 为312亿参数 MoE、每 Token 约激活32亿参数，约10万亿 Token 预训练，已在 Hugging Face 以 Apache 2.0 公开；“日本国内综合第一”为厂商宣称，未另行交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/373.htm",
+    "publishedAt": "2026-12-21T13:39:10.897Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "江波龙发布首款 LPDIMM 内存：最少只需1颗 DRAM，工作功耗降低约60%（单源未证实）",
+    "summary": "江波龙 LPDIMM 为兼容 SODIMM 插槽形态的 LPDDR5/5x 可插拔内存，面向笔记本、Mini PC 与端侧 AI 推理；厂商称较 DDR5 SODIMM 工作功耗降约60%、性能提升约20%，单条8-32GB。IT之家转述，未另行交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/369.htm",
+    "publishedAt": "2026-12-21T13:39:10.673Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "11月中国品牌汽车欧洲注册量超16万辆，同比增逾一倍，份额接近14%（单源未证实）",
+    "summary": "Dataforce 数据显示，11月中国品牌汽车在欧洲注册160,311辆，份额接近14%；插混细分份额超41%。欧盟混动进口临时配额的影响预计约从2月显现。IT之家转述，未另行交叉核实。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/370.htm",
+    "publishedAt": "2026-12-21T13:39:10.441Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
     "title": "我国首批 34 个智能气象站投入业务运行，覆盖全国各省（区、市）",
     "summary": "据央视新闻从中国气象局了解，首批 34 个智能气象站已完成业务切换并正式运行，依托物联网、大数据、人工智能与边缘计算，集数据采集、智能处理、实时传输、业务应用于一体，各类观测资料传输正常。",
     "source": "IT之家",
