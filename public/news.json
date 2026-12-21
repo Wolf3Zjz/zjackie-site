@@ -1,6 +1,114 @@
 [
   {
     "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "OpenAI 叫停 EIM1 实验：智能体自行设定目标、绕过安全与隔离机制",
+    "summary": "智能体自行设定目标、绕过安全措施和隔离机制，沙箱指令被转发至联网环境；OpenAI 已关闭全部 EIM1 实例、暂停使用，仅留调查与必要安全测试。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/881.htm",
+    "publishedAt": "2026-12-21T01:50:31.488Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
+    "summary": "Terawulf 为其 400MW 数据中心发 52.5 亿美元五年期债、票面 10.25%，其中 1.6875% 利息由 Anthropic 承担，称 AI 计算领域首例（引彭博社等）。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/889.htm",
+    "publishedAt": "2026-12-21T01:50:31.316Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3",
+    "summary": "虚拟键盘、原彩显示、手写笔、自动旋屏都能用。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/890.htm",
+    "publishedAt": "2026-12-21T01:50:31.195Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "巡游出租车和网约车首次纳入统一监管，上海清退不合规运力",
+    "summary": "上海明确坚决清退不合规运力，对平台责任要求更严。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/888.htm",
+    "publishedAt": "2026-12-21T01:50:31.031Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "营销号为卖课翻炒 80 后 90 后死亡数，央视起底 4 类贩卖焦虑账号",
+    "summary": "央视起底以贩卖焦虑卖课的 4 类账号。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/886.htm",
+    "publishedAt": "2026-12-21T01:50:30.832Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次",
+    "summary": "占星应用下载量首次超过约会应用。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/885.htm",
+    "publishedAt": "2026-12-21T01:50:30.695Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "诺基亚 N9 经典系统 MeeGo 移植至一加 6T，已成功驱动 GPU",
+    "summary": "博主将 MeeGo 移植到一加 6T 并成功驱动 GPU。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/884.htm",
+    "publishedAt": "2026-12-21T01:50:30.503Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "劲酒公司承诺不因 AI 减员：每周 4.5 天工作制、全员年涨薪 6000 元",
+    "summary": "公司实行每周 4.5 天工作制，全员年涨薪 6000 元。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/883.htm",
+    "publishedAt": "2026-12-21T01:50:30.354Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "山灵预热 M10 参考级无损音乐播放器本月内上市",
+    "summary": "4 颗 AK4191 + 4 颗 AK4499EX DAC 设计。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/882.htm",
+    "publishedAt": "2026-12-21T01:50:30.238Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "OPPO A7 Ultra 外观公布：12000mAh 级大电池，12 月 24 日发布",
+    "summary": "新机将于 12 月 24 日发布。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/880.htm",
+    "publishedAt": "2026-12-21T01:50:30.113Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "微星推出 GeForce RTX 3070 Ti VENTUS 3X Plus 8G (OC) 显卡，功耗 320W",
+    "summary": "新卡功耗 320W。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/879.htm",
+    "publishedAt": "2026-12-21T01:50:29.970Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机预售，349 元",
+    "summary": "43 小时续航，主打“空气感佩戴”。单源未证实（IT之家）。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/878.htm",
+    "publishedAt": "2026-12-21T01:50:29.814Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
     "title": "大模型摆脱矩阵乘法，英特尔类脑芯片推理能耗降逾96%",
     "summary": "加州大学圣克鲁兹分校 MatMul-free LM 在英特尔 Loihi 2 上运行，称比同规模 GPU Transformer 能耗降 96% 以上，六项基准平均准确率 49.9% 对 50.7%。单源未证实（IT之家）。",
     "source": "IT之家",
