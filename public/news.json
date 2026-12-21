@@ -1,6 +1,96 @@
 [
   {
     "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "澳大利亚网络攻击对投资者的冲击正在减弱（单源未证实）",
+    "summary": "Bloomberg Tech 标题称澳大利亚网络攻击对投资者的冲击正在减弱；原文抓取被拦，仅据 RSS 标题登记，未核到正文细节，单源未证实。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-s-cyberattacks-are-losing-their-sting-for-investors",
+    "publishedAt": "2026-12-21T06:07:09.918Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "小米米家 App iOS 端推 11.11.201 版本：适配 iPhone Duo 内外屏，引入液态玻璃设计（单源未证实）",
+    "summary": "适配 iPhone Duo 内外屏（不再有黑边），引入液态玻璃设计；官方日志仅称修复已知问题。",
+    "source": "IT之家（单源未证实）",
+    "url": "https://www.ithome.com/1/044/994.htm",
+    "publishedAt": "2026-12-21T05:51:11.042Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "水月雨音乐胶囊 2 系列耳夹耳机上架京东：标准版首发 274 元、Pro 首发 374 元（单源未证实）",
+    "summary": "标准版首发 274 元、Pro 首发 374 元，均有自清洁结构，Pro 配定制 SoC 芯片。",
+    "source": "IT之家（单源未证实）",
+    "url": "https://www.ithome.com/1/044/996.htm",
+    "publishedAt": "2026-12-21T05:51:10.922Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "87 款违法违规收集使用个人信息的 App 和小程序被通报",
+    "summary": "国家网络与信息安全信息通报中心通报，涉及万唯中考、文远出行等；检测时间为 2026 年 11 月 10 日至 12 月 7 日，上期 86 款复测仍有 17 款存在问题已被下架。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/044/997.htm",
+    "publishedAt": "2026-12-21T05:51:10.787Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "美团推出全新“小美”App，同步上线“AI 钱包”（单源未证实）",
+    "summary": "基于 Personal Agent 架构，可经逐项授权连接日历/待办/邮箱/健康等工具，并在对话内完成筛选、比价、下单到履约跟进；AI 钱包可单独充值、设单笔与周期预算上限，超限需二次确认。",
+    "source": "IT之家（单源未证实）",
+    "url": "https://www.ithome.com/1/044/998.htm",
+    "publishedAt": "2026-12-21T05:51:10.671Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "修漏洞速度跑不过黑客：日本金融科技系统商 SBI Neo Banking 系统遭非法访问，13 家合作银行紧急关停 App",
+    "summary": "日本金融科技系统商 SBI Neo Banking 系统遭非法访问，13 家合作银行紧急关停 App。单源未证实（IT之家）。",
+    "source": "IT之家（单源未证实）",
+    "url": "https://www.ithome.com/1/044/990.htm",
+    "publishedAt": "2026-12-21T05:51:10.549Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "王自如披露“顺丰同城急送订单遭掉包”后续：物品已全部找回，事件最终以警方调查结论为准",
+    "summary": "王自如披露顺丰同城急送订单遭掉包后续，称物品已全部找回，事件最终以警方调查结论为准。单源未证实（IT之家）。",
+    "source": "IT之家（单源未证实）",
+    "url": "https://www.ithome.com/1/044/991.htm",
+    "publishedAt": "2026-12-21T05:51:10.426Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+    "summary": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod，含 4K 材质、动态天气与 AI 新增剧情对话。单源未证实（IT之家）。",
+    "source": "IT之家（单源未证实）",
+    "url": "https://www.ithome.com/1/044/992.htm",
+    "publishedAt": "2026-12-21T05:51:10.304Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "多名百万粉丝吃播网红遭禁言，吃播内容被清空",
+    "summary": "多名百万粉丝吃播网红遭禁言，吃播内容被清空。单源未证实（IT之家）。",
+    "source": "IT之家（单源未证实）",
+    "url": "https://www.ithome.com/1/044/993.htm",
+    "publishedAt": "2026-12-21T05:51:10.182Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
+    "title": "私募股权的“僵尸危机”正蔓延到网络安全领域（单源未证实）",
+    "summary": "Bloomberg Tech 新条目，英文标题 Private Equity’s Zombie Crisis Is Coming for Cyber Security；仅哨兵 RSS 标题与链接，原文未能打开核对正文细节。",
+    "source": "Bloomberg Tech（单源未证实）",
+    "url": "https://www.bloomberg.com/news/features/2026-12-21/private-equity-s-zombie-crisis-is-coming-for-cyber-security",
+    "publishedAt": "2026-12-21T05:05:34.107Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-21-aHR0cHM6Ly93",
     "title": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资（单源未证实）",
     "summary": "报道称 MiMo 谋求独立融资，雷军亲自接触多家基金；原定 12 月更新的 MiMo V3 旗舰已延期，下次旗舰发布或与融资落定同步。",
     "source": "IT之家（转白鲸实验室）",
