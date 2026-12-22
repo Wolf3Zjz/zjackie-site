@@ -877,3 +877,10 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 .news-rail-list { touch-action: pan-y; }
 /* 条目按压浅蓝卡面平滑进出（同悬停卡配色），松手恢复，不变白 */
 .news-rail-list li { transition: color .25s ease, border-bottom-color .25s ease, background-color .18s ease; }
+
+/* 资讯增量渲染：续载哨兵/按钮 + 离屏条目跳过渲染（content-visibility），
+   三天全量可达但首屏只挂一页，滚动不再背 500+ 节点 */
+.news-load-more { list-style: none; padding: 12px 2px; text-align: center; }
+.news-load-more button { font: inherit; font-size: 13px; font-weight: 600; color: inherit; opacity: .85; background: none; border: 1px solid color-mix(in srgb, currentColor 30%, transparent); border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+.news-rail-list li, .news-board .news-item { content-visibility: auto; contain-intrinsic-size: auto 120px; }
+.news-rail-list li.news-load-more { content-visibility: visible; }

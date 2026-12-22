@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Radio } from 'lucide-react'
 import { GlassLayer } from './liquid-glass'
 
@@ -112,8 +112,49 @@ function stamp(iso: string) {
   return `${d.getMonth() + 1}月${d.getDate()}日 ${pad(d.getHours())}:${pad(d.getMinutes())}`
 }
 
+// 增量渲染（2026-12-22 正正反馈资讯太多开始卡）：三天口径不变、条目一条不少，
+// 但首屏只渲染最近一页，滚近底部自动续载下一页。553 条全量挂 DOM 时每条都带
+// 入场动画，滚动时 thumb 状态更新还会整表重渲染，手机上明显卡顿。
+const RAIL_PAGE = 40
+const BOARD_PAGE = 50
+function usePagedCount(total: number, page: number) {
+  const [count, setCount] = useState(page)
+  // 新条目插入顶部时保持已展开范围，不把阅读位置打回首屏
+  const prevTotal = useRef(total)
+  useEffect(() => {
+    if (total > prevTotal.current) setCount(c => c + (total - prevTotal.current))
+    prevTotal.current = total
+  }, [total])
+  const loadMore = useCallback(() => setCount(c => Math.min(total, c + page)), [total, page])
+  return { count: Math.min(count, total), loadMore, hasMore: count < total }
+}
+// 哨兵进入视口（提前一屏）自动续载；按钮兜底给键盘/无 IO 环境
+function LoadMoreSentinel({ hasMore, remaining, onLoad, rootRef }: {
+  hasMore: boolean; remaining: number; onLoad: () => void
+  rootRef?: React.RefObject<HTMLElement | null>
+}) {
+  const ref = useRef<HTMLLIElement>(null)
+  useEffect(() => {
+    const el = ref.current
+    if (!el || !hasMore) return
+    const io = new IntersectionObserver(
+      ([e]) => { if (e.isIntersecting) onLoad() },
+      { root: rootRef?.current ?? null, rootMargin: '600px 0px' },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [hasMore, onLoad, rootRef])
+  if (!hasMore) return null
+  return (
+    <li ref={ref} className="news-load-more">
+      <button type="button" onClick={onLoad}>加载更多（还有 {remaining} 条）</button>
+    </li>
+  )
+}
+
 export function NewsBoard() {
   const { items, failed } = useNews()
+  const { count, loadMore, hasMore } = usePagedCount(items?.length ?? 0, BOARD_PAGE)
   return (
     <div className="collection">
       <div className="page-intro">
@@ -124,7 +165,7 @@ export function NewsBoard() {
       {!items && !failed && <p className="muted">加载中…</p>}
       {items && items.length === 0 && <p>暂时没有新资讯。</p>}
       <ol className="news-board">
-        {items?.map(item => (
+        {items?.slice(0, count).map(item => (
           <li key={item.id} className="news-item">
             <time dateTime={item.publishedAt}>{stamp(item.publishedAt)}</time>
             <div>
@@ -136,6 +177,7 @@ export function NewsBoard() {
             </div>
           </li>
         ))}
+        <LoadMoreSentinel hasMore={hasMore} remaining={(items?.length ?? 0) - count} onLoad={loadMore} />
       </ol>
     </div>
   )
@@ -200,6 +242,8 @@ export function NewsRail() {
   const finePointer = useFinePointer()
   const cutoff = Date.now() - 3 * 24 * 60 * 60 * 1000
   const recent = (items ?? []).filter(item => new Date(item.publishedAt).getTime() >= cutoff)
+  const { count: railCount, loadMore: loadMoreRail, hasMore: railHasMore } = usePagedCount(recent.length, RAIL_PAGE)
+  const visibleRecent = recent.slice(0, railCount)
   // sticky 吸附瞬间：哨兵越过 sticky 顶线（96px）即吸附，触发与悬停完全相同的
   // swell 膨胀（GlassLayer 的 nod：同弹簧、同幅度、同时长，无压扁回弹）
   const sentinelRef = useRef<HTMLDivElement>(null)
@@ -325,7 +369,7 @@ export function NewsRail() {
     ro.observe(el)
     if (el.firstElementChild) ro.observe(el.firstElementChild)
     return () => { el.removeEventListener('scroll', update); ro.disconnect() }
-  }, [recent.length])
+  }, [railCount])
   const onTrackPointer = (e: React.PointerEvent<HTMLDivElement>) => {
     const el = listRef.current
     if (!el) return
@@ -424,11 +468,11 @@ export function NewsRail() {
                 <GlassLayer material="tinted" pull={finePointer} pressLight={finePointer} pressGrow={finePointer} restHeight={48} nod={swellCount} />
               </div>
             )}
-            {recent.map((item, i) => (
+            {visibleRecent.map((item, i) => (
               <li
                 key={`${item.id}-${i}`}
                 className={[hover?.index === i ? 'is-hovered' : '', pressedIndex === i ? 'is-pressed' : ''].join(' ').trim() || undefined}
-                style={{ animationDelay: `${i * 70}ms` }}
+                style={{ animationDelay: `${Math.min(i, 10) * 70}ms` }}
                 onMouseEnter={e => showHover(i, e.currentTarget)}
                 onFocus={e => showHover(i, e.currentTarget)}
                 onBlur={() => setHoverState(null)}
@@ -445,6 +489,7 @@ export function NewsRail() {
                 <p className="news-rail-meta">{item.source} · 摘要：{item.summaryBy}</p>
               </li>
             ))}
+            <LoadMoreSentinel hasMore={railHasMore} remaining={recent.length - railCount} onLoad={loadMoreRail} rootRef={listRef} />
           </ol>
           {thumb.show && (
             <div className="news-rail-track" aria-hidden="true" onPointerDown={onTrackPointer}>
