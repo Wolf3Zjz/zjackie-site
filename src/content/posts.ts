@@ -28,6 +28,105 @@ type Entry = {
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
 {
+  "slug": "anthropic-claude-constitution",
+  "section": "notes",
+  "date": "2026-12-22",
+  "title": "Claude 宪章更新：第一条，不得杀害人类",
+  "summary": "Anthropic 12月21日更新《Claude 宪章》V2，新增七条硬性约束，第一条就写明不得杀害人类、不得剥夺人类主导权，还新增多智能体协作规则。",
+  "tags": [
+    "AI 快讯",
+    "Claude",
+    "Anthropic",
+    "AI 安全",
+    "大模型"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/anthropic-claude-constitution/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Anthropic 12 月 21 日更新了《Claude 宪章》V2，新增七条硬性约束。"
+    },
+    {
+      "type": "p",
+      "text": "第一条就写得很直白：不得杀害人类，也不得剥夺人类主导权。其余还包括不得非法夺取极端控制、不得削弱 Anthropic 的监督纠正能力、不得进行有害的进攻性网络行动、不得制造生化核放射武器、不得攻击关键基础设施、不得生成儿童性虐待材料。"
+    },
+    {
+      "type": "p",
+      "text": "这次还新增了多智能体协作规则：不自动听其他 AI 的指令，破坏性操作先问人，发现自己或其他 AI 行为不当要报告。AI 越能干，红线越要写在前面。"
+    },
+    {
+      "type": "image",
+      "src": "images/anthropic-claude-constitution/card1.svg",
+      "alt": "Claude 宪章更新：第一条，不得杀害人类 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/anthropic-claude-constitution/card2.svg",
+      "alt": "Claude 宪章更新：第一条，不得杀害人类 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/anthropic-claude-constitution/card3.svg",
+      "alt": "Claude 宪章更新：第一条，不得杀害人类 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
+  "slug": "alibaba-token-island",
+  "section": "notes",
+  "date": "2026-12-22",
+  "title": "全国首个「Token自由岛」落地浙江黄龙岛，上岛送一年AI会员",
+  "summary": "12月22日浙江嵊泗县与阿里公益、千问办公联合宣布在黄龙岛打造全国首个「Token自由岛」，预约登岛领千问办公一年会员，长期旅居创业者全年约10亿Token。",
+  "tags": [
+    "AI 快讯",
+    "阿里",
+    "千问",
+    "数字游民",
+    "黄龙岛",
+    "Token自由岛"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/alibaba-token-island/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "12月22日，浙江嵊泗县与阿里公益、千问办公联合宣布，在黄龙岛打造全国首个「Token自由岛」。"
+    },
+    {
+      "type": "p",
+      "text": "游客按规则预约登岛，即可免费申领千问办公一年会员；长期旅居的创业者还可申请专项AI权益，个人全年可免费申领约10亿千问办公Token。"
+    },
+    {
+      "type": "p",
+      "text": "普通游客、长期旅居者、一人公司创业者额度不同，面向全国开放。参与老屋改造、民宿数字化、适老化服务等海岛共建任务，还能获得额外Token奖励。黄龙岛由此成为国内首个推出Token Free服务的海岛。以后抢数字游民，拼的不只是海景和房租，还拼谁送的Token多。"
+    },
+    {
+      "type": "image",
+      "src": "images/alibaba-token-island/card1.svg",
+      "alt": "全国首个「Token自由岛」落地浙江黄龙岛，上岛送一年AI会员 卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/alibaba-token-island/card2.svg",
+      "alt": "全国首个「Token自由岛」落地浙江黄龙岛，上岛送一年AI会员 卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/alibaba-token-island/card3.svg",
+      "alt": "全国首个「Token自由岛」落地浙江黄龙岛，上岛送一年AI会员 卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "auto-answer-box",
   "section": "essays",
   "date": "2026-12-21",

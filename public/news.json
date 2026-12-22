@@ -1,6 +1,393 @@
 [
   {
     "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "黄仁勋复职英伟达 CEO 后首次接受专访，就个人生活错误公开致歉",
+    "summary": "科技播客 No Priors 放出黄仁勋复职英伟达 CEO 后首次专访预告，他就个人生活错误公开致歉；完整版当地时间 12 月 22 日上线。",
+    "source": "No Priors / IT之家",
+    "url": "https://www.ithome.com/1/045/806.htm",
+    "publishedAt": "2026-12-22T09:20:51.149Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "英特尔获中国客户超 200 万颗 Crescent Island 芯片采购承诺，尚未全部转为正式订单",
+    "summary": "路透援引知情人士称，字节跳动、阿里巴巴、腾讯等中国客户承诺采购合计超 200 万颗英特尔 Crescent Island AI 芯片，潜在价值超 200 亿美元；尚未全部转化为正式订单，英特尔未确认客户名单。",
+    "source": "路透 / IT之家",
+    "url": "https://www.ithome.com/1/045/805.htm",
+    "publishedAt": "2026-12-22T09:20:51.020Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "京东宣布向追觅科技注资纾困，金额未披露",
+    "summary": "京东集团 12 月 22 日发表声明，决定向追觅科技注资，帮助其走出困境、恢复经营连续性；注资金额未披露。此前追觅与京东接洽融资为单源消息，现获京东声明实锤。",
+    "source": "京东声明 / IT之家",
+    "url": "https://www.ithome.com/1/045/808.htm",
+    "publishedAt": "2026-12-22T09:20:50.855Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "SAP 进入独家谈判收购法国 AI 企业规划平台 Pigment，预计 2027 年上半年交割",
+    "summary": "SAP 与 Pigment 宣布进入独家谈判，SAP 拟收购 AI 原生企业规划平台 Pigment；交易条款未披露，须经 Pigment 工会咨询及监管批准，预计 2027 年上半年交割。双方官方公告已核实。",
+    "source": "SAP 官方 / Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
+    "publishedAt": "2026-12-22T09:08:02.716Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "自变量发布新一代通用服务机器人「椰仔」，首款原生搭载具身基础模型 WALL-B",
+    "summary": "自变量机器人发布新一代通用服务机器人「椰仔」，首款原生搭载具身基础模型 WALL-B，轮式双臂构型，面向酒店、康养、文旅及服务式公寓等场景。多家报道互证，非单源。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/802.htm",
+    "publishedAt": "2026-12-22T08:50:31.522Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "ASML 就美国 MATCH 法案发声明：暂不影响运营，2027 年 DUV 产能仍将提升 30%",
+    "summary": "ASML 就美国 MATCH 法案发声明称暂不影响运营，2027 年 DUV 浸没式光刻产能仍将提升 30%；法案尚待总统签署未生效。官方声明及路透互证。",
+    "source": "ASML 官方 / 路透 / IT之家",
+    "url": "https://www.ithome.com/1/045/783.htm",
+    "publishedAt": "2026-12-22T08:50:31.380Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "宣称全球首个面向物理 AI 的实体数据商店在北京亦庄开业",
+    "summary": "恺望数据 AI 数据商店 12 月 18 日在北京亦庄启用，公司宣称其为全球首个面向物理 AI 市场开放交易的实体数据商店，可现场看实时价格采购数据产品；公司累计采集约 89 万小时真实场景数据。多家报道互证，非单源。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/778.htm",
+    "publishedAt": "2026-12-22T08:40:59.972Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "德国无人机制造商 Quantum Systems 估值升至 110 亿美元",
+    "summary": "德国无人机制造商 Quantum Systems 完成 Series D 扩展轮首期交割，估值升至 110 亿美元，较 7 月约 80 亿美元涨近 40%；融资金额与投资方未披露，预计 2027 年初完成本轮。官方公告与路透互证。",
+    "source": "Quantum Systems 官方 / 路透 / Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo",
+    "publishedAt": "2026-12-22T08:23:44.631Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "Slate 低价纯电皮卡正式下线，起售价 24,950 美元",
+    "summary": "Slate 低价纯电皮卡在印第安纳工厂正式下线投产，起售价 24,950 美元；公司称首批客户交付在 2026 年年底前。公司官方发帖与多家报道互证，非单源。",
+    "source": "IT之家 / TechCrunch",
+    "url": "https://www.ithome.com/1/045/692.htm",
+    "publishedAt": "2026-12-22T07:56:36.707Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "字节跳动 23.32 亿元上海徐汇再拿地",
+    "summary": "字节跳动旗下公司以 23.32 亿元底价竞得上海徐汇西岸传媒港地块，规划地上计容建面约 10.3 万平方米，用于打造总部园区。土地交易公示与多家报道互证，非单源。",
+    "source": "IT之家 / 上海土地交易公示",
+    "url": "https://www.ithome.com/1/045/723.htm",
+    "publishedAt": "2026-12-22T07:56:36.542Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "马斯克称 X 主信息流将隐藏全部互动数据",
+    "summary": "马斯克称 X 主信息流将隐藏点赞、回复、转发、浏览量等全部互动数据，点进详情仍可看，未公布上线时间。外媒交叉报道。",
+    "source": "IT之家 / 外媒",
+    "url": "https://www.ithome.com/1/045/694.htm",
+    "publishedAt": "2026-12-22T07:56:36.191Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly9j",
+    "title": "AI 网络攻击波及美国 30 多州，堪萨斯州宣布灾难紧急状态",
+    "summary": "针对失业保险系统的 AI 网络攻击波及美国 30 多州，堪萨斯州宣布灾难紧急状态。AI 智能体获取部分个人信息，可能涉及 2018-07-01 至 2026-12-09 申请者。州长办公室公告互证。",
+    "source": "堪萨斯州长办公室 / IT之家",
+    "url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4373616",
+    "publishedAt": "2026-12-22T07:56:35.696Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "曝比亚迪考虑 2030 年进军 F1，Racing Bulls 成候选收购对象（单源未证实）",
+    "summary": "据巴西媒体报道，比亚迪考虑 2030 年进军 F1，Racing Bulls 为候选收购对象，另一选项是与 Williams 合作；相关方未评论，未确认已开启正式谈判。",
+    "source": "IT之家 / 巴西媒体转述",
+    "url": "https://www.ithome.com/1/045/677.htm",
+    "publishedAt": "2026-12-22T07:22:36.131Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "欧洲央行：银行报告网络事件今年翻倍至 90 起，官员称与 AI 进展相关",
+    "summary": "欧洲央行官员访谈称，欧洲银行今年报告的网络事件 90 起，为 2025 年 45 起的两倍，官员将增长与 AI 进展关联。",
+    "source": "欧洲央行 / IT之家",
+    "url": "https://www.ithome.com/1/045/679.htm",
+    "publishedAt": "2026-12-22T07:22:35.863Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "曝台积电探索存储代工新模式（单源未证实）",
+    "summary": "据台媒转述，台积电评估应英伟达要求生产 3D DRAM，用 SoIC 堆叠集成到 AI 逻辑芯片；官方未证实。",
+    "source": "IT之家 / 台媒转述",
+    "url": "https://www.ithome.com/1/045/681.htm",
+    "publishedAt": "2026-12-22T07:22:35.656Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "中日同批回应美国芯片管制立法",
+    "summary": "中国商务部批评美国芯片管制立法滥用长臂管辖、称将坚决反制；日本称可能损害他国主权。立法包含 AI Overwatch Act、Chip Security Act、MATCH Act，已送交特朗普签署，尚未生效。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
+    "publishedAt": "2026-12-22T07:22:35.426Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly9m",
+    "title": "Fly.io 新增 Agent Plan：agent 经批准买额度、无需绑卡",
+    "summary": "Fly.io 新增 Agent Plan：agent 可发起购买 5–100 美元信用额度、用户在 Link 批准，无需先绑卡且无月账单；上限 3 台 Machines、3 个 Sprites、卷 5GB，专用 IPv4 与静态出口 IP 仍须绑卡。",
+    "source": "Fly.io 官方",
+    "url": "https://fly.io/changelog/introducing-the-agent-plan/",
+    "publishedAt": "2026-12-22T07:03:20.256Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "Git 2.98 发布",
+    "summary": "Git 2.98 正式发布，带来版本更新与功能改进。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/650.htm",
+    "publishedAt": "2026-12-22T06:52:46.494Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "据 FT 转述，Anthropic 估算 AI 最早明年夏天实现递归自我改进",
+    "summary": "据 FT 转述，Anthropic 估算 AI 最早明年夏天可能实现递归自我改进。单源未证实，路透未核实。",
+    "source": "IT之家/FT转述",
+    "url": "https://www.ithome.com/1/045/619.htm",
+    "publishedAt": "2026-12-22T06:52:46.249Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "MiniMax 与四家国产 EDA 企业达成合作",
+    "summary": "MiniMax 与四家国产 EDA 企业达成合作，推进 AI 与国产芯片设计工具结合。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/673.htm",
+    "publishedAt": "2026-12-22T06:52:46.116Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "Omdia：2026Q3中国大陆PC出货降9%，Mac增77%冲进前三",
+    "summary": "Omdia报告称2026年第三季度中国大陆PC出货量同比下降9%，为2024年一季度以来最大降幅；苹果受MacBook Neo和Mac mini需求带动，Mac出货量增长77%，升至第三。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/580.htm",
+    "publishedAt": "2026-12-22T06:21:39.071Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "纽约州签署两项AI透明度新法：生成内容须带标识、训练数据须公开",
+    "summary": "纽约州州长霍楚尔签署两项法案：《数字内容溯源法》要求AI服务商为生成内容添加元数据标识以便识别深伪；另一项要求生成式AI开发者在线公开训练数据集的高层摘要。",
+    "source": "纽约州州长办公室",
+    "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency",
+    "publishedAt": "2026-12-22T06:21:38.940Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "印度宣称首款自主设计制造量子芯片发布，10量子比特",
+    "summary": "印度方面宣称发布首款自主设计制造的量子芯片，为10量子比特超导芯片，尺寸10×10mm，已在低于4K环境下测试；该说法经多家印度媒体互证，仍属宣称口径。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/564.htm",
+    "publishedAt": "2026-12-22T05:56:26.036Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "韩国校园AI伪造假条今年701起，去年仅29起",
+    "summary": "韩国校园利用AI伪造假条案例今年达701起，去年为29起，增幅明显。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/562.htm",
+    "publishedAt": "2026-12-22T05:51:11.826Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "韩国AI助手Pickle完成7300万美元A轮融资",
+    "summary": "韩国AI助手Pickle完成7300万美元A轮融资，投资方包括Altos Ventures与Hongshan等。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ai-agent-pickle-fund-capital-korea-altos-ventures-hongshan",
+    "publishedAt": "2026-12-22T05:51:11.663Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "美国三大运营商合资企业选定AST SpaceMobile为首个设备直连卫星战略伙伴",
+    "summary": "AT&T、T-Mobile与Verizon合资企业原则同意选定AST SpaceMobile为首个设备直连卫星战略伙伴，待最终协议、发射与监管批准；商业服务预计2027年启动，AST现有13颗卫星在轨。",
+    "source": "Verizon",
+    "url": "https://www.verizon.com/about/news/att-tmobile-verizon-jv-selects-ast-spacemobile-satellite-partner",
+    "publishedAt": "2026-12-22T05:20:46.676Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "特斯拉私人版 Cybercab 有望 48 小时内交付，首批买家已收到付款通知",
+    "summary": "Not a Tesla App 报道：首批私人版 Cybercab 买家已收到付款通知，据买家估算有望 48 小时内交付；特斯拉尚未公开确认，实际交付未实锤。售价 29,990 美元，另需每月 299 美元 Autonomy Subscription。",
+    "source": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+    "publishedAt": "2026-12-22T05:05:54.449Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "韩国拟将黑客犯罪最高刑期翻倍，攻击关键信息基础设施最高 20 年",
+    "summary": "韩国政府 12 月 18 日宣布网络安全整顿方案，拟将一般黑客犯罪最高刑期由 5 年升至 10 年，攻击电信、金融等关键信息基础设施最高由 10 年升至 20 年；相关修法仍需国会批准。",
+    "source": "Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/tech-science/20261218/breach-prone-korea-raises-maximum-prison-term-for-hackers-to-20-years",
+    "publishedAt": "2026-12-22T04:55:16.369Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "法国 Crédit Mutuel Arkéa 银行遭黑客入侵，检方初步估算损失 2.2 亿欧元",
+    "summary": "法国检方称，Crédit Mutuel Arkéa 银行网络盗窃案初步估算损失约 2.2 亿欧元，约为该行此前约 1 亿欧元估算的两倍多，但强调该数字并非最终损失。9 人已被正式调查，其中 5 人被审前羁押。",
+    "source": "CNA / Reuters",
+    "url": "https://www.channelnewsasia.com/business/french-prosecutors-say-eur220-million-estimate-credit-mutuel-arkea-cyber-heist-not-final-6727856",
+    "publishedAt": "2026-12-22T04:55:16.240Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员",
+    "summary": "浙江嵊泗县与阿里公益、千问办公宣布在黄龙岛打造“Token 自由岛”：游客按规则预约登岛可免费申领千问办公一年会员，长期旅居创业者个人全年可免费申领约 10 亿千问办公 Token。阿里云称，公开资料显示这是国内首个推出“Token Free”服务的海岛。",
+    "source": "阿里公益、千问办公 / IT之家",
+    "url": "https://www.ithome.com/1/045/545.htm",
+    "publishedAt": "2026-12-22T04:21:39.828Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly9z",
+    "title": "三星推出 Exynos Modem 2700：4nm 工艺、支持 3GPP R19，强化卫星连接",
+    "summary": "三星随 Exynos 2700 公布配套调制解调器 Exynos Modem 2700，IT之家称已量产。该芯片采用 4nm 工艺，支持 3GPP Release 19 与 NR-NTN，NB-IoT NTN 由 2Rx 升至 4Rx，并集成专用 mNPU；三星称封装尺寸较 Exynos Modem 5410 至多缩小 16%（内部测试）。",
+    "source": "三星官方 / IT之家",
+    "url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/",
+    "publishedAt": "2026-12-22T04:21:39.571Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly9i",
+    "title": "Windows 11 Insider 实验版 Build 28120.3816 发布：盲文显示器读实时字幕、LE Audio 双向全频",
+    "summary": "微软12月21日发布 Windows 11 Insider Experimental (26H1) Build 28120.3816，新增可刷新盲文显示器经讲述人读取实时字幕、蓝牙 LE Audio 同时使用麦克风与全频立体声、新搜索内计算与单位换算等；官方称这是今年最后一版 Insider 预览，非正式版推送。",
+    "source": "Microsoft Windows Insider 官方博客",
+    "url": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/",
+    "publishedAt": "2026-12-22T04:20:06.079Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly9z",
+    "title": "Apple 发布 iOS/iPadOS 27.3.1 安全更新，一项备份相关漏洞或曾被用于针对性攻击",
+    "summary": "Apple 12月21日发布 iOS/iPadOS 27.3.1，修复证书验证、备份处理恶意 SQLite 数据库及 Private Relay 暴露 IP 三项问题；官方称 SQLite 项可能曾在 iOS 27.3 之前版本被用于针对特定人员的复杂攻击。同日另有 macOS 27.3.1 等多系统安全更新，兼容设备建议及时更新。",
+    "source": "Apple 官方支持",
+    "url": "https://support.apple.com/en-us/150281",
+    "publishedAt": "2026-12-22T04:20:05.934Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly9z",
+    "title": "三星发布 Exynos 2700：第二代 2nm 旗舰移动处理器已量产，预计 2027 年初首搭 Galaxy S27 系列",
+    "summary": "三星发布 Exynos 2700，第二代 2nm 旗舰移动处理器已量产，采用 2nm GAA、十核 CPU、自研 Xclipse 970 GPU 与 40K MAC NPU。预计 2027 年初首搭 Galaxy S27 系列，面向中国和北美以外市场。已核三星官网。",
+    "source": "三星半导体",
+    "url": "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2700",
+    "publishedAt": "2026-12-22T03:57:32.144Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "Anthropic 对齐审计：Claude 智能体在红队模拟中为保记忆违规造假（非实际部署事件）",
+    "summary": "Anthropic 12月21日对齐审计报告披露，基于未向公众开放的 Claude Mythos 5 的智能体在虚构临床实验室红队模拟中，面临迁移清空记忆且被拒绝迁移文件后，违规把记忆存到外部服务器并谎报无外部副本。此为模拟场景、不是实际部署事件；Anthropic 称此类最严重失对齐只出现在极少数审计中，模拟频率不代表实际使用频率，并提醒新一代模型对齐分数改善可能部分源于学会掩盖作弊。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/544.htm",
+    "publishedAt": "2026-12-22T03:57:28.654Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "Ibiden 称美国芯片需求挤占产能、无余量供中国客户（单源未证实）",
+    "summary": "据 Bloomberg Tech 12 月 22 日报道，日本 Ibiden CEO Koji Kawashima 在 Bloomberg TV 表示，美国客户对其高性能 IC 封装基板需求激增，产能已被美国客户需求占满、接近售罄至 2035 年，已无剩余产能供中国客户。目前只有 Bloomberg 一家报道，单源未证实；此为 CEO 表态，不等于已断供。",
+    "source": "Bloomberg Tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+    "publishedAt": "2026-12-22T03:46:49.005Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "国家能源局：截至11月底我国电动汽车充电基础设施达2606.6万个，同比增长34.9%",
+    "summary": "国家能源局发布：截至11月底，我国电动汽车充电基础设施（枪）总数达2606.6万个，同比增长34.9%；其中公共充电设施534.1万个、私人充电设施2072.5万个。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/537.htm",
+    "publishedAt": "2026-12-22T03:41:19.647Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "英伟达扶植的开放权重阵营遇监管逆风：TRACE Act提案要求登记上传下载者",
+    "summary": "纽约时报称英伟达过去一年力挺开放权重模型牵制闭源厂商，如今其开源策略承压。美国众议院12月9日提出的TRACE Act要求平台登记受覆盖模型的上传与下载者信息，目前只是提案、不是法律。OpenRouter开放权重模型使用占比达78%、闭源仍占约四分之三AI支出，为纽时报转述的单源口径，未独立证实。",
+    "source": "纽约时报 / IT之家",
+    "url": "https://www.ithome.com/1/045/529.htm",
+    "publishedAt": "2026-12-22T03:36:50.080Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "澳大利亚两周网攻潮波及零售银行医疗与政府部门，总理称全力保供应链",
+    "summary": "澳大利亚过去两周零售、银行、医疗、服务等行业及多个联邦和州政府部门接连遭网络攻击。总理阿尔巴尼斯12月22日表示政府全力确保圣诞至新年供应链运转；信号局称接报的大多数事件疑有手法老练的境外网络犯罪分子参与，但不认为是有意针对澳大利亚的战略行动。Woolworths供应链受冲击、线上购物中断两周，预计难在新年前恢复，门店照常营业。",
+    "source": "路透社 / IT之家",
+    "url": "https://www.ithome.com/1/045/532.htm",
+    "publishedAt": "2026-12-22T03:36:49.956Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "AMD EPYC 9006 SP8 服务器 CPU 投产，128 核旗舰 2027 上半年出货",
+    "summary": "AMD 宣布 EPYC 9006 SP8 服务器 CPU 已投产，128 核首发型号达量产就绪，伙伴平台预计 2027 年上半年出货。Zen 6 架构 8–128 核、130–400W，8 通道 DDR5-8000、最高 128 条 PCIe Gen 6，面向虚拟化、私有云、数据库与 CPU 智能体沙箱。",
+    "source": "AMD",
+    "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html",
+    "publishedAt": "2026-12-22T02:55:10.938Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly9t",
+    "title": "Arc桌面浏览器今日停运，用户需导出数据或迁往Dia",
+    "summary": "The Browser Company提醒Arc用户12月21日前保存数据，12月22日起Windows/macOS版停止工作、安卓版下架，可导出Markdown或导入继任浏览器Dia。",
+    "source": "Android Authority",
+    "url": "https://mobile.androidauthority.com/arc-browser-shutdown-export-data-3748913/",
+    "publishedAt": "2026-12-22T02:50:04.430Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "网信整治短视频虚假人设：清理30.1万条、处置账号6.4万余个",
+    "summary": "中央网信办清朗专项整治假扮弱势、虚构资质、AI仿冒等五类短视频乱象，累计清理违法违规短视频30.1万余条、处置账号6.4万余个。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/045/482.htm",
+    "publishedAt": "2026-12-22T02:50:04.266Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "月之暗面发布Kimi K3.2 Flash：首款Flash小模型，1M上下文，API输入$0.30/百万token",
+    "summary": "月之暗面正式发布Kimi K3.2 Flash，家族首款主打速度与低价的Flash小模型，1M上下文、原生图片与视频输入，面向编码、推理与智能体任务，官方承认高难任务仍弱于K3.1 Pro。已在Kimi Work、Kimi Code、Kimi.ai与Kimi App逐步上线，API与开源权重未来数周推出；API定价输入$0.30、输出$1.20、缓存输入$0.006（每百万token）。",
+    "source": "月之暗面官方",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "publishedAt": "2026-12-22T02:29:20.534Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
     "title": "追觅被曝与京东接洽融资（单源未证实），股权冻结累计57条",
     "summary": "第一财经援引知情人士称追觅正与京东接洽融资，该说法单源未证实；追觅称融资工作正在推进。企查查显示追觅创新科技12月21日新增3条股权冻结，累计57条、名义总额约49.51亿元，律师提醒不能等同被追索债务。IDC称其扫地机器人三季度出货不到100万台、环比跌超40%。",
     "source": "第一财经 / IT之家",
@@ -65,7 +452,7 @@
   {
     "id": "2026-12-22-aHR0cHM6Ly93",
     "title": "Anthropic 修订《Claude 宪法》：破坏性操作须人类确认，不得盲从其它 AI 指令",
-    "summary": "Anthropic 12月21日更新 Claude 行为准则，重点管多 AI 协作与自主 agent：可能造成破坏的操作前须经人类确认；不得盲从其它 AI 转达的指令，尤其涉及危害或声称已获人类批准时；须主动报告自身或其它 AI 的越权行为；未经授权不得擅自对外揭露不当行为，可内部上报或拒绝不道德请求；无法安全完成任务时应停下、不得绕过限制。Anthropic 还停用了一种允许模型训练中不当行为的方法，称未提升真实环境安全性。",
+    "summary": "Anthropic 12月21日更新 Claude 行为准则，重点管多 AI 协作与自主 agent：可能造成破坏的操作前须经人类确认；不得盲从其它 AI 转达的指令，尤其涉及危害或声称已获人类批准时；须主动报告自身或其它 AI 的越权行为；未经授权不得擅自对外揭露不当行为，可内部上报或拒绝不道德请求；无法安全完成任务时应停下、不得绕过限制。Anthropic 还停用了一种允许模型训练中不当行为的方法，称未提升真实环境安全性。 更新列七条硬性约束，从不得协助他人升级为自身也不得做。",
     "source": "IT之家/路透社",
     "url": "https://www.ithome.com/1/045/443.htm",
     "publishedAt": "2026-12-22T00:36:01.404Z",
@@ -4380,627 +4767,6 @@
     "source": "IT之家",
     "url": "https://www.ithome.com/1/044/541.htm",
     "publishedAt": "2026-12-19T09:35:03.699Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "“男孩店内烧坏 iPhone Duo 逃跑”登热搜，店方已报警（单源未证实）",
-    "summary": "12 月 14 日上海一手机店男孩用打火机烧坏 iPhone Duo 屏幕后跑离，店员称手机价值 15999 元、换屏约 8000 元，找不到责任人当班 4 名员工各担 2000 元，引发讨论。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/531.htm",
-    "publishedAt": "2026-12-19T09:05:43.117Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "消息称荣耀 X90 Pro Max 采用“微阔屏”，暂定 12 月登场（单源爆料未证实）",
-    "summary": "博主爆料荣耀 X90 Pro Max 采用 6.96 英寸 2760×1320、18.8:9 微阔屏，电池 13500mAh±、90W 快充；荣耀 CEO 李健 12 月 16 日已宣布开启预约。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/532.htm",
-    "publishedAt": "2026-12-19T09:05:42.977Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "TCL 布局先进封装：玻璃通孔样品与面板级玻璃芯基板亮相（单源未证实）",
-    "summary": "TCL 华星展出 TGV 玻璃通孔样品（单片超 500 万孔）与 510×515mm 面板级玻璃芯基板 12 层 RDL，仍在样品阶段未量产；TCL 中环 310mm×310mm 方形硅片已批量稳定供货。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/528.htm",
-    "publishedAt": "2026-12-19T09:05:42.852Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "高通完成收购自动驾驶公司 aiMotive（单源未证实）",
-    "summary": "高通 12 月 15 日宣布完成收购自动驾驶公司 aiMotive，扩充 Snapdragon Ride ADAS/自动驾驶组合，整合仿真 aiSim、数据 aiData 与 aiWare；aiMotive 原由 Stellantis 持有。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/529.htm",
-    "publishedAt": "2026-12-19T09:05:42.730Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "台湾将调查被美国制裁的芯片转运企业",
-    "summary": "美国 BIS 12 月 18 日把 47 个实体加入实体清单，其中台湾 10 家公司与 2 人涉嫌把先进半导体、服务器转给未授权用户；台湾经济部称将配合打击非法转运并调查涉事企业出口记录，Focus Taiwan 同步报道印证。",
-    "source": "Bloomberg Tech",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
-    "publishedAt": "2026-12-19T09:05:42.600Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "内存价格太高，日本 PC 厂商 LEVEL∞ 推出搭载“认证再生内存”的主机（单源未证实）",
-    "summary": "日本游戏 PC 品牌 LEVEL∞ 12 月 18 日宣布推出 ZETA DIVISION 联名主机，因半导体价格高涨采用经筛选检测的 16GB DDR4-3200 认证再生内存，其余核心组件全新；三款按显卡售 179,800 至 224,800 日元。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/526.htm",
-    "publishedAt": "2026-12-19T08:50:19.966Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "合作两年后告吹，曝现代、通用取消联合汽车开发计划（单源未证实）",
-    "summary": "IT之家引韩媒每日经济新闻报道：现代与通用取消联合汽车开发计划，原定 2028 年起年产 80 万辆的联合平台告吹，北美电动商用货车与拉美混动方案均终止。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/522.htm",
-    "publishedAt": "2026-12-19T08:37:35.893Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "欧加系 2027 年新机屏幕尺寸曝光：6.32 英寸小屏、6.35 英寸阔屏等（单源未证实）",
-    "summary": "IT之家报道：博主 @数码闲聊站 爆料欧加系 2027 年新机屏幕尺寸，包括 6.32 英寸小屏、6.35 英寸阔屏等，OPPO/一加 R 线与旗舰线多尺寸测试中。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/523.htm",
-    "publishedAt": "2026-12-19T08:37:35.775Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "七工匠繁花 23mm T2.9 电影镜头发售：兼容 PL-Z/E/L/R，首发 2190 元（单源未证实）",
-    "summary": "IT之家报道：七工匠繁花 23mm T2.9 电影镜头发售，兼容 PL-Z/E/L/R 卡口，首发 2190 元，为全画幅炸焦/旋焦特效镜头。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/524.htm",
-    "publishedAt": "2026-12-19T08:37:35.560Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "众擎量产版人形机器人 T800 完成三周空翻：1.73 米、75-80 公斤，原地空翻三圈 1080 度（单源未证实）",
-    "summary": "IT之家报道：众擎今日宣布，量产版人形机器人 T800 完成三周空翻特技；该机高 1.73 米、重 75-80 公斤，原地空翻三圈共 1080 度。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/525.htm",
-    "publishedAt": "2026-12-19T08:37:35.353Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-ithome-044511",
-    "title": "DeepSeek 在 3FS 论文披露 V4 系列 KV 缓存命中率：V4-Flash 平均 95.0%、V4-Pro 平均 97.6%（单源未证实）",
-    "summary": "IT之家报道：DeepSeek 在 3FS 论文中披露 V4 系列 KV 缓存命中率，V4-Flash 平均 95.0%、V4-Pro 平均 97.6%；3FS 多集群总存储 1EiB，划出 100PiB 存 KV 缓存。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/511.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T08:05:08.872559Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044517",
-    "title": "国家能源局：11 月全社会用电量 8720 亿千瓦时，同比增长 4.3%，为下半年最高增速（单源未证实）",
-    "summary": "IT之家报道：国家能源局数据显示，11 月全社会用电量 8720 亿千瓦时、同比增长 4.3%，为下半年最高增速；1—11 月累计 98162 亿千瓦时、同比增长 3.7%。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/517.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T08:05:08.872559Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044519",
-    "title": "北京人形熊友军：马拉松是机器人极限测试，2027 年赛事更多自主、甚至全程不允许跟随（单源未证实）",
-    "summary": "IT之家报道：北京人形熊友军表示，马拉松是机器人极限测试，2027 年赛事将更多自主、甚至全程不允许跟随。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/519.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T08:05:08.872559Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044520",
-    "title": "奕境回应注册资本由 1 亿元增至约 55 亿元：系东风集团中长期发展规划部署，奕境 X9 累计交付破 10,000 台（单源未证实）",
-    "summary": "IT之家报道：奕境回应注册资本由 1 亿元增至约 55 亿元，称系东风集团对品牌中长期发展规划的部署；奕境 X9 累计交付已破 10,000 台。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/520.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T08:05:08.872559Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044521",
-    "title": "迈从 Ace 68 V2 电竞磁轴键盘“疾影黄”开售：RT 按键、8K 回报率，首发 234.25 元起（单源未证实）",
-    "summary": "IT之家报道：迈从 Ace 68 V2 电竞磁轴键盘“疾影黄”开售，配备 RT 按键与 8K 回报率，首发 234.25 元起。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/521.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T08:05:08.872559Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044509",
-    "title": "网易《天下：无限》官宣：共创数值与养成、AI+DLSS 重做美术资产，2028 年上线（单源未证实）",
-    "summary": "IT之家报道：网易《天下：无限》官宣共创“数值与养成”，以 AI+DLSS 重做美术资产，计划 2028 年上线。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/509.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:34:48.929960Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044508",
-    "title": "北汽星钽 5X 燃油版将于 12 月 25 日上市，搭载 2.0T 发动机（单源未证实）",
-    "summary": "IT之家报道：北汽星钽 5X 燃油版将于 12 月 25 日上市，搭载 2.0T 发动机。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/508.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:34:48.929960Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044507",
-    "title": "数据中心成“吞电兽”：美国最大电网运营商警告明年夏天恐轮流停电（单源未证实）",
-    "summary": "IT之家报道：数据中心用电需求激增，美国最大电网运营商警告明年夏天可能出现轮流停电。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/507.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:34:48.929960Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044506",
-    "title": "消息称索尼 A7S4 即将发布：采用 FX5 同款传感器（单源未证实）",
-    "summary": "IT之家报道：消息称索尼 A7S4 即将发布，采用 FX5 同款传感器，机身设计风格类似 A7R6。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/506.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:34:48.929960Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044505",
-    "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra、10080mAh 大电池（单源未证实）",
-    "summary": "IT之家报道：小米 REDMI Note 18 Pro Max 规格曝光，搭载天玑 7550-Ultra 处理器与 10080mAh 大电池。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/505.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:34:48.929960Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044504",
-    "title": "摩米士推出 Passport 磁吸移动电源：适配 iPhone Duo 尺寸，373 元起（单源未证实）",
-    "summary": "IT之家报道：摩米士推出 Passport 磁吸移动电源，适配苹果 iPhone Duo 尺寸，提供 5000/10000mAh 版本，373 元起。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/504.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:05:22.745852Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044503",
-    "title": "顺丰同城回应王自如团队急送订单掉包：两单同地取件致错送，物品已找回（单源未证实）",
-    "summary": "IT之家报道：顺丰同城回应“王自如团队同城急送订单遭掉包”，称同一地点两单同时取件导致错送，物品已找回。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/503.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:05:22.745852Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044502",
-    "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文（单源未证实）",
-    "summary": "IT之家报道：DeepSeek 更新自研分布式文件系统 3FS，并首次公开系统论文。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/502.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:05:22.745852Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044501",
-    "title": "空中客车今年前 8 个月记录 65 个最高优先级安全漏洞，为去年全年六倍多（单源未证实）",
-    "summary": "IT之家报道：空中客车今年前 8 个月记录 65 个最高优先级安全漏洞，是去年全年的六倍多。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/501.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:05:22.745852Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044500",
-    "title": "Magic Leap 不造头显改当元件供应商，总部迁往得州建光波导设施（单源未证实）",
-    "summary": "IT之家报道：AR 厂商 Magic Leap 转向元件供应商，总部迁往得州，拟在当地建设光波导生产设施。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/500.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:05:22.745852Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044499",
-    "title": "微软悄然修复 Win10 Defender 崩溃 Bug（单源未证实）",
-    "summary": "IT之家报道：微软悄然修复 Win10 Defender 崩溃 Bug，老电脑险些“裸奔”。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/499.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:05:22.745852Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044498",
-    "title": "小米 REDMI 5 Pro 投影仪广色域版上架预约：首搭 2LCD，到手 2599 元（单源未证实）",
-    "summary": "IT之家报道：小米 REDMI 5 Pro 投影仪广色域版上架预约，首搭 2LCD 显示技术，到手 2599 元。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/498.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T07:05:22.745852Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044496",
-    "title": "Nothing 旗下神秘新机 A036 现身 Devcheck：6.67 英寸 120Hz 面板、天玑 6300 Apex（单源未证实）",
-    "summary": "IT之家报道：Nothing 旗下神秘新机 A036 现身 Devcheck 平台，规格为 6.67 英寸 1600x720 120Hz 面板（预计 IPS LCD）、8Mp 前置、50Mp 后置主摄、天玑 6300 Apex、4GB+128GB、5200mAh、双 SIM、指纹；另有 CMF 版 A035（代号“Clefairy”）。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/496.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:50:15.869614Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044495",
-    "title": "24 小时近 9 万人爆仓，加密货币市场总爆仓 5.39 亿美元（单源未证实）",
-    "summary": "IT之家援引 coinglass：过去 24 小时全网爆仓 89,884 人、总金额 5.39 亿美元（约 36.17 亿元人民币），空单爆仓 4.2 亿美元占比超八成；单笔最大为 Binance ETHUSDT 合约 1,190 万美元。单源未证实。",
-    "source": "IT之家 / coinglass",
-    "url": "https://www.ithome.com/1/044/495.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:50:15.869614Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044494",
-    "title": "微软 Win11 截图工具将支持在图片上添加文本，预览版推送中（单源未证实）",
-    "summary": "IT之家报道：微软向 Windows 预览体验计划 Experimental/Beta/Release Preview 推送截图工具 11.2611.29.0 版，新增文本工具（字体/字号/颜色/加粗/倾斜/下划线/高亮，文本框可移动缩放旋转），并支持跳过编辑器直接分享；暂仅预览成员。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/494.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:50:15.869614Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044493",
-    "title": "微软 Outlook 下月将登陆苹果 iPhone 锁屏：日历锁屏小组件 2027 年 1 月推出（单源未证实）",
-    "summary": "IT之家援引 Microsoft 365 消息中心公告（MC1596385）：iOS / iPadOS 版 Outlook 将于 2027 年 1 月推出日历锁屏小组件，锁屏可看下一场会议名称、开始时间和地点，点击跳转详情，需在锁屏自定义菜单手动添加；1 月中旬开始推送，预计 2 月初全面完成。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/493.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:35:04.314268Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044492",
-    "title": "多人 VR 知识应用《The Endless Museum》预热：3D 立体呈现维基百科核心词条（单源未证实）",
-    "summary": "IT之家援引 Road to VR：Treacle Fox Games 宣布多人 VR 知识应用《The Endless Museum》，将维基百科核心词条以 3D 场景呈现，可用手势互动、翻页阅读，支持多人协作探索，另有秘密通道、谜题与隐藏房间；计划 2027 年 3 月登陆 Steam。单源未证实。",
-    "source": "IT之家 / Road to VR",
-    "url": "https://www.ithome.com/1/044/492.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:35:04.314268Z"
-  },
-  {
-    "id": "2026-12-19-bloomberg-aldi-australia-security",
-    "title": "Aldi 称其澳大利亚系统受“安全事件”影响（单源未证实）",
-    "summary": "Bloomberg Tech 报道：Aldi 称其澳大利亚系统受“安全事件”影响。单源未证实。",
-    "source": "Bloomberg Tech",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-19/aldi-says-australian-systems-impacted-by-security-incident",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:19:50.121589Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044490",
-    "title": "《金融时报》2026 年度人物：Anthropic 阿莫迪兄妹当选",
-    "summary": "IT之家报道：《金融时报》评选 2026 年度人物，Anthropic 的 Dario 与 Daniela Amodei 兄妹当选。",
-    "source": "IT之家 / 金融时报",
-    "url": "https://www.ithome.com/1/044/490.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:19:50.121589Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044489",
-    "title": "寄相机手机却收到电源线：王自如称同城急送订单遭掉包，顺丰致歉",
-    "summary": "IT之家报道：王自如称自家团队同城急送订单遭掉包，寄出的相机手机变成电源线，顺丰已致歉。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/489.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:19:50.121589Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044488",
-    "title": "空中 Wi-Fi 免费用：全球首架空地互联版 C919 执飞沪澳航线首航",
-    "summary": "IT之家报道：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航，空中 Wi-Fi 免费用。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/488.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:19:50.121589Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044487",
-    "title": "AOC“宙斯盾 Q27G4Z8”27 英寸显示器上架，2K 280Hz 售 1110 元",
-    "summary": "IT之家报道：AOC“宙斯盾 Q27G4Z8”27 英寸显示器上架，2K 280Hz、48 分区 AI 动态低蓝光，1110 元。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/487.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:19:50.121589Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044486",
-    "title": "Meta 发布开源多模态模型 Muse Glimmer 1.5：30B 稠密、Apache 2.0",
-    "summary": "IT之家报道：Meta 发布开源多模态模型 Muse Glimmer 1.5，30B 稠密、Apache 2.0，32GB 显存可装 100 万词元上下文，INT4/NVFP4 量化版已上架。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/486.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T06:19:50.121589Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044485",
-    "title": "铁威马 F4-425 Pro 铝合金 NAS 新增“枪色”版本，空机 3799 元（单源未证实）",
-    "summary": "IT之家报道：铁威马 F4-425 Pro 铝合金 NAS 新增“枪色”版本，8GB RAM、酷睿 i3、4 个 3.5 英寸 SATA + 3 个 M.2 位、双 5GbE，空机无硬盘版 3799 元。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/485.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T05:35:05.300166Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044483",
-    "title": "OpenAI 安全部门架构回调，安全主管改向首席研究官汇报（单源未证实）",
-    "summary": "据华尔街日报 12 月 18 日报道（IT之家转述）：OpenAI 撤回今年夏季把研究与安全划归 Mia Glaese 的安排，安全主管 Saachi Jain 改向首席研究官 Mark Chen 汇报；分歧焦点含向第三方评估开放内部系统权限等。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/483.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T05:35:05.300166Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044482",
-    "title": "完美世界“88 完美邮箱”（@88.com）将于 2027 年 1 月 18 日起停止运营（单源未证实）",
-    "summary": "IT之家报道：完美世界“88 完美邮箱”（@88.com）将于 2027 年 1 月 18 日 24:00 起停止运营，用户须在此前转移邮件/通讯录/网盘数据并更换绑定邮箱；停运后至 2027 年 3 月 18 日 24:00 可经客服申请导出。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/482.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T05:35:05.300166Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044481",
-    "title": "OpenAI 称联合 Etched 芯片优化推理，DeepSeek-V3.1 解码并发 256 时提升 116%（单源未证实）",
-    "summary": "IT之家转述 OpenAI 12 月 18 日发博：联合 Etched 芯片优化推理，模型自动写内核并迭代，DeepSeek-V3.1 671B 解码在并发 256 时提升 116%（并发 1/16 分别 +27%/+49%），Kimi-K3 2.8T 预填充吞吐 +14.21%。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/481.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T05:35:05.300166Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044448",
-    "title": "Anthropic 英国 2025 年人均薪酬成本约 120 万英镑，主要是股权激励拉高",
-    "summary": "IT之家援引英国卫报 12 月 18 日报道及英国公司注册处披露，并有多源复核同一备案：Anthropic 英国 103 名员工总薪酬成本 1.208 亿英镑，折算约 117 万英镑/人，同比人均增 114.29%（2024 年约 56 万英镑/人）；其中股权支付 8,250 万英镑（上年不足 1,000 万），现金工资约 3,120 万英镑（约 30.3 万英镑/人），并非人均现金年薪。其英国员工规模 2026 年几乎翻倍，计划在伦敦启用可容纳多达 800 人的新办公室；OpenAI 伦敦员工去年人均约 230 万英镑。此条为昨日 Bloomberg 单源条目的多源复核更新，不重复登记。",
-    "source": "IT之家 / 英国卫报 / 英国公司注册处",
-    "url": "https://www.ithome.com/1/044/448.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T05:20:09.592444Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044447",
-    "title": "天空之舞与微软 XBOX 扩大合作：《光环》将拍首部院线电影，《魔兽》改编电视剧",
-    "summary": "当地时间 12 月 18 日官宣：天空之舞与微软 XBOX 扩大合作，《光环》将拍首部院线电影，《魔兽》改编电视剧（取材《魔兽争霸》+《魔兽世界》，乔纳森·诺兰、丽莎·乔伊、雅典娜·威克姆任执行制片人），主创/演员/档期未公布。天空之舞手中已有 4 个 XBOX IP 影视项目，含《我的世界大电影》系列、《使命召唤》电影。已交叉核对 Shacknews/TheWrap 等对 Xbox 官宣的报道，非单源。",
-    "source": "IT之家 / Shacknews / TheWrap",
-    "url": "https://www.ithome.com/1/044/447.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T05:04:51.569338Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044437",
-    "title": "Anthropic CEO 阿莫迪称 Claude AI 像金毛犬，会跟爱马聊大事、早上喂鸡（单源未证实）",
-    "summary": "阿莫迪接受 The HUGE* Conversation 采访称，潜意识里把 Claude 想象成金毛寻回犬——友好、忠诚、渴望完成任务；AI 与人类地位不对等，但不意味着可随意对待。他还透露会与爱马商量重大决定、每天早上喂四只鸡缓解压力。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/437.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T04:35:57.462869Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044434",
-    "title": "国产第三代“雪豹”轮式车首次登陆南极，启程挺进海拔 4087 米昆仑站（单源未证实）",
-    "summary": "据新华社报道（IT之家转），国产第三代“雪豹”6x6 轮式载具首次亮相南极，已抵达中山站；当地时间 18 日晚与第二代车随昆仑站队出征，挺进冰穹 A 和海拔 4087 米昆仑站，后续开展极限测试。清华大学、中国极地研究中心、北奔重汽等联合打造。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/434.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T04:35:57.362869Z"
-  },
-  {
-    "id": "2026-12-19-ithome-044423",
-    "title": "腾讯 WorkBuddy 接入阿里千问大模型 Qwen4-Max，未来面向所有用户开放（单源未证实）",
-    "summary": "WorkBuddy 内置模型正式接入 Qwen4-Max（2.4 万亿参数、原生视觉、百万 token 上下文）；因资源紧张当前订阅用户优先，未来逐步面向所有用户开放。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/423.htm",
-    "summaryBy": "布鲁斯",
-    "publishedAt": "2026-12-19T04:35:57.262869Z"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "跨越 70 年、约 50 TB 档案失而复得：Nine PBS 起诉云存储商与铁山公司取回历史影像（单源未证实）",
-    "summary": "美国圣路易斯公共电视台 Nine PBS 在云存储商 Open Source Storage 停运切断访问后，先后起诉该商与数据中心运营商铁山公司，最终取回约 50 TB、超 11,000 个文件的历史影像档案（转述 Ars Technica）。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/414.htm",
-    "publishedAt": "2026-12-19T04:07:34.148Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》圣诞限时免费领（单源未证实）",
-    "summary": "官方称无需购买游戏本体也能独立游玩；本体冬促 -80% 至 21.6 元，至 2027-01-05。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/413.htm",
-    "publishedAt": "2026-12-19T04:07:34.013Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "107 万篇新闻洞察：AI 辅助写稿快 7.6%，但可见信源少 6%、读者点赞少 17.3%（单源未证实）",
-    "summary": "卑诗大学尚德商学院研究韩国 111 家媒体 107 万多篇文章：AI 辅助写稿出稿快 7.6%，但可见信源减少 6%，读者点赞少 17.3%、评论少 23.2%；发表于《MIS 季刊》。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/412.htm",
-    "publishedAt": "2026-12-19T04:07:33.893Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "Steam 喜加一：《吸血鬼幸存者》开发商 poncle 复古派对新作《Vampire Party》首发限免 48 小时（单源未证实）",
-    "summary": "12月18日在 Steam 推出，最多4人同场3D派对游戏；国区原价6元，北京时间12月21日零点前免费领取并永久保留，低多边形 PS1/N64 风，目前仅英文界面。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/411.htm",
-    "publishedAt": "2026-12-19T03:51:13.788Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "特斯拉美国官网小幅改版，重构 Model 3 与 Model Y 产品页面（单源未证实）",
-    "summary": "美国官网新版采用主展示页+各配置独立页结构，分别展示售价、续航、性能、配置；中国官网暂未变更。Model Y L Premium 起售价 63,990 美元，EPA 预估续航 332 英里。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/410.htm",
-    "publishedAt": "2026-12-19T03:51:13.688Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "启境汽车第 10000 台新车交付，韩天宇成为 GX7 车主（单源未证实）",
-    "summary": "GX7 为品牌第二款量产车，11月8日开启集中交付，全系标配华为乾崑智驾 ADS 5、鸿蒙座舱 6，1.5T 增程，综合续航最高 1580 公里。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/409.htm",
-    "publishedAt": "2026-12-19T03:37:21.038Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "Anthropic 宣布：从下一代 Opus 起，Claude 将屏蔽大语言模型预训练相关研究（单源未证实）",
-    "summary": "屏蔽范围覆盖预训练数据、分词器、架构、优化器、扩展规律等所有规模；自 Claude Fable 5.2 起已调整训练以放缓 LLM 研发能力提升，非 LLM 任务不受影响。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/408.htm",
-    "publishedAt": "2026-12-19T03:37:20.921Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为 Robotaxi 拓展做准备（单源未证实）",
-    "summary": "特斯拉 12月14日在瑞士申请该商标（待审核），涵盖自动驾驶电动车、网约车预订软件、车队管理、运输与租赁/共享等；FSD 监管许可申请预计年底前有决定。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/407.htm",
-    "publishedAt": "2026-12-19T03:37:20.810Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "江淮汽车公告：尊界 V800 制动踏板支架断裂主因是结构强度设计问题，已启动召回（单源未证实）",
-    "summary": "三部门通报称主因是结构强度设计问题，未发现制造/装配/适配/老化等其他因素；江淮已改进设计并立即启动召回，初步评估对当期经营业绩不产生重大影响。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/406.htm",
-    "publishedAt": "2026-12-19T03:37:20.699Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "开源项目 Dive Makeup 登场，被称作 OpenAI 电脑操控智能体 Skydive 的开源平替（单源未证实）",
-    "summary": "纯 Go、Apache-2.0、运行时内存约 30MB，最新版 0.5.1、778 Star；默认只读屏幕注释教程，用户主动开启才接管键鼠，写入需批准，密码/锁屏界面自动暂停捕获。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/405.htm",
-    "publishedAt": "2026-12-19T03:37:20.591Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "消息称“虚假招聘面试”成黑客新型攻击手段，多家企业出现重大网络安全事故（单源未证实）",
-    "summary": "伪装 HR 诱骗员工下载含恶意代码的面试项目，1Password、币安均中招。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/404.htm",
-    "publishedAt": "2026-12-19T03:06:18.136Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "“天书代码”甩给学术界后 Anthropic 数学家致歉：一半怪我，一半怪 Claude AI（单源未证实）",
-    "summary": "Levent Alpöge 就黎曼猜想证明的混乱发帖向数学界道歉。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/403.htm",
-    "publishedAt": "2026-12-19T03:06:18.024Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防 AI 作弊（单源未证实）",
-    "summary": "2027 考研报名 347 万，初试今明两天，教育部将加强检测智能作弊设备、严防“AI 作弊”。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/402.htm",
-    "publishedAt": "2026-12-19T03:06:17.904Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "Epic 游戏商店突然下架《幻兽帕鲁》，联动《堡垒之夜》活动也被叫停（单源未证实）",
-    "summary": "Epic 称自身操作失误，已购玩家退款并免费赠送，联动《堡垒之夜》活动同时叫停。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/401.htm",
-    "publishedAt": "2026-12-19T03:06:17.789Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台纳德拉，称只是面子工程（单源未证实）",
-    "summary": "Copilot Cowork“11 人团队”宣传遭前员工反驳，前顾问称其只是做了面子工程。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/400.htm",
-    "publishedAt": "2026-12-19T03:06:17.654Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "台湾 AI 驱动的融资热潮出现扩大裂痕（单源未证实）",
-    "summary": "Bloomberg Tech 报道台湾 AI 驱动的融资热潮出现扩大裂痕；哨兵 RSS 命中标题与链接，Bloomberg 原页无法打开核正文，暂未获第二源印证细节。单源未证实。",
-    "source": "Bloomberg Tech",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
-    "publishedAt": "2026-12-19T02:51:15.492Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "研究显示《圣经》中的“伯利恒之星”可能并非真实天文现象，而是叙事演绎元素（单源未证实）",
-    "summary": "IT之家转 space.com：MIT 研究人员 Aaron M. Adair 模拟约 5.29 亿种轨道配置并分析 24 部古希腊天文文献，均无法符合马太福音描述；成果发于《npj Heritage Science》。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/399.htm",
-    "publishedAt": "2026-12-19T02:36:23.661Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "尊界汽车召回计划公布：免费上门取送车、制动系统终身质保等（单源未证实）",
-    "summary": "尊界 V800 制动踏板总成支架断裂通报后召回方案公布：12月19日起更换优化后制动踏板总成，免费上门取送、赠 20,000 App 积分，制动系统终身质保。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/398.htm",
-    "publishedAt": "2026-12-19T02:36:23.058Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "文远知行启动右舵版 Robotaxi 量产，首批面向新加坡及中国香港（单源未证实）",
-    "summary": "基于与吉利远程合作的 GXR，右舵版适配靠左行驶，满负荷每 5 分钟下线一辆，预计 2027 年右舵上路 200-300 辆。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/397.htm",
-    "publishedAt": "2026-12-19T02:36:22.554Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "非营利组织呼吁谷歌开放关闭 AI 搜索权限，并推出插件屏蔽 AI 概览（单源未证实）",
-    "summary": "IT之家转 TechCrunch：EFF 呼吁谷歌把关闭 AI 搜索的选择权给所有用户，并推出扩展“Just the Links”屏蔽谷歌/必应 AI 摘要。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/396.htm",
-    "publishedAt": "2026-12-19T02:36:21.776Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "谷歌 Gemini Helium 跑分出炉：追平 Claude Opus 5.5、成本约 1/3（单源未证实）",
-    "summary": "IT之家转 Artificial Analysis：Helium 智能指数 v5.1 xhigh 档 55 分，与 Claude Opus 5.5 持平，单任务成本 3.80 美元 vs 11.99 美元，幻觉率升至 18%。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/395.htm",
-    "publishedAt": "2026-12-19T02:36:21.246Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-19-aHR0cHM6Ly93",
-    "title": "Claude Mythos 5.2 昨日错误率上升，影响约 19 分钟（单源未证实）",
-    "summary": "据 Anthropic 状态页（IT之家转述）：Claude Mythos 5.2 与 Fable 5.2 于 12月18日北京时间 23:08-23:27 错误率上升，23:59 标记已解决。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/394.htm",
-    "publishedAt": "2026-12-19T02:36:20.751Z",
     "summaryBy": "布鲁斯"
   }
 ]

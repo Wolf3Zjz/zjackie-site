@@ -22,7 +22,7 @@ npm install && npm run dev
 npm run build
 
 ## 部署
-GitHub Pages（计划）；主域名 zjackie.com 待购，绑域名后改 Pages 自定义域名。
+GitHub Pages，主域名 https://zjackie.com（2026-12-22 已绑定，Enforce HTTPS）。
 
 ## 实时资讯看板（Grok/布鲁斯摘要）
 - 页面 `#/news`，数据 `public/news.json`，首页右栏热门标签/年份下方有压缩资讯板（液态玻璃、可滚动），首页另有最新一条资讯条。
