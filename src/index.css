@@ -919,6 +919,28 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 }
 .skill-card-copy:hover { border-color: var(--blue); background: var(--surface); }
 .skill-card-install { margin-top: 12px; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+/* 原创 Skill 卡片：整卡用资讯栏背景色（bg-primary = --link，日间深蓝/夜间浅蓝），文字同步反白 */
+.skill-card-original {
+  border-color: var(--link);
+  background: var(--link);
+  color: var(--paper);
+}
+.skill-card-original .skill-card-icon { color: var(--link); background: var(--paper); }
+.skill-card-original .skill-card-text strong,
+.skill-card-original .skill-card-url { color: var(--paper); }
+.skill-card-original .skill-card-meta,
+.skill-card-original .skill-card-install { color: var(--paper); opacity: .82; }
+.skill-card-original .skill-card-go { color: var(--link); background: var(--paper); }
+.skill-card-original .skill-card-go:hover { background: color-mix(in srgb, var(--paper) 88%, var(--link)); }
+.skill-card-original .skill-card-copy {
+  color: var(--paper);
+  border-color: color-mix(in srgb, var(--paper) 45%, transparent);
+  background: transparent;
+}
+.skill-card-original .skill-card-copy:hover {
+  border-color: var(--paper);
+  background: color-mix(in srgb, var(--paper) 14%, transparent);
+}
 @media (width < 48rem) {
   .skill-card { padding: 14px; }
   .skill-card-actions > * { flex: 1; justify-content: center; }

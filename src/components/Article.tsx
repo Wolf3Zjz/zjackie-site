@@ -124,7 +124,7 @@ function SkillCard({ post }: { post: Post }) {
     } catch { /* 剪贴板不可用时链接本身可点选复制 */ }
   }
   return (
-    <section className="skill-card" aria-label="GitHub 仓库">
+    <section className={`skill-card${post.tags.includes('原创') ? ' skill-card-original' : ''}`} aria-label="GitHub 仓库">
       <div className="skill-card-main">
         <span className="skill-card-icon" aria-hidden="true"><GitFork size={22} /></span>
         <div className="skill-card-text">
