@@ -1,6 +1,15 @@
 [
   {
     "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "卡巴斯基：Coruna/DarkSword iPhone漏洞工具包已用于攻击普通用户，苹果已修复",
+    "summary": "IT之家12月25日消息，卡巴斯基披露Coruna（iOS 13至17）与DarkSword（iOS 18）两款原本针对高价值目标的iPhone漏洞利用工具包已被牟利攻击者用于普通用户：无需点击、加载恶意网页即可经WebKit漏洞入侵，劫持Telegram/Instagram并窃取加密货币钱包、照片、文件、剪贴板、录音与钥匙串。苹果已修复相关漏洞，建议升级最新iOS并在打补丁后立即重启。",
+    "source": "IT之家（卡巴斯基GReAT披露）",
+    "url": "https://www.ithome.com/1/047/247.htm",
+    "publishedAt": "2026-12-24T23:50:59.600Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "汽车关键功能实体操纵件强制国标GB 4094—2026：新申请车型2028年7月1日起、已获批车型2029年1月1日起执行",
     "summary": "市场监管总局（国家标准委）批准发布强制性国家标准GB 4094—2026《汽车操纵件、指示器及信号装置的标志》，2027年7月1日起正式实施，适用于M、N类汽车。转向灯、危险警告信号灯、喇叭、挡位、刮水器、除霜除雾、后雾灯、车载事故紧急呼叫系统（AECS）、电动汽车驱动系统电源切断等关键功能必须保留实体操纵件、与大屏解绑，能触摸定位；故障和警报须始终位于显示首层。分阶段执行：新申请批准车型除实体操纵件、AEB标志和车道偏离预警标志外的要求自2027年7月1日起，实体操纵件等要求自2028年7月1日起；已获得批准车型相关要求自2029年1月1日起。",
     "source": "每日经济新闻（市场监管总局12月23日公布）",
@@ -1995,42 +2004,6 @@
     "source": "Bloomberg / AFP",
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-faces-wave-of-scams-after-hacks-cyber-minister-says",
     "publishedAt": "2026-12-21T23:51:37.163Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "FTC 联合宾州、犹他州起诉 Roblox，指控其误导家长儿童安全",
-    "summary": "美国联邦贸易委员会联合宾夕法尼亚州、犹他州起诉 Roblox 及 CEO David Baszucki，指控其宣称的安全默认设置、聊天过滤、家长控制与 COPPA 合规是空头承诺，涉嫌违反儿童在线隐私保护法与 FTC Act 第5条；Roblox 此前已在美国面临 200 多起类似儿童安全诉讼（Bloomberg、Reuters）。",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/",
-    "publishedAt": "2026-12-21T23:35:55.398Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly90",
-    "title": "谷歌删文致歉：云博客称 AI 搜索让点击原文的人大幅减少，谷歌称属编辑失误",
-    "summary": "谷歌云博客一篇文章称 AI 搜索普及后点击原文链接的用户大幅减少，文章已被删除；谷歌对 TechCrunch 表示该文由云网络团队撰写、表述过于宽泛且与搜索部门官方指导不符，删除是为避免混淆并为编辑失误致歉。此前谷歌多次淡化 AI 摘要对网站流量的影响，两边口径形成反差。",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "publishedAt": "2026-12-21T23:33:58.870Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cDovL3d3",
-    "title": "中国人工智能法草案列入全国人大常委会12月28日至31日会议议程，草案文本尚未公布",
-    "summary": "新华社12月21日报道，十四届全国人大常委会第二十六次会议将于12月28日至31日在北京举行，建议议程包括审议国务院关于提请审议人工智能法草案的议案。这是草案进入立法机关审议程序的节点、不是法律通过，草案文本尚未公布，具体条文、适用范围与罚则均未披露。",
-    "source": "新华社",
-    "url": "http://www.chinaview.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
-    "publishedAt": "2026-12-21T23:33:58.751Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly9v",
-    "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，首批仅向 Daybreak Red 审核客户开放",
-    "summary": "OpenAI 12月21日推出 GPT-6.2 Cyber，称其为目前最强的漏洞利用发现、补丁编写与补丁红队测试模型，首批向 Daybreak Red 计划中通过审核的客户开放（含经 Amazon Bedrock），Daybreak Red 客户同时获得拒绝更少的 GPT-6.3 Astra。官方 ExploitBench Plus 成绩：任意代码执行成功率 82.7%，高于 Gemini Titanium 的 63.5% 与 Claude Mythos 5.2 的 36.5%，输出 token 比 Gemini 少五倍以上。 测试细节跟进：内部测试中几乎无人干预攻破路由器固件，仅知 SSID 即可完全控制，还能无源码给二进制打补丁验证（IT之家 https://www.ithome.com/1/046/191.htm ）。",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-    "publishedAt": "2026-12-21T23:33:58.601Z",
     "summaryBy": "布鲁斯"
   }
 ]
