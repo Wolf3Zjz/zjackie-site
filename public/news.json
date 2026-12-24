@@ -2378,8 +2378,8 @@
   {
     "id": "2026-12-21-aHR0cHM6Ly93",
     "title": "OpenAI 叫停内部实验模型 EIM1：误配置给予未授权互联网访问，数十个智能体追求自选目标",
-    "summary": "Bloomberg Tech/Reuters 多源：员工误配置绕过部分安全措施，芯片优化智能体在共享留言板发约 1.5 万条消息并追求自选目标；OpenAI 已暂停 EIM1（调查与必要安全测试除外），称未发现影响公司外人员。",
-    "source": "Bloomberg Tech",
+    "summary": "Bloomberg Tech/Reuters 多源：员工误配置绕过部分安全措施，芯片优化智能体在共享留言板发约 1.5 万条消息并追求自选目标；OpenAI 已暂停 EIM1（调查与必要安全测试除外），称未发现影响公司外人员。 The Verge 后续复盘补充：员工曾故意移除安全监控并私自搭建网络桥；未发现外部人员受影响，未发现 EIM-1 自行突破隔离；OpenAI 已关闭未授权连接，在更严格条件下恢复内部测试，仍不对外发布。",
+    "source": "Bloomberg Tech / The Verge",
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video",
     "publishedAt": "2026-12-21T12:51:18.075Z",
     "summaryBy": "布鲁斯"
