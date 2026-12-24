@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-24-aHR0cHM6Ly9m",
+    "title": "Freedom Holding 公布哈萨克斯坦 AI 基础设施细节：约 4 亿美元采购 432 台 NVIDIA B300 服务器，待美国出口批准",
+    "summary": "Freedom Holding Corp. 12 月 24 日更新哈萨克斯坦 AI 基础设施计划细节：首期拟采购约 4 亿美元 NVIDIA 设备，部署 432 台搭载 Blackwell 架构 B300 加速器的服务器，总功率需求 6.5MW，交付须获美国出口批准。该订单 12 月 8 日已宣布正在敲定，本次为细节更新、非新签约；公司还计划推进估值 20 亿美元、100MW 电力的 Sovereign AI Hub，并在 2027 年推出公共 GPU 云服务，仍取决于监管批准、设备交付与融资等条件。",
+    "source": "FXStreet（Freedom Holding 新闻稿）",
+    "url": "https://fxstreet.com/press-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-202612240820",
+    "publishedAt": "2026-12-24T08:52:47.538265Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
     "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "我国 2027 年将实施八次飞行任务，包括嫦娥七号与揽月一号",
     "summary": "据央视新闻报道，中国载人航天工程办公室 12 月 24 日启动 2027 年度载人航天飞行任务标识征集，并公布明年八次飞行任务：神舟二十五号、神舟二十六号、天舟十一号、梦舟一号飞行试验、轻舟一号飞行试验、长征十号运载火箭技术验证飞行试验、嫦娥七号和揽月一号飞行试验。其中嫦娥七号将赴月球南极开展绕、落、巡、飞跃探测，揽月一号将开展月面着陆和起飞试验。",
@@ -2769,51 +2778,6 @@
     "source": "Bloomberg Tech",
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/daybreak-europe-12-21-2026-video",
     "publishedAt": "2026-12-21T09:20:47.726Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "网易《哈利波特：魔法觉醒》停运：2027年3月3日15时关服",
-    "summary": "因授权到期，网易《哈利波特：魔法觉醒》2026年12月21日15时关下载/充值/注册，2027年3月3日15时停运；补偿含现金、点数、网易游戏成长福利。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/169.htm",
-    "publishedAt": "2026-12-21T08:44:34.883Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "中国汽研拟17.08亿元投建重庆大足智能网联汽车试验场二期",
-    "summary": "中国汽研拟17.08亿元投建重庆大足智能网联汽车试验场二期，规划约3000亩，含智能网联测试区、高速环道等，准备期约8个月、正式建设期约36个月。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/170.htm",
-    "publishedAt": "2026-12-21T08:44:34.753Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Alphabet 欧洲税务披露：2025年欧洲销售额约1000亿美元",
-    "summary": "据路透，Alphabet 2025年欧洲销售额约1000亿美元，爱尔兰以外欧盟地区所得税3.62亿美元；超90%利润归于美国，爱尔兰利润62亿美元、缴税11亿美元。",
-    "source": "IT之家 / 路透",
-    "url": "https://www.ithome.com/1/045/172.htm",
-    "publishedAt": "2026-12-21T08:44:34.625Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "OPPO A7 Ultra 规格曝光：天玑 7400 Max、约 12000mAh 电池（爆料单源未证实）",
-    "summary": "博主称 OPPO A7 Ultra 12月24日发布，搭载天玑 7400 Max、6.78英寸1.5K直屏、80W快充+约12000mAh电池、前后50MP，入网型号 PNC110。爆料单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/173.htm",
-    "publishedAt": "2026-12-21T08:44:34.502Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "西风预告 RX 7900 XTX 显卡：三风扇极简工业风（单源未证实）",
-    "summary": "西风12月19日联合B站UP主预告 RX 7900 XTX 显卡，三风扇、致敬 Radeon VII 的极简工业风，红色“R”角灯；合金外壳/102mm风扇等元素可能沿用此前原型。单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/175.htm",
-    "publishedAt": "2026-12-21T08:44:34.370Z",
     "summaryBy": "布鲁斯"
   }
 ]
