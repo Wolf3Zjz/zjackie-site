@@ -1,6 +1,24 @@
 [
   {
     "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "三星为ChatGPT推出SmartThings官方插件，可用AI操控智能家居",
+    "summary": "IT之家12月24日据Sammobile报道（单源，未独立证实）：三星为智能家居服务SmartThings引入第三方AI聊天机器人支持，首个为ChatGPT。安装插件后可用自然语言控制设备，如调客厅灯光、开电视；基于SmartThings MCP协议，目前免费、未来可能收费。支持查询账号内设备、房间和场景，切换场景、触发自动化，但智能门锁只能查看状态、不能远程开锁/上锁。",
+    "source": "IT之家（单源，未独立证实）",
+    "url": "https://www.ithome.com/1/047/071.htm",
+    "publishedAt": "2026-12-24T10:20:46.363311Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "比亚迪向顺丰批量交付闪充轻卡T5，10%充至97%仅15分钟",
+    "summary": "IT之家12月24日报道（单源，未独立证实）：比亚迪商用车在深圳推出闪充轻卡T5并向顺丰批量交付。搭载轻卡专属第二代刀片电池、全域1000V高压架构，10%充至70%用时8分钟、至97%用时15分钟，-20℃下20%至97%用时18分钟；三合一电驱峰值343匹，CTC电池底盘一体化，全系标配ADAS。比亚迪称闪充网络覆盖345座城市、31014把闪充枪，T5用国标快充接口可与乘用车共用闪充桩；三电质保10年或80万公里。",
+    "source": "IT之家（单源，未独立证实）",
+    "url": "https://www.ithome.com/1/047/066.htm",
+    "publishedAt": "2026-12-24T10:20:46.363311Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "三星电机玻璃基板通过博通首轮可靠性评估，台积电负责封装测试",
     "summary": "IT之家12月24日据韩媒The Elec报道（单源，未独立证实）：三星电机玻璃基板已通过博通首轮可靠性评估，样品在搭载AI芯片和无源器件的封装成品状态下通过性能、电气特性及耐久性测试，封装和测试由台积电负责；报道称其为业内首家在封装成品层面通过主要客户可靠性评估。样品以玻璃替代传统FCBGA有机芯板、沿用有机基板设计，后续仍需针对玻璃特性优化，量产与商业化时间未公布。",
     "source": "IT之家（单源，未独立证实）",
@@ -2625,96 +2643,6 @@
     "source": "IT之家 · 单源未证实",
     "url": "https://www.ithome.com/1/045/262.htm",
     "publishedAt": "2026-12-21T10:21:00.849Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "东风日产逍客 · 荣誉全新级别上市：2.0L 发动机，限时权益价 9.99 万元起",
-    "summary": "东风日产逍客·荣誉全新级别上市，搭载 2.0L 发动机，限时权益价 9.99 万元起；单源未证实。",
-    "source": "IT之家 · 单源未证实",
-    "url": "https://www.ithome.com/1/045/201.htm",
-    "publishedAt": "2026-12-21T10:06:14.924Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "量产电车纽北圈速第一，比亚迪腾势 Z 发布会定档 12 月 29 日",
-    "summary": "比亚迪腾势 Z 发布会定档 12 月 29 日，号称量产电车纽北圈速第一；单源未证实。",
-    "source": "IT之家 · 单源未证实",
-    "url": "https://www.ithome.com/1/045/202.htm",
-    "publishedAt": "2026-12-21T10:06:14.751Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "曝子系阔屏性能旗舰加速中：唯一 2K 超高刷 + 18:9 微阔比例，预计归属 iQOO 品牌",
-    "summary": "爆料称子系阔屏性能旗舰加速中，为唯一 2K 超高刷加 18:9 微阔比例，预计归属 iQOO 品牌；单源未证实。",
-    "source": "IT之家 · 单源未证实",
-    "url": "https://www.ithome.com/1/045/205.htm",
-    "publishedAt": "2026-12-21T10:06:14.634Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "关海涛：中国手机海外市场荣耀均价最高，400 美元以上出货增速第一",
-    "summary": "关海涛称中国手机海外市场荣耀均价最高，400 美元以上价位出货增速第一；单源未证实。",
-    "source": "IT之家 · 单源未证实",
-    "url": "https://www.ithome.com/1/045/206.htm",
-    "publishedAt": "2026-12-21T10:06:14.517Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "三星 Galaxy Z Flip7 国行版折叠屏推送 One UI 9.0 大版本更新，支持外屏即时简报等",
-    "summary": "三星 Galaxy Z Flip7 国行版推送 One UI 9.0 大版本更新，支持外屏即时简报等功能；单源未证实。",
-    "source": "IT之家 · 单源未证实",
-    "url": "https://www.ithome.com/1/045/210.htm",
-    "publishedAt": "2026-12-21T10:06:14.397Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "乘联分会崔东树：11 月乘用车均价 16.4 万元，同比下降 0.5 万元、环比上升 0.2 万元",
-    "summary": "乘联分会崔东树称 11 月乘用车均价 16.4 万元，同比下降 0.5 万元、环比上升 0.2 万元；单源未证实。",
-    "source": "IT之家 · 单源未证实",
-    "url": "https://www.ithome.com/1/045/213.htm",
-    "publishedAt": "2026-12-21T10:06:04.788Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "千帆星座预计明年初步组网：打造中国的低轨卫星互联网，累计成功发射 274 颗",
-    "summary": "IT之家报道千帆星座预计明年初步组网，打造中国低轨卫星互联网，累计已成功发射 274 颗；单源未证实。",
-    "source": "IT之家 · 单源未证实",
-    "url": "https://www.ithome.com/1/045/215.htm",
-    "publishedAt": "2026-12-21T10:06:04.656Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
-    "summary": "IT之家报道 DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周调用量达百万亿 Token；单源未证实。",
-    "source": "IT之家 · 单源未证实",
-    "url": "https://www.ithome.com/1/045/217.htm",
-    "publishedAt": "2026-12-21T10:06:04.538Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "德国电信拟竞标欧盟支持、在巴伐利亚建数据中心",
-    "summary": "Bloomberg 报道德国电信拟竞标欧盟支持，计划在巴伐利亚建设数据中心；单源未证实。",
-    "source": "Bloomberg Tech · 单源未证实",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/deutsche-telekom-to-bid-for-eu-support-for-bavarian-data-center",
-    "publishedAt": "2026-12-21T10:06:04.421Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Amazon 公布未来能源需求准备计划",
-    "summary": "Amazon 官网发布其为未来能源需求做准备的更新，介绍可再生能源方面的最新进展。",
-    "source": "Amazon 官网",
-    "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates?utm_source=rss",
-    "publishedAt": "2026-12-21T10:06:04.187Z",
     "summaryBy": "布鲁斯"
   }
 ]
