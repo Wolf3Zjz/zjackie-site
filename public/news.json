@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-24-aHR0cHM6Ly9m",
+    "title": "Apollo拟向SpaceX租赁最高513亿美元英伟达硬件",
+    "summary": "Yahoo Finance报道（单源，未独立证实）：Apollo Global Management拟向SpaceX租赁最高513亿美元的英伟达硬件。交易规模、结构与最终落地情况尚待SpaceX、Apollo或英伟达官方确认，不做图。",
+    "source": "Yahoo Finance（单源，未独立证实）",
+    "url": "https://finance.yahoo.com/technology/ai/articles/apollo-global-management-apo-leasing-091101266.html?.tsrc=rss",
+    "publishedAt": "2026-12-24T09:51:48.840110Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
     "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "中核三门核电4号机组冷试成功，规划建设6台百万千瓦级核电机组",
     "summary": "IT之家12月24日引中核集团公众号报道（单源，未独立证实）：12月23日22时10分，三门核电4号机组一回路冷态水压试验圆满成功，标志核岛主系统安装基本完成、全面转入调试阶段；冷试在21.7MPa超设计工况下验证反应堆冷却剂系统承压与密封性能。三门核电规划建设6台百万千瓦级机组，二期3、4号机组投产后全厂年发电量将超过400亿千瓦时。",
@@ -2679,105 +2688,6 @@
     "source": "Amazon 官网",
     "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates?utm_source=rss",
     "publishedAt": "2026-12-21T10:06:04.187Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "《崩坏：星穹铁道》4.8 版本开启预下载，适配 iPhone Duo（单源未证实）",
-    "summary": "米哈游《崩坏：星穹铁道》4.8 版本开启预下载，适配苹果 iPhone Duo 机型；单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/189.htm",
-    "publishedAt": "2026-12-21T09:41:56.278Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "消息称日本拟编列约 1.9 万亿日元支持先进芯片与模型国家队（单源未证实）",
-    "summary": "据读卖新闻，日本政府拟为先进芯片、模型“国家队”编列约 1.9 万亿日元 2027 财年支持预算，Rapidus 约 1.05 万亿日元、Noetra 采购 NVIDIA AI GPU 支持 8577 亿日元；单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/190.htm",
-    "publishedAt": "2026-12-21T09:41:56.129Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "vivo OriginOS 7 控制中心升级（单源未证实）",
-    "summary": "vivo OriginOS 7 控制中心升级：手电筒亮度无级调节，音量条优化；单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/191.htm",
-    "publishedAt": "2026-12-21T09:41:56.005Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "OpenAI Tibo 称 GPT-6.3 Astra 需求增长前所未见，否认降智",
-    "summary": "OpenAI Tibo 称 GPT-6.3 Astra 需求增长速度前所未见，过去一周新增 TPM 容量约相当于去年 7 月整个 ChatGPT 平台总量，并否认模型降智。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/193.htm",
-    "publishedAt": "2026-12-21T09:41:55.879Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "李笛新作「小团子」实测：4B 端侧模型搭多智能体 Harness",
-    "summary": "明日新程「小团子」App 安卓已上架、iOS 预计元旦后；4B 端侧模型搭多智能体 Harness，近万人内测 30 日留存超 40%。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/194.htm",
-    "publishedAt": "2026-12-21T09:41:55.762Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "三星 Galaxy S25 系列国行版推送 One UI 9.0（单源未证实）",
-    "summary": "三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能；单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/195.htm",
-    "publishedAt": "2026-12-21T09:41:55.636Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "消息称三星将投超 20 万亿韩元建 HBM4E 产线（单源未证实）",
-    "summary": "据韩国经济新闻，三星将投超 20 万亿韩元用于 HBM4E 产线，月产能可达 16 万片晶圆，产品预计明年上半年问世；单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/196.htm",
-    "publishedAt": "2026-12-21T09:41:55.510Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "OPPO A7 Ultra 将支持免费个性化镌刻，12月24日发布（单源未证实）",
-    "summary": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布；单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/197.htm",
-    "publishedAt": "2026-12-21T09:41:55.342Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "我国自主设计建造新发电船启航赴科特迪瓦（单源未证实）",
-    "summary": "我国自主设计建造的新发电船启航，赴西非科特迪瓦提供电力支撑；单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/199.htm",
-    "publishedAt": "2026-12-21T09:41:55.208Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "环球晶圆称 2027 年产能全数售罄并调升售价",
-    "summary": "世界第三大晶圆制造商环球晶圆称 2027 年 12\"、8\"、6\" 等产能全数售罄、需求强于预期并已调升 2027 年售价；股东临时会通过向美光发行 5 亿美元可转换债务。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/200.htm",
-    "publishedAt": "2026-12-21T09:41:55.095Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Adam Tooze 谈《Wages of Destruction》20周年（单源未证实）",
-    "summary": "Bloomberg Tech 视频访谈，Adam Tooze 谈《Wages of Destruction》出版 20 周年；单源未证实。",
-    "source": "Bloomberg Tech",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/tooze-on-the-20th-anniversary-of-wages-of-destruction-video",
-    "publishedAt": "2026-12-21T09:41:54.975Z",
     "summaryBy": "布鲁斯"
   }
 ]
