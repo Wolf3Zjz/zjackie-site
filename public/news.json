@@ -1,6 +1,15 @@
 [
   {
     "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "三星电机玻璃基板通过博通首轮可靠性评估，台积电负责封装测试",
+    "summary": "IT之家12月24日据韩媒The Elec报道（单源，未独立证实）：三星电机玻璃基板已通过博通首轮可靠性评估，样品在搭载AI芯片和无源器件的封装成品状态下通过性能、电气特性及耐久性测试，封装和测试由台积电负责；报道称其为业内首家在封装成品层面通过主要客户可靠性评估。样品以玻璃替代传统FCBGA有机芯板、沿用有机基板设计，后续仍需针对玻璃特性优化，量产与商业化时间未公布。",
+    "source": "IT之家（单源，未独立证实）",
+    "url": "https://www.ithome.com/1/047/060.htm",
+    "publishedAt": "2026-12-24T10:05:36.370637Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "微软正为Win11 27H2引入原生NVMe支持，80% IOPS为Server 2025测试数据",
     "summary": "IT之家12月24日报道（单源，未独立证实）：博主Compusemble发现NVM Express官方视频PPT显示，微软正为Windows 11引入原生NVMe支持，相关功能预计出现在Build 29500及更新版本、属Win11 27H2 Future Platforms Experimental Insider分支，并推进多队列StoreMQ、PCIe链路速率调节与SSD缓存等优化。需注意：最高约80% IOPS提升、CPU周期减少约45%是微软在Windows Server 2025启用原生NVMe后对比Server 2022的特定4K随机读取测试数据，并非Win11实测，Win11实际收益尚待验证。",
     "source": "IT之家（单源，未独立证实）",
