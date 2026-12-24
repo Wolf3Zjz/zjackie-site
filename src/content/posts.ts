@@ -32,6 +32,64 @@ export type Entry = {
 const entries: Entry[] = [
   ...skillEntries,
 {
+  "slug": "minicpm-o55",
+  "section": "notes",
+  "date": "2026-12-24",
+  "title": "面壁全双工模型，边聊边干活",
+  "summary": "面壁智能发布 MiniCPM-o 5.5，原生全双工全模态智能体：边听、边看、边说，同时思考和调工具干活。MoE 总参 350 亿、激活约 30 亿，跑分均为官方自报，体验页已开放、权重后续开源。",
+  "tags": [
+    "AI 快讯",
+    "面壁智能",
+    "MiniCPM",
+    "全双工",
+    "多模态",
+    "AI工具"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/minicpm-o55/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "面壁智能发布 MiniCPM-o 5.5，官方定义是原生全双工全模态智能体：边听、边看、边说，同时还能思考和调工具干活，聊天不断线。"
+    },
+    {
+      "type": "p",
+      "text": "规格是 MoE 总参 350 亿、推理激活约 30 亿。上一代已经能同时看、听、说，这代把实时推理和工具调用塞进同一条流里——你还没说完，它已经在后台查、算、办事。"
+    },
+    {
+      "type": "p",
+      "text": "官方自报 Omni-StreamingEval 75.1 分，高于豆包 Seed-Realtime-1.0 的 61.5 和 Gemini 4 Live 的 48.5；FDB v1.5 88.3、τ-Voice 87.7。这些都是面壁自报、未经独立复测。"
+    },
+    {
+      "type": "p",
+      "text": "现在就能体验：面壁开放平台全双工体验页 platform.modelbest.cn，开发者可按 API Guide 接入。权重与代码官方称后续开源，许可证和 API 定价还没公布，端侧原型也暂无完整工具调用。"
+    },
+    {
+      "type": "p",
+      "text": "来源：面壁智能官方"
+    },
+    {
+      "type": "image",
+      "src": "images/minicpm-o55/card1.svg",
+      "alt": "面壁全双工模型 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/minicpm-o55/card2.svg",
+      "alt": "面壁全双工模型 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/minicpm-o55/card3.svg",
+      "alt": "面壁全双工模型 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "openai-sound",
   "section": "notes",
   "date": "2026-12-24",
