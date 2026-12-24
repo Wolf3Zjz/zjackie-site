@@ -1,6 +1,15 @@
 [
   {
     "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "用废塑料制作蛋白棒？MIT用细菌将塑料废弃物转化为维生素和牛肉蛋白",
+    "summary": "IT之家12月24日消息，MIT科研人员基因改造土壤细菌Acinetobacter baylyi，先酸处理塑料分解为二羧酸，再由细菌转化合成维生素B2、β-胡萝卜素及酪蛋白、肌红蛋白等牛源蛋白，并制成蛋白棒原型；研究12月24日发表于《Nature Chemical Engineering》。该细菌尚未获准作食品原料，工艺未达商业化规模，规模、产率与成本未公布。",
+    "source": "IT之家",
+    "url": "https://www.ithome.com/1/047/234.htm",
+    "publishedAt": "2026-12-24T16:00:48.190Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "一箭三星：我国成功将遥感五十一号01-03星发射升空",
     "summary": "IT之家12月24日消息，据央视新闻报道，12月24日22时27分，我国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道。遥感五十一号01-03星主要用于科学试验、电磁环境探测等领域；这次任务是长征系列运载火箭的第689次飞行。",
     "source": "IT之家",
@@ -2112,42 +2121,6 @@
     "source": "The Verge / 得州、加州总检察长备案",
     "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
     "publishedAt": "2026-12-21T17:35:43.557Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "AT&T 就两起数据泄露与43州达成5900万美元和解",
-    "summary": "AT&T 与43州就两起数据泄露达成5900万美元和解（12月17日达成）：2019-2020年超7000万条记录（含约3900万个社保号）被黑并部分公开，2024年4月黑客用窃取凭据访问其第三方云平台工作区、窃取通话/短信日志。AT&T 还须强化信息安全计划、事件响应与渗透测试。",
-    "source": "IT之家 / Reuters / TechCrunch",
-    "url": "https://www.ithome.com/1/045/414.htm",
-    "publishedAt": "2026-12-21T15:53:36.577Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Anthropic 纳指100首日盘中大跌超10%，市值跌破2万亿美元",
-    "summary": "Anthropic 入选纳斯达克100首日盘中跌超10%，为11月IPO以来最差单日表现；上周五刚首次站上2万亿美元市值，今日回落至约1.8万亿美元。入指前六连涨约33%至155.07美元，指数被动买盘多已提前完成，叠加解禁股供给担忧，及下代 Opus 将限制预训练研究引发的争议。 纳入纳指100后两日累跌约11%，为IPO以来最差两日（IT之家 https://www.ithome.com/1/046/217.htm）。",
-    "source": "Bloomberg Tech / Morningstar",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-shares-fall-sharply-after-nasdaq-100-debut-video",
-    "publishedAt": "2026-12-21T15:53:36.448Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "甲骨文押注 AI 数据中心，部分高层目标把员工总数削减至 10 万人以下（单源未证实）",
-    "summary": "IT之家转引 Business Insider 12月21日报道：甲骨文转向 AI 数据中心业务，部分高层目标员工从约14.1万人降至10万人以下，还需减逾4.1万人，甲骨文拒绝置评；单源未证实，只登记不出卡。背景：已签约未来收入6380亿美元，数据中心产能计划从约3GW扩至2028财年末10GW。",
-    "source": "IT之家 / Business Insider",
-    "url": "https://www.ithome.com/1/045/412.htm",
-    "publishedAt": "2026-12-21T15:51:30.374Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Meta 被指为“安娜的档案”做种上传约 82 TiB 盗版书数据（原告指控）",
-    "summary": "起诉 Meta 用盗版书籍训练 Llama 的作者与出版商提交简易判决动议，原告专家估算 Meta 下载约 333 TiB 影子图书馆数据期间经 BitTorrent 做种上传约 82 TiB；82 TiB 为原告指控、非法院认定，Meta 须在 1 月 12 日前回应。",
-    "source": "IT之家 / TorrentFreak",
-    "url": "https://www.ithome.com/1/045/410.htm",
-    "publishedAt": "2026-12-21T15:40:20.400Z",
     "summaryBy": "布鲁斯"
   }
 ]
