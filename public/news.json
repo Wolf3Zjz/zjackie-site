@@ -1,6 +1,24 @@
 [
   {
     "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "汽车关键功能实体操纵件强制国标GB 4094—2026：新申请车型2028年7月1日起、已获批车型2029年1月1日起执行",
+    "summary": "市场监管总局（国家标准委）批准发布强制性国家标准GB 4094—2026《汽车操纵件、指示器及信号装置的标志》，2027年7月1日起正式实施，适用于M、N类汽车。转向灯、危险警告信号灯、喇叭、挡位、刮水器、除霜除雾、后雾灯、车载事故紧急呼叫系统（AECS）、电动汽车驱动系统电源切断等关键功能必须保留实体操纵件、与大屏解绑，能触摸定位；故障和警报须始终位于显示首层。分阶段执行：新申请批准车型除实体操纵件、AEB标志和车道偏离预警标志外的要求自2027年7月1日起，实体操纵件等要求自2028年7月1日起；已获得批准车型相关要求自2029年1月1日起。",
+    "source": "每日经济新闻（市场监管总局12月23日公布）",
+    "url": "https://www.nbd.com.cn/articles/2026-12-23/4685839.html",
+    "publishedAt": "2026-12-24T23:31:33.207Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly90",
+    "title": "海光深算四号DCU-4G：288GB显存对标英伟达B300，算力约为其42%–64%",
+    "summary": "TechRadar12月24日报道海光12月15日在北京发布的深算四号（DCU-4G）：288GB HBM3E显存、7.2TB/s带宽，显存容量与英伟达B300持平；海光自报AI算力约为B300的42%–64%，功耗达3000W，约为B300的2.1倍。芯片目前仅向未公开客户提供工程样片，尚无规模销售、价格与量产时间，性能数字未经独立实测；海光称仿真显示约1.6万颗旗舰芯片可训练10万亿参数模型。",
+    "source": "TechRadar",
+    "url": "https://techradar.com/pro/chinas-supercomputer-champion-looks-to-break-us-ai-hegemony-with-first-288gb-gpu",
+    "publishedAt": "2026-12-24T22:54:02.054Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "华为计算：潞晨科技Colossal-AI基于昇腾打通世界模型训练到评测全链路",
     "summary": "IT之家12月24日消息，据华为计算官方公众号，潞晨科技联合昇腾发布基于Colossal-AI的物理AI高效训练解决方案，支持Cosmos3-Edge、CloudRobo-WM 1.2等世界模型，打通适配、分布式训练、算子优化、精度验证到闭环仿真评测全链路。潞晨同配方对比称，48卡昇腾Atlas 800T A2端到端算效为海外主流算力平台官方框架的1.48倍，按测试时租赁价单样本成本低约65%；成果已开源至Colossal-AI。",
     "source": "IT之家",
@@ -2013,123 +2031,6 @@
     "source": "OpenAI",
     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
     "publishedAt": "2026-12-21T23:33:58.601Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Galaxy Digital 被判付 BitGo 1 亿美元：特拉华法院认定其 2022 年退出 12 亿美元合并属不当毁约",
-    "summary": "特拉华衡平法院法官 Kathaleen St. J. McCormick 裁定，Novogratz 的 Galaxy Digital 2022 年 8 月退出与加密钱包公司 BitGo 的 12 亿美元合并属不当毁约（wrongfully repudiated），须支付 1 亿美元终止费。Bloomberg Law 同题报道口径一致。",
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/novogratz-s-galaxy-must-pay-100-million-for-busted-crypto-deal",
-    "publishedAt": "2026-12-21T23:22:03.328Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "美国国会两院一致通过 AI 芯片出口管制法案，众议院 331-0 送总统签署",
-    "summary": "Export Controls Modernization Act 已获参议院一致通过、众议院331-0通过，现送总统签署。法案整合AI Overwatch Act、Chip Security Act与MATCH Act：最先进AI芯片对中国等关注国家出口将受更严限制，较不先进芯片的许可证审批须提前15天通知国会；出口芯片须具备位置追踪能力，并限制向关注国家出售和维护先进芯片制造设备。法案尚未签署生效。",
-    "source": "The Verge（NBC News、NY Post 等多源交叉核实）",
-    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "publishedAt": "2026-12-21T23:10:42.033Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "SpaceX 星舰首次整箭回收成功，Ship 43 被发射塔接住",
-    "summary": "第 16 次飞行北京时间 12 月 22 日 05:13 升空，Super Heavy 助推器约 6 分半后被发射塔机械臂接住；Ship 43 入轨部署 24 颗 Starlink V3、绕地球 14 圈多后，北京时间 12 月 23 日约 03:46 返回 Starbase 被同一发射塔接住。人类首次同一任务回收轨道级火箭全部主要部件；回收不等于已复飞，SpaceX 未说明两级是否再发射。多家媒体交叉证实。",
-    "source": "IT之家 / Bloomberg Tech / Reuters",
-    "url": "https://www.ithome.com/1/045/426.htm",
-    "publishedAt": "2026-12-21T23:05:06.909Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "美国国会通过 FISA 第702条短期延期至2027年6月17日，已送特朗普签署",
-    "summary": "参议院12月20日凌晨以73-25通过（众议院12月16日333-88），送特朗普签署，尚待签署、不能写成已生效。延期至2027年6月17日，仍未加入FBI检索美国人通讯需令状的要求；生效条件包括国家情报总监在法案成为法律后45天内解密公布2026年3月17日外国情报监视法院意见等，条件满足后追溯至2026年6月11日适用。第702条允许无单独令状收集境外外国人通讯、并连带扫入与之通讯的美国人信息，法定授权此前已于今年6月到期。",
-    "source": "The Verge / AP / Military.com",
-    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-    "publishedAt": "2026-12-21T22:42:42.231Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "AI 攻击工具 Artex 引发全球警告：CrowdStrike 11 月处置 457 起 AI 辅助入侵，FBI 已发警告",
-    "summary": "Bloomberg 与 WSJ 报道，原本用于漏洞检测的开源 AI 工具 Artex 被犯罪组织广泛挪用：该工具 7 月由 ThreatBook 研究员 Puhua Li 发布、10 月已从 GitHub 下架，但副本仍在流传，FBI 已发警告。CrowdStrike 称其 11 月处置 457 起 AI 辅助入侵（7 月仅 5 起，并非全部归因 Artex），并追踪到一个中国背景组织用 Artex 攻击约 60 国 290 多家机构；JPMorgan Chase、Bank of America、Citigroup、Visa、Mastercard 的第三方供应商疑似波及，Allstate 11 月曾因相关事件下线部分客服与销售系统，事件响应公司普遍满负荷。",
-    "source": "Bloomberg Tech / WSJ",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-tools-like-artex-spur-global-warnings-and-tax-cyber-firms",
-    "publishedAt": "2026-12-21T22:24:02.285Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "JPMorgan：AI 芯片融资成 2027 年信用市场关键挑战，高等级市场预计从约 750 亿美元升至近 2000 亿美元",
-    "summary": "Bloomberg 报道 JPMorgan 称 AI 芯片融资将成 2027 年投资级信用市场关键挑战，融资重心从数据中心楼体转向芯片本身；WSJ 引 JPMorgan 美国高等级信用策略负责人 Nathaniel Rosenbaum 称，高等级市场芯片融资预计从今年约 750 亿美元升至明年近 2000 亿美元。芯片寿命短、贬值快，投资者更偏好短久期、可快速摊还的芯片抵押债券。",
-    "source": "Bloomberg Tech / WSJ",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says",
-    "publishedAt": "2026-12-21T21:36:35.664Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "OpenAI 扩大纽约布局：租下 Tribeca 地标建筑 19 万平方英尺，约容纳 700 个工位",
-    "summary": "OpenAI 租下曼哈顿 Tribeca 的 32 Avenue of the Americas（原 AT&T Long Lines Building）190,100 平方英尺办公空间，房东 Rudin 周一宣布；这是其纽约第二处办公室，新空间约可容纳 700 个工位，预计明年起分阶段启用，租期与租金未披露。",
-    "source": "Bloomberg Tech / Commercial Observer",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-expands-in-manhattan-with-new-downtown-office-lease",
-    "publishedAt": "2026-12-21T21:21:08.248Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly9v",
-    "title": "OpenAI 发布 GPT‑6.2 Cyber 及 Daybreak 网络安全关键模型",
-    "summary": "OpenAI 称 GPT‑6.2 Cyber 是其找漏洞、修补关联 bug、红队验证补丁最强的模型，面向 Daybreak Red 精选客户开放（含 Amazon Bedrock）；Daybreak Red 全体另获拒答更少的 GPT‑6.3 Astra，Daybreak Blue 扩大邀请测试 GPT‑6 Astra 与 GPT‑6.1 Sol。官方自报 ExploitBench Plus 任意代码执行成功率 82.7%。",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "publishedAt": "2026-12-21T21:06:14.214Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly9h",
-    "title": "Meta 发布 Muse Network：自己的 Muse 可与信任者的 Muse 直接协作，spaces 可分享共建",
-    "summary": "Meta 12 月 21 日（UTC）发布 Muse Network：用户可把自己的 Muse 与家人、朋友、同事等信任者的 Muse 连接起来，agent 之间走加密通道直接协作，协调日程、传话、跟进提醒；spaces 也可分享共建。用户可控制连接对象与分享范围，默认分享超出授权细节前先向用户确认；入口在 Muse app 侧边菜单 Network 标签，也将进入 WhatsApp，在 Muse 可用地区同步上线。",
-    "source": "Meta 官网",
-    "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-    "publishedAt": "2026-12-21T20:36:11.016Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly9h",
-    "title": "华盛顿邮报调查：特朗普政府已达成 49 笔入股交易，涉 42 家公司与 4 只基金",
-    "summary": "《华盛顿邮报》采访 13 名知情人士并核查联邦公告与公司文件：特朗普政府已达成 49 笔交易，涉及 42 家公司和 4 只基金，覆盖采矿、实验性技术、国防与半导体，股权投资与拟议交易合计逾 170 亿美元，含贷款等激励在内的纳税人总承诺据估算接近 310 亿美元。多笔交易细节未公开，部分受益公司与现任/前任官员、顾问或其家人有关联，引发政府伦理质疑。",
-    "source": "Ars Technica 转《华盛顿邮报》调查",
-    "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-    "publishedAt": "2026-12-21T19:24:09.943Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 默认拦截 LLM 预训练研究",
-    "summary": "Anthropic 12 月 21 日推出 Claude Opus 5.6 与 Sonnet 5.6。新模型带上 12 月 18 日宣布的争议性限制：下一代 Opus 起默认对所有用户拦截 LLM 预训练相关研究（预训练数据、tokenizer、模型架构、优化器、scaling，覆盖所有模型规模），被拦请求在应用内自动回退旧版 Claude；自 11 月 Fable 5.2 起公开模型训练也被调整、刻意放慢其在预训练方法、架构与 kernel 上的进步，目标是不让公开模型在 LLM 研发能力上大幅超过 Opus 5.5，而 Anthropic 内部研究模型不受此限，正是争议焦点。补充核实（Reuters/MacRumors）：编码与专业工作能力增强，API 价格不变（Opus 5.6 $4/$20、Sonnet 5.6 $2/$10 每百万 token），Sonnet 5.6 成免费版默认模型；新增 Claude 3D Builds（Pro/Max/Ultra beta），一段描述即可生成可编辑、可导出 CAD/3D 打印的模型；生物、网络安全、密码学等安全护栏同步加强。",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "publishedAt": "2026-12-21T19:24:09.807Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "黄仁勋发全员备忘录致歉，称 Vera Rubin 代 AI 工厂已全面量产",
-    "summary": "黄仁勋向 Nvidia 全员发节日备忘录，为近几周的动荡致歉，称对自己的 personal failings 深感后悔、会努力赢回员工信任，并表态 I'm all in。备忘录还确认 Vera Rubin 代 AI 工厂已全面量产；公司新增董事会层面监督，强化合规、安全与情报领导层以保护技术；2027 年计划从地面 AI 工厂扩展到太空计算。",
-    "source": "Bloomberg Tech / NYT（多家转引）",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in",
-    "publishedAt": "2026-12-21T19:06:00.268Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Coinbase 身份验证数据经供应商 AU10TIX 泄露，仅得州备案就达 17,382 人",
-    "summary": "Coinbase 身份验证供应商 AU10TIX 系统漏洞被利用，泄露窗口 2026-10-19 至 11-25，涉及姓名、出生日期、政府证件号及证件/自拍验证图链接，仅得州备案达 17,382 人，全球总数未公布。Coinbase 称自有系统与客户资金未受影响，无证据显示 SSN、银行卡/银行账户、用户名密码被访问；已终止与 AU10TIX 合作并切换供应商，12-18 起通知受影响用户。",
-    "source": "The Verge / 得州、加州总检察长备案",
-    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-    "publishedAt": "2026-12-21T17:35:43.557Z",
     "summaryBy": "布鲁斯"
   }
 ]
