@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "微软正为Win11 27H2引入原生NVMe支持，80% IOPS为Server 2025测试数据",
+    "summary": "IT之家12月24日报道（单源，未独立证实）：博主Compusemble发现NVM Express官方视频PPT显示，微软正为Windows 11引入原生NVMe支持，相关功能预计出现在Build 29500及更新版本、属Win11 27H2 Future Platforms Experimental Insider分支，并推进多队列StoreMQ、PCIe链路速率调节与SSD缓存等优化。需注意：最高约80% IOPS提升、CPU周期减少约45%是微软在Windows Server 2025启用原生NVMe后对比Server 2022的特定4K随机读取测试数据，并非Win11实测，Win11实际收益尚待验证。",
+    "source": "IT之家（单源，未独立证实）",
+    "url": "https://www.ithome.com/1/047/041.htm",
+    "publishedAt": "2026-12-24T09:55:23.566908Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "首尔青年AI成长券2027年1月4日起申请，50万名19至29岁青年免费12个月",
+    "summary": "IT之家12月24日据首尔市政府公布报道（单源，未独立证实）：面向首尔居住19至29岁青年的“青年AI成长券”申请提前至2027年1月4日起开放，共50万人，2027年度预算266亿韩元（约合1.33亿元人民币）；入选者获商用AI付费版专属账号，2027年2月至2028年1月共12个月免费使用高性能生成式AI模型，并含分级培训、AI智能体实战与导师指导。申请超50万人时社会照顾青年优先、其余按先后顺序，账号15日内未激活或连续15日未登录等情形将被收回再分配。",
+    "source": "IT之家（单源，未独立证实）",
+    "url": "https://www.ithome.com/1/047/038.htm",
+    "publishedAt": "2026-12-24T09:55:23.566908Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
     "id": "2026-12-24-aHR0cHM6Ly9m",
     "title": "Apollo拟向SpaceX租赁最高513亿美元英伟达硬件",
     "summary": "Yahoo Finance报道（单源，未独立证实）：Apollo Global Management拟向SpaceX租赁最高513亿美元的英伟达硬件。交易规模、结构与最终落地情况尚待SpaceX、Apollo或英伟达官方确认，不做图。",
