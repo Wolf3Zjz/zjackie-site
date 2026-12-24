@@ -151,7 +151,7 @@ function RiverItem({ post }: { post: Post }) {
     ? post.blocks.filter(block => block.type === 'image').slice(0, 3)
     : []
   const skillBadge = post.kind === 'skill'
-    ? post.tags.includes('原创') ? '原创' : `精选 · ${post.skill?.source.replace(/^精选 · /, '') ?? '来源见详情'}`
+    ? post.tags.includes('原创') ? '原创' : '精选'
     : null
   const deepOriginal = post.slug === 'skill-research-os-guide' || post.slug === 'skill-personalagent-setup'
   return (
