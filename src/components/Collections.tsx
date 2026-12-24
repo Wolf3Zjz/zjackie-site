@@ -217,7 +217,7 @@ export function Home() {
       <NewsStrip />
       <Shortcuts />
       <div className="home-grid grid gap-10 lg:grid-cols-[minmax(0,1fr)_236px]">
-        <River items={posts} />
+        <River items={posts.filter(p => p.kind !== 'skill')} />
         <Index />
       </div>
     </>

@@ -1,5 +1,5 @@
 import { useState, type CSSProperties } from 'react'
-import { ArrowLeft, ArrowRight, ArrowUpRight, Copy, List } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Copy, ExternalLink, GitFork, List } from 'lucide-react'
 import { posts, isBrief, type Post, type Block } from '@/content/posts'
 import { sectionPath } from '@/content/sections'
 import { GlassButton } from './liquid-glass'
@@ -111,6 +111,43 @@ function BriefCards({ blocks }: { blocks: Block[] }) {
   )
 }
 
+
+// Skill 专页顶端卡片：GitHub 仓库链接 + 一键跳转 + 复制链接，正文之前先给入口。
+function SkillCard({ post }: { post: Post }) {
+  const skill = post.skill!
+  const [copied, setCopied] = useState(false)
+  async function copyLink() {
+    try {
+      await navigator.clipboard.writeText(skill.url)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 1600)
+    } catch { /* 剪贴板不可用时链接本身可点选复制 */ }
+  }
+  return (
+    <section className="skill-card" aria-label="GitHub 仓库">
+      <div className="skill-card-main">
+        <span className="skill-card-icon" aria-hidden="true"><GitFork size={22} /></span>
+        <div className="skill-card-text">
+          <strong>{skill.repo}</strong>
+          <a className="skill-card-url" href={skill.url} target="_blank" rel="noreferrer">{skill.url}</a>
+          <span className="skill-card-meta">
+            {[skill.version, skill.license, skill.source].filter(Boolean).join(' · ')}
+          </span>
+        </div>
+      </div>
+      <div className="skill-card-actions">
+        <a className="skill-card-go" href={skill.url} target="_blank" rel="noreferrer">
+          去 GitHub 查看 <ExternalLink size={15} />
+        </a>
+        <button className="skill-card-copy" onClick={copyLink} aria-live="polite">
+          {copied ? <Check size={15} /> : <Copy size={15} />}{copied ? '已复制' : '复制链接'}
+        </button>
+      </div>
+      <p className="skill-card-install">安装：{skill.install}</p>
+    </section>
+  )
+}
+
 export function Article({ post }: { post: Post }) {
   const brief = isBrief(post)
   const blocks = post.blocks.filter((block, i) =>
@@ -126,6 +163,7 @@ export function Article({ post }: { post: Post }) {
       <nav className="crumbs" aria-label="面包屑">
         <a href="#/">ZJackie</a> / <a href={sectionPath(post.section)}>{post.section.name}</a>
       </nav>
+      {post.skill && <SkillCard post={post} />}
       {!brief && post.cover && <img className="article-cover" src={import.meta.env.BASE_URL + post.cover} alt=""
         style={COVER_EDGES[post.cover] ? { '--cover-left': COVER_EDGES[post.cover][0], '--cover-right': COVER_EDGES[post.cover][1] } as CSSProperties : undefined} />}
       <h1>{post.title}</h1>

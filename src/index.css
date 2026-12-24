@@ -884,3 +884,45 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 .news-load-more button { font: inherit; font-size: 13px; font-weight: 600; color: inherit; opacity: .85; background: none; border: 1px solid color-mix(in srgb, currentColor 30%, transparent); border-radius: 999px; padding: 6px 16px; cursor: pointer; }
 .news-rail-list li, .news-board .news-item { content-visibility: auto; contain-intrinsic-size: auto 120px; }
 .news-rail-list li.news-load-more { content-visibility: visible; }
+
+/* Skill 专页顶端 GitHub 卡片：衫蓝克制风，链接与一键跳转在正文之前 */
+.skill-card {
+  margin: 14px 0 20px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--surface), var(--river-surface));
+}
+.skill-card-main { display: flex; gap: 14px; align-items: flex-start; min-width: 0; }
+.skill-card-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; flex-shrink: 0;
+  border-radius: 12px; color: var(--paper); background: var(--link);
+}
+.skill-card-text { display: grid; gap: 2px; min-width: 0; }
+.skill-card-text strong { font-size: 17px; color: var(--ink); overflow-wrap: anywhere; }
+.skill-card-url {
+  min-height: 0; min-width: 0; font-size: 13.5px; color: var(--link);
+  overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 3px;
+}
+.skill-card-meta { font-size: 13px; color: var(--muted); }
+.skill-card-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.skill-card-go {
+  padding: 0 18px; border-radius: 999px; font-weight: 600; font-size: 15px;
+  color: var(--paper); background: var(--link);
+  transition: background-color .16s, transform .16s;
+}
+.skill-card-go:hover { background: color-mix(in srgb, var(--link) 86%, black); }
+.skill-card-copy {
+  padding: 0 16px; border-radius: 999px; font-size: 14px; color: var(--link);
+  border: 1px solid var(--line); background: var(--paper);
+}
+.skill-card-copy:hover { border-color: var(--blue); background: var(--surface); }
+.skill-card-install { margin-top: 12px; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+@media (width < 48rem) {
+  .skill-card { padding: 14px; }
+  .skill-card-actions > * { flex: 1; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skill-card-go { transition: none; }
+}

@@ -1,4 +1,5 @@
 import { sections, type Section } from './sections'
+import { skillEntries } from './skills'
 
 export type Block =
   | { type: 'h2' | 'h3' | 'p' | 'quote', text: string }
@@ -9,7 +10,7 @@ export type Block =
   | { type: 'image', src: string, alt: string, caption?: string }
   | { type: 'divider' | 'signature', src: string, alt: string }
 
-type Entry = {
+export type Entry = {
   slug: string
   section: Section['id']
   date: string
@@ -19,7 +20,9 @@ type Entry = {
   minutes: number
   detail?: string
   // 条目形态：缺省跟随板块（观察=快讯三图）；长文单封面标 'article'，走文章样式
-  kind?: 'article' | 'brief'
+  kind?: 'article' | 'brief' | 'skill'
+  // Skill 专页：页面顶端 GitHub 卡片数据（一 Skill 一页面，工具箱板块）
+  skill?: { repo: string, url: string, version?: string, license: string, source: string, install: string }
   cover?: string
   sample?: boolean
   blocks: Block[]
@@ -27,6 +30,7 @@ type Entry = {
 
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
+  ...skillEntries,
 {
   "slug": "altman-agency",
   "section": "notes",
