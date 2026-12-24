@@ -32,6 +32,56 @@ export type Entry = {
 const entries: Entry[] = [
   ...skillEntries,
 {
+  "slug": "hy41-flash-open",
+  "section": "notes",
+  "date": "2026-12-24",
+  "title": "腾讯 Hy4.1 flash 开源了：更快更强，价格不变",
+  "summary": "腾讯混元 12月24日 12:31 正式发布并开源 Hy4.1 flash：220B 总参、12B 激活、1M 上下文，官方称提速 25%、Token 消耗减 30% 以上，权重已上 Hugging Face、魔塔、AtomGit，API 价格不变。",
+  "tags": [
+    "AI 快讯",
+    "腾讯混元",
+    "Hy4",
+    "开源大模型",
+    "大模型",
+    "人工智能"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/hy41-flash-open/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "12月24日 12:31，腾讯混元正式发布并开源 Hy4.1 flash。220B 总参数、12B 激活、1M 上下文，文本+图像输入。官方称比 Hy4 flash 提速 25%、Token 消耗减少 30% 以上，电脑操作 OSWorld 2.1 成功率 74.9%（涨 6.8 个百分点），PPT、文档、表格更拿手，前端编程超过旗舰 Hy4（官方口径）。"
+    },
+    {
+      "type": "p",
+      "text": "权重已上架 Hugging Face（tencent/Hy4.1-flash）、魔塔、AtomGit，含 INT4 量化版。API 价格不变：输入 0.5 元、输出 2 元/百万 Token。WorkBuddy 限免到 2027 年 1 月 31 日，元宝、ima、QQ 等已接入。"
+    },
+    {
+      "type": "p",
+      "text": "来源：腾讯混元官方公告（腾讯新闻 2026-12-24 12:31）https://news.qq.com/rain/a/20261224A09H9500 ；权重：https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "type": "image",
+      "src": "images/hy41-flash-open/card1.svg",
+      "alt": "腾讯 Hy4.1 flash 开源了 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/hy41-flash-open/card2.svg",
+      "alt": "腾讯 Hy4.1 flash 开源了 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/hy41-flash-open/card3.svg",
+      "alt": "腾讯 Hy4.1 flash 开源了 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "altman-agency",
   "section": "notes",
   "date": "2026-12-24",
