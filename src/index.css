@@ -948,3 +948,9 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 @media (prefers-reduced-motion: reduce) {
   .skill-card-go { transition: none; }
 }
+.skill-origin-badge.is-original { color: var(--paper); background: var(--link); }
+.entry-original-deep { background: var(--link); color: var(--paper); --feedback: var(--link); }
+.entry-original-deep h3, .entry-original-deep p, .entry-original-deep .tool-type { color: var(--paper); }
+.entry-original-deep p, .entry-original-deep .tool-type { opacity: .88; }
+.entry-original-deep .badge { color: var(--link); background: var(--paper); }
+.entry-original-deep .skill-origin-badge.is-original { color: var(--paper); background: color-mix(in srgb, var(--link) 55%, black); }

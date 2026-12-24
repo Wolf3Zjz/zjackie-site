@@ -150,10 +150,14 @@ function RiverItem({ post }: { post: Post }) {
   const stack = brief
     ? post.blocks.filter(block => block.type === 'image').slice(0, 3)
     : []
+  const skillBadge = post.kind === 'skill'
+    ? post.tags.includes('原创') ? '原创' : `精选 · ${post.skill?.source.replace(/^精选 · /, '') ?? '来源见详情'}`
+    : null
+  const deepOriginal = post.slug === 'skill-research-os-guide' || post.slug === 'skill-personalagent-setup'
   return (
     <article className="river-item" data-format={format}>
       <time dateTime={date}>{date.slice(5).replace('-', '.')}</time>
-      <div className="entry">
+      <div className={`entry${deepOriginal ? ' entry-original-deep' : ''}`}>
         {brief ? (
           <div className="brief-row">
             <div className="brief-text">
@@ -176,6 +180,7 @@ function RiverItem({ post }: { post: Post }) {
             {post.cover && <EntryCover href={href} cover={post.cover} />}
             <a className="entry-link" href={href}>
               <span className="badge">{section.name}</span>
+              {skillBadge && <span className={`badge skill-origin-badge${post.tags.includes('原创') ? ' is-original' : ''}`}>{skillBadge}</span>}
               <h3>{title}</h3>
               {tool && <ArrowUpRight size={16} />}
             </a>
