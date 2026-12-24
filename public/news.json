@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-24-aHR0cHM6Ly9u",
+    "title": "内蒙古数据中心签约容量约34GW，已交付约4GW（单源未证实）",
+    "summary": "SemiAnalysis调研称，截至2026年11月内蒙古数据中心签约容量约34GW（乌兰察布约25GW、和林格尔超9GW），其中已交付约4GW、在建约4GW、约7GW已公布时间表、约19GW仍在土地/用能等前期阶段；签约不等于建成，数字为该机构单源估算，未经独立证实。",
+    "source": "SemiAnalysis（腾讯新闻转述，单源）",
+    "url": "https://news.qq.com/rain/a/20261220A0A0E600",
+    "publishedAt": "2026-12-24T00:52:51.167Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
     "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%",
     "summary": "Cloudflare 12月22日报告称，AI驱动的网络攻击过去一个月大幅增加，12月1日以来其REACT安全事件响应团队求助量激增3000%；攻击者借智能体攻击框架盯上企业开发、测试等非生产环境，并利用泄露凭据与业务逻辑漏洞入侵。",
@@ -3615,42 +3624,6 @@
     "source": "Bloomberg Tech",
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/japan-s-cygames-hunts-for-next-breakout-hit-video",
     "publishedAt": "2026-12-21T01:06:33.929Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "央视曝光劣质智能马桶安全隐患：长期待机后短路漏电，引发火灾事故",
-    "summary": "IT之家引央视新闻（单源未证实）：劣质电线/元件致长期使用后短路漏电，列浙江乐清、贵州贵阳两起火灾，提醒选合规认证产品、电气火灾先断电勿用水灭火。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/864.htm",
-    "publishedAt": "2026-12-21T00:50:33.857Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "可用爬虫人直接开打、适配带鱼屏：经典《真人快打》粉丝重制版上线，四平台免费可玩",
-    "summary": "IT之家报道（单源未证实）：Vista Larga Games 在 GitHub 发布《Mortal Kombat Platinum》首个公开预览版，Windows/Linux/Mac/Android，爬虫人可直接选，7 场景重制，Windows 支持 21:9/32:9 超宽屏。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/866.htm",
-    "publishedAt": "2026-12-21T00:50:33.661Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "马斯克解释 Grok Bot 如何利用用户数据：重在收集失败案例",
-    "summary": "IT之家报道（单源未证实）：马斯克 12-20 在 X 称团队最需要 Grok Bot 犯错/未完成任务案例以修复，不需要再收集大量简单正确案例；背景是额度与数据隐私争议，用户可在隐私设置关闭 X Chat 互动数据用于训练。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/865.htm",
-    "publishedAt": "2026-12-21T00:50:33.510Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "逼近水的冰点：我国刷新超导温度纪录",
-    "summary": "IT之家引央视新闻（单源未证实）：吉林大学刘广韬、黄晓丽两团队成果同期登《自然》，超高压下镧-钪-氢材料独立观测到 270K 及以上超导转变，纪录由约 -23℃ 提至约 -3℃；部分样品升温至 +14℃ 仍零电阻，条件约 200 万个标准大气压。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/044/867.htm",
-    "publishedAt": "2026-12-21T00:50:33.385Z",
     "summaryBy": "布鲁斯"
   }
 ]
