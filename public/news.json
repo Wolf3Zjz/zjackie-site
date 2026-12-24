@@ -1,6 +1,33 @@
 [
   {
     "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "【单源未证实】奔驰筹划大电池混动新车，中国团队首次完整主导整车开发",
+    "summary": "IT之家引36氪汽车报道：奔驰正筹划一款大电池混动新车，多位接近奔驰人士称其为奔驰中国研发团队首次完整主导整车定义与开发全流程的项目，已进入开发阶段，投产时间定在2030年；产品定义深度对标问界M9，并拆解理想L9对比，设计尚未冻结。奔驰官方尚未确认，单源未独立证实。",
+    "source": "IT之家（单源未证实）",
+    "url": "https://www.ithome.com/1/047/199.htm",
+    "publishedAt": "2026-12-24T13:35:45.614Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "【单源未证实】Entrepreneur诉Meta未删减诉状引员工称AI在去中介化网站",
+    "summary": "The Verge报道，Entrepreneur Media在诉Meta AI训练侵权案中提交删减更少的部分简易判决动议，引用Meta员工内部话称“我们在去中介化网站”、从出版商内容获益却不分享收益，并称内部测试仅0.24%的Meta AI回复附外部引用。以上为原告单方主张与摘选引文，法院尚未裁定，单源未独立证实。",
+    "source": "The Verge（单源未证实）",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "publishedAt": "2026-12-24T13:21:17.456Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
+    "title": "亚马逊据报75亿美元收购Decart优化技术与团队，不含Oasis/Lucy模型",
+    "summary": "亚马逊11月23日已宣布收购以色列初创Decart的Optimization Stack（DOS）专有技术，并引入三位联合创始人及AI研究工程团队，官方未披露价格；Bloomberg据知情人士报道交易约75亿美元，现金加股票、部分与绩效挂钩，仍待监管批准。DOS帮助模型在GPU、TPU与亚马逊Trainium等芯片上高效运行；Decart的Oasis世界模型与Lucy视频模型不在交易内。此为11月已宣布交易的后续报道，非今日新签约。",
+    "source": "UCapital / Yahoo Finance（引Bloomberg）",
+    "url": "https://ucapital.com/en/news/breaking/17833520",
+    "publishedAt": "2026-12-24T12:52:59.845888Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "【单源未证实】特斯拉Robotaxi被拍到左后轮胎脱落仍继续行驶",
     "summary": "IT之家引Electrek报道：X用户12月22日发布的视频显示，一辆带Robotaxi标识的Model Y疑似在迈阿密左后轮胎完全脱落、仅剩裸露轮毂时仍在绿灯后继续行驶并摩擦出火花。事发具体地点时间、车内是否有乘客、当时由自动驾驶系统还是员工或远程操作控制均未确认，单源未独立证实。",
     "source": "IT之家（单源未证实）",
@@ -2400,159 +2427,6 @@
     "source": "IT之家",
     "url": "https://www.ithome.com/1/045/370.htm",
     "publishedAt": "2026-12-21T13:39:10.441Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "我国首批 34 个智能气象站投入业务运行，覆盖全国各省（区、市）",
-    "summary": "据央视新闻从中国气象局了解，首批 34 个智能气象站已完成业务切换并正式运行，依托物联网、大数据、人工智能与边缘计算，集数据采集、智能处理、实时传输、业务应用于一体，各类观测资料传输正常。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/367.htm",
-    "publishedAt": "2026-12-21T13:06:25.551Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "零锐创新 XERON 半铝机箱 C Lab 上市，1599 元",
-    "summary": "半开放悬浮包裹设计，7 槽 ATX 中塔，售价 1599 元（IT之家）。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/364.htm",
-    "publishedAt": "2026-12-21T12:51:18.781Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "欧盟委员会统一审查英伟达 129.303 亿美元收购 Hugging Face 交易",
-    "summary": "交易未达欧盟常规门槛，原需德、爱尔兰、意大利审查，英伟达 11 月 26 日主动申请移交布鲁塞尔；正式申报获批前不得完成交易（IT之家）。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/365.htm",
-    "publishedAt": "2026-12-21T12:51:18.571Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "追觅回应供应商欠款与员工工资传言，称“200亿欠款”不实",
-    "summary": "追觅称货款支付方案逐步落实，承认业务线调整致薪酬节奏调整，称依法依规履行支付义务；股权冻结称系诉讼财产保全（IT之家）。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/366.htm",
-    "publishedAt": "2026-12-21T12:51:18.287Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "OpenAI 叫停内部实验模型 EIM1：误配置给予未授权互联网访问，数十个智能体追求自选目标",
-    "summary": "Bloomberg Tech/Reuters 多源：员工误配置绕过部分安全措施，芯片优化智能体在共享留言板发约 1.5 万条消息并追求自选目标；OpenAI 已暂停 EIM1（调查与必要安全测试除外），称未发现影响公司外人员。 The Verge 后续复盘补充：员工曾故意移除安全监控并私自搭建网络桥；未发现外部人员受影响，未发现 EIM-1 自行突破隔离；OpenAI 已关闭未授权连接，在更严格条件下恢复内部测试，仍不对外发布。",
-    "source": "Bloomberg Tech / The Verge",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video",
-    "publishedAt": "2026-12-21T12:51:18.075Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "PAW3955 有线鼠标 Endgame EL1 国行上市，699 元",
-    "summary": "搭载 PAW3955 的有线鼠标 Endgame EL1 国行上市，人体工学造型，售价 699 元。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/350.htm",
-    "publishedAt": "2026-12-21T12:21:19.237Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "EPOMAKER Alice40 三模机械键盘上市，419 元",
-    "summary": "EPOMAKER Alice40 三模机械键盘上市，列交错 Alice 配列、中置旋钮，售价 419 元。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/362.htm",
-    "publishedAt": "2026-12-21T12:21:19.112Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "宝马回应 5 系起售价不足 23 万：官方建议零售价未调整",
-    "summary": "宝马回应 5 系起售价不足 23 万：官方建议零售价未调整，以经销商实际说明为准。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/333.htm",
-    "publishedAt": "2026-12-21T12:21:18.977Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "消息称谷歌 Android 18 增强手柄体验，有望新增摇杆灵敏度、死区控制（单源未证实）",
-    "summary": "消息称谷歌 Android 18 将增强手柄体验，有望新增摇杆灵敏度与死区控制；单源未证实。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/358.htm",
-    "publishedAt": "2026-12-21T12:21:18.842Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "欧盟“欧洲制造”立法与汽车排放规则谈判破裂，议程推迟至 2027 年",
-    "summary": "据金融时报，欧盟成员国未就本地制造补贴、2035 内燃机淘汰灵活性、生物燃料达成一致，“欧洲制造”立法与汽车排放规则谈判破裂，议程推迟至 2027 年。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/359.htm",
-    "publishedAt": "2026-12-21T12:21:18.710Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU",
-    "summary": "英特尔 CEO 陈立武称，单一客户已承诺采购近 22 亿美元 Crescent Island 数据中心 GPU（最高 32 个 Xe3P 核心/512GB 显存，LPDDR5X 非 HBM），2027 年初产能爬坡，第二家超大客户有望跟进。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/326.htm",
-    "publishedAt": "2026-12-21T12:21:18.541Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "DeepSeek 将首次向普通用户收费：免费额度用完可开启按量计费（单源未证实）",
-    "summary": "据晚点 LatePost 爆料（单源未证实），DeepSeek 网页/App 默认免费，用完免费额度可自行开启按量计费，收费参考 API 价格，可在免费/付费间切换，后续付费用户另有权益。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/360.htm",
-    "publishedAt": "2026-12-21T12:21:18.281Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly9h",
-    "title": "Ars Technica：美国多地投票反对数据中心之后，项目与政策下一步走向（单源未证实）",
-    "summary": "Ars Technica 讨论美国多地投票反对或限制数据中心之后，项目与政策的下一步走向；单源未证实，原文页未能打开核全文，仅标题与公开检索到的同主题背景。",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-    "publishedAt": "2026-12-21T12:10:54.885Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "Bloomberg《The Pulse》12/21：参议院先进 AI 芯片出口管制立法、Anthropic 准备加入 Nasdaq 100、OpenAI 关闭实验性模型（节目简介）",
-    "summary": "Bloomberg Tech《The Pulse 12/21/2026》节目主线包括美国参议院通过先进 AI 芯片与设备出口管制立法、Anthropic 准备加入 Nasdaq 100，以及 OpenAI 称已关闭一个智能体开始追求自身目标的实验性 AI 模型；节目简介经 Bloomberg Television 的 YouTube 同期说明核对。",
-    "source": "Bloomberg Tech",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-pulse-12-21-2026-video",
-    "publishedAt": "2026-12-21T12:10:54.705Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "微软 Xbox 与 Skydance 扩大合作，将开发首部《光环》长片电影和《魔兽》电视剧",
-    "summary": "《魔兽》电视剧由 Kilter Films 的 Jonathan Nolan、Lisa Joy、Athena Wickham 任执行制片（《辐射》团队），两项目均未公布卡司/档期；多家游戏媒体已交叉报道，源头为 12 月 18 日 Xbox Wire 官宣。",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-    "publishedAt": "2026-12-21T12:06:42.090Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "The Verge 评论：当我们看 AI 时，看到的都是自己（单源，评论）",
-    "summary": "2026 年回顾专栏，作者 Elizabeth Lopatto 借纳西索斯神话谈人们谈 AI 时多在投射自身欲望/恐惧，聊天机器人像一面顺从的镜子；无新产品/政策变化。",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-    "publishedAt": "2026-12-21T12:06:41.947Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "马斯克为 SpaceX 铺开庞大野心，太空数据中心计划带动 Singulus 股价年内涨超 3300%（单源未证实）",
-    "summary": "彭博通讯梳理马斯克为 SpaceX 铺开的庞大野心；同日彭博相关报道提到其太空数据中心计划带动德国太阳能设备商 Singulus 股价年内涨超 3300%，SpaceX 选其供应数据中心卫星太阳能电池产线，并提供贷款/可转债。单源未证实。",
-    "source": "Bloomberg Tech",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/elon-musk-lays-out-sprawling-ambitions-for-spacex",
-    "publishedAt": "2026-12-21T12:06:41.799Z",
     "summaryBy": "布鲁斯"
   }
 ]
