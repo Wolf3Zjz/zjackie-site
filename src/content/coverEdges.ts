@@ -24,4 +24,6 @@ export const COVER_EDGES: Record<string, [string, string]> = {
   'images/openai-eim1/card1.svg': ['rgb(89 117 143)', 'rgb(100 142 177)'],
   'images/anthropic-claude-constitution/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
   'images/alibaba-token-island/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
+  'images/altman-agency/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
+  'images/kimi-quota/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
 }
