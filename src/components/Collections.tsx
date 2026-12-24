@@ -153,7 +153,7 @@ function RiverItem({ post }: { post: Post }) {
   const skillBadge = post.kind === 'skill'
     ? post.tags.includes('原创') ? '原创' : '精选'
     : null
-  const deepOriginal = post.slug === 'skill-research-os-guide' || post.slug === 'skill-personalagent-setup'
+  const deepOriginal = post.kind === 'skill' && post.tags.includes('原创')
   return (
     <article className="river-item" data-format={format}>
       <time dateTime={date}>{date.slice(5).replace('-', '.')}</time>
