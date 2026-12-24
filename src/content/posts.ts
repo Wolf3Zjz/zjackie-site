@@ -32,6 +32,56 @@ export type Entry = {
 const entries: Entry[] = [
   ...skillEntries,
 {
+  "slug": "openai-sound",
+  "section": "notes",
+  "date": "2026-12-24",
+  "title": "ChatGPT 会做音效了，打字就能配音",
+  "summary": "OpenAI 给 ChatGPT 和 Codex 加了专用声音模型：打字描述就能生成高保真立体声音效、环境声、器乐配乐和语音，可多层叠加，付费套餐已开放，单段最长约 3 分钟。",
+  "tags": [
+    "AI 快讯",
+    "ChatGPT",
+    "OpenAI",
+    "音效生成",
+    "AI工具",
+    "视频制作"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/openai-sound/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "OpenAI 给 ChatGPT 和 Codex 加了专用声音模型：打字描述，就能生成高保真立体声音效、环境声、器乐配乐和语音，还能多层叠加。所有付费套餐已开放，网页版与桌面端可用，单段最长约 3 分钟。"
+    },
+    {
+      "type": "p",
+      "text": "怎么用：ChatGPT 开 Work + 较高推理，直接描述要什么声音；Codex 里在项目中开口要音效。Instant 模式不可用，消耗套餐额度。限制：不能唱歌、不能克隆声音、不能传参考音频，暂无 API。"
+    },
+    {
+      "type": "p",
+      "text": "来源：OpenAI 官方 @OpenAIDevs / OpenAI 开发者社区公告 https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015"
+    },
+    {
+      "type": "image",
+      "src": "images/openai-sound/card1.svg",
+      "alt": "ChatGPT 会做音效了 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/openai-sound/card2.svg",
+      "alt": "ChatGPT 会做音效了 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/openai-sound/card3.svg",
+      "alt": "ChatGPT 会做音效了 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "hy41-flash-open",
   "section": "notes",
   "date": "2026-12-24",

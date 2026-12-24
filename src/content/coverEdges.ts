@@ -27,4 +27,5 @@ export const COVER_EDGES: Record<string, [string, string]> = {
   'images/altman-agency/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
   'images/kimi-quota/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
   'images/hy41-flash-open/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
+  'images/openai-sound/card1.svg': ['rgb(89 117 143)', 'rgb(100 142 177)'],
 }
