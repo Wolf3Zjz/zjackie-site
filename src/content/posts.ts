@@ -32,6 +32,60 @@ export type Entry = {
 const entries: Entry[] = [
   ...skillEntries,
 {
+  "slug": "ling33-flash",
+  "section": "notes",
+  "date": "2026-12-25",
+  "title": "蚂蚁开源Ling-3.3-flash，560B多模态MIT直接下",
+  "summary": "蚂蚁 inclusionAI 开源 Ling-3.3-flash：总参 560B、每 token 激活 25B，原生吃文本/图片/视频，上下文 1M，MIT 协议。官方自报智能指数 41 分待独立复测，FP8 权重约 567GB、需 8 张 141GB 级显卡，暂无托管 API。",
+  "tags": [
+    "AI 快讯",
+    "蚂蚁集团",
+    "开源大模型",
+    "Ling",
+    "多模态",
+    "大模型"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/ling33-flash/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "蚂蚁 inclusionAI 把 Ling-3.3-flash 开源了：总参 560B、每 token 激活 25B，原生吃文本/图片/视频，上下文 1M，MIT 协议随便商用。"
+    },
+    {
+      "type": "p",
+      "text": "官方自报智能指数 41 分，比上一代涨 11 分，幻觉率也降了一截——分数待独立复测，先别当实锤。"
+    },
+    {
+      "type": "p",
+      "text": "我的判断：开源诚意拉满，但 FP8 权重约 567GB、官方配方要 8 张 141GB 级显卡，还没托管 API。普通人先看热闹，等 API 或蒸馏小版再上手。权重在 Hugging Face / ModelScope 搜 inclusionAI/Ling-3.3-flash。"
+    },
+    {
+      "type": "p",
+      "text": "来源：蚂蚁 inclusionAI 官方模型卡 https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
+      "type": "image",
+      "src": "images/ling33-flash/card1.svg",
+      "alt": "蚂蚁 Ling-3.3-flash 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/ling33-flash/card2.svg",
+      "alt": "蚂蚁 Ling-3.3-flash 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/ling33-flash/card3.svg",
+      "alt": "蚂蚁 Ling-3.3-flash 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "minicpm-o55",
   "section": "notes",
   "date": "2026-12-24",
