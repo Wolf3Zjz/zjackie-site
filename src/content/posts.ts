@@ -32,6 +32,65 @@ export type Entry = {
 const entries: Entry[] = [
   ...skillEntries,
 {
+  "slug": "ai-christmas-gifts",
+  "section": "notes",
+  "date": "2026-12-26",
+  "title": "AI公司圣诞发额度，8家盘点有的已过期",
+  "summary": "今年圣诞各大 AI 公司都在发额度，逐家核了一遍：Claude 手动重置已过期、Codex 连送两次重置、千问半价是 9 月教育优惠不是圣诞新增。WorkBuddy 国际版零积分 12 月 26 日最后一天。",
+  "tags": [
+    "AI 快讯",
+    "Claude",
+    "ChatGPT",
+    "Grok",
+    "Kimi",
+    "额度重置",
+    "圣诞福利"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/ai-christmas-gifts/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "今年圣诞各大 AI 公司都在发额度，我逐家核了一遍，有几条照抄会踩坑："
+    },
+    {
+      "type": "p",
+      "text": "Claude 付费用量只算一半到 1 月 3 日，但手动重置 12 月 25 日下午已经过期，没领就没了。Grok Bot 周限额翻倍到 1 月 4 日，个人版自动生效。OpenAI 的 Skydive 每周免 1 小时，Codex 圣诞连送两次重置，第二波 12 月 27 日早 8 点前到，原图说「暂无重置」已经过时。Google 反重力 12 月 25 日凌晨重置了 Gemini 额度，云端 Agent 免费开放，界面也加了简体中文。"
+    },
+    {
+      "type": "p",
+      "text": "国内这边：MiniMax 订阅用户重置一次再送一张可留存重置卡；Kimi 全体订阅回退 25% 月额度，老套餐取消周限；WorkBuddy 国际版 K3.2 Flash 零积分，今天 12 月 26 日最后一天，国内版不参加。千问师生认证 9.9/25 元连 6 个月、活动至 12 月 31 日，是 9 月的教育优惠，不是圣诞新增，别被盘点图带偏。"
+    },
+    {
+      "type": "p",
+      "text": "彩蛋三个：Devin 连 ChatGPT 送 200 美元云额度，1 月 3 日前兑换；Replit 公司邮箱新号送 2 个月 Pro，到 12 月 31 日；ElevenLabs Starter 首月 1 美元，之后 6 美元/月。"
+    },
+    {
+      "type": "p",
+      "text": "先薅快到期的，重置类以自己账号用量页为准。"
+    },
+    {
+      "type": "image",
+      "src": "images/ai-christmas-gifts/card1.svg",
+      "alt": "AI 圣诞额度盘点快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/ai-christmas-gifts/card2.svg",
+      "alt": "AI 圣诞额度盘点快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/ai-christmas-gifts/card3.svg",
+      "alt": "AI 圣诞额度盘点快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "ling33-flash",
   "section": "notes",
   "date": "2026-12-25",
