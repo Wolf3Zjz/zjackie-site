@@ -1,6 +1,24 @@
 [
   {
     "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "日本经产省FY2027预算约440亿美元，AI、半导体与机器人约2万亿日元",
+    "summary": "Bloomberg12月25日报道，日本经济产业省在2027财年（2027年4月起）预算中获约7.06万亿日元（约440亿美元）创纪录拨款，其中约5.76万亿日元用于增长投资框架，AI、半导体与机器人约占2万亿日元，另含关键矿产、防务双用等支出。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
+    "publishedAt": "2026-12-25T03:52:19.491626Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-22-aHR0cHM6Ly93",
+    "title": "中日同批回应美国芯片管制立法",
+    "summary": "中国商务部批评美国芯片管制立法滥用长臂管辖、称将坚决反制；日本称可能损害他国主权。立法包含 AI Overwatch Act、Chip Security Act、MATCH Act，已送交特朗普签署，尚未生效。 中国半导体行业协会12月22日发声明称全力支持政府采取一切必要措施维护产业合法权益，呼吁在极端法案严重损害中国企业权益时采取必要有力反制、对推动单边限制的境外机构企业精准制裁，并重新审定美国半导体产品进口关税；声明后被撤下。 12月25日更新：Bloomberg报道，中方称美国芯片限制将适得其反、反而刺激中国技术突破（https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs）。",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
+    "publishedAt": "2026-12-25T03:52:19.491626Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
     "title": "国家计算机病毒应急处理中心捕获利用.NET Framework远程代码漏洞传播的蠕虫，扫描暴露Windows服务器投送僵尸网络与勒索病毒",
     "summary": "IT之家12月25日援引国家计算机病毒应急处理中心预警，该中心捕获利用微软.NET Framework远程代码执行漏洞CVE-2026-142748（NemesIIS，12月8日披露）传播的蠕虫；其扫描互联网公开暴露且存在漏洞的Windows/IIS服务器并夺取控制权，下载僵尸网络、窃密木马或勒索病毒，并以计划任务驻留、持续扫描80/443端口扩散。中心提醒排查隔离、修复漏洞并常态化补丁更新。",
     "source": "IT之家（国家计算机病毒应急处理中心）",
@@ -1791,15 +1809,6 @@
     "summaryBy": "布鲁斯"
   },
   {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "中日同批回应美国芯片管制立法",
-    "summary": "中国商务部批评美国芯片管制立法滥用长臂管辖、称将坚决反制；日本称可能损害他国主权。立法包含 AI Overwatch Act、Chip Security Act、MATCH Act，已送交特朗普签署，尚未生效。 中国半导体行业协会12月22日发声明称全力支持政府采取一切必要措施维护产业合法权益，呼吁在极端法案严重损害中国企业权益时采取必要有力反制、对推动单边限制的境外机构企业精准制裁，并重新审定美国半导体产品进口关税；声明后被撤下。",
-    "source": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
-    "publishedAt": "2026-12-22T07:22:35.426Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
     "id": "2026-12-22-aHR0cHM6Ly9m",
     "title": "Fly.io 新增 Agent Plan：agent 经批准买额度、无需绑卡",
     "summary": "Fly.io 新增 Agent Plan：agent 可发起购买 5–100 美元信用额度、用户在 Link 批准，无需先绑卡且无月账单；上限 3 台 Machines、3 个 Sprites、卷 5GB，专用 IPv4 与静态出口 IP 仍须绑卡。",
@@ -1968,24 +1977,6 @@
     "source": "IT之家",
     "url": "https://www.ithome.com/1/045/544.htm",
     "publishedAt": "2026-12-22T03:57:28.654Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "Ibiden 称美国芯片需求挤占产能、无余量供中国客户（单源未证实）",
-    "summary": "据 Bloomberg Tech 12 月 22 日报道，日本 Ibiden CEO Koji Kawashima 在 Bloomberg TV 表示，美国客户对其高性能 IC 封装基板需求激增，产能已被美国客户需求占满、接近售罄至 2035 年，已无剩余产能供中国客户。目前只有 Bloomberg 一家报道，单源未证实；此为 CEO 表态，不等于已断供。",
-    "source": "Bloomberg Tech",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
-    "publishedAt": "2026-12-22T03:46:49.005Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "国家能源局：截至11月底我国电动汽车充电基础设施达2606.6万个，同比增长34.9%",
-    "summary": "国家能源局发布：截至11月底，我国电动汽车充电基础设施（枪）总数达2606.6万个，同比增长34.9%；其中公共充电设施534.1万个、私人充电设施2072.5万个。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/537.htm",
-    "publishedAt": "2026-12-22T03:41:19.647Z",
     "summaryBy": "布鲁斯"
   }
 ]
