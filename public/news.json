@@ -1,6 +1,33 @@
 [
   {
     "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "Lucid首批量产Gravity无人出租车发往加州，Uber计划2027年一季度湾区开放",
+    "summary": "EVXL12月24日报道，Lucid已将首批量产Gravity robotaxi从亚利桑那发往加州，供Uber与Nuro的无人出租车服务使用；车辆与消费版Gravity同线生产，再转至Coolidge工厂加装自动驾驶计算、传感器与车顶光环。Uber计划2027年一季度在旧金山湾区向公众开放、首批乘车免费，但仍需加州DMV无人驾驶部署许可，收费运营还需CPUC批准，首批数量未披露。",
+    "source": "EVXL（TechCrunch报道）",
+    "url": "https://evxl.co/2026/12/24/lucid-ships-first-production-gravity-robotaxis-california-uber",
+    "publishedAt": "2026-12-25T00:53:14.269519Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "英伟达2026年向AI公司投入至少700亿美元，参与148轮融资",
+    "summary": "Dealroom12月24日年终盘点称，据其数据及CNBC引用，英伟达2026年向AI与数据中心公司投入至少700亿美元、参与148轮融资，高于2025年的97轮；公司文件显示截至10月25日的九个月股权购买为581亿美元。资金多投向同时是其大客户的前沿实验室与云服务商，引发资本回流为硬件订单的循环需求质疑。此为年终统计、非新交易。",
+    "source": "Dealroom（CNBC数据）",
+    "url": "https://dealroom.co/news/184649-nvidia-poured-70b-into-ai-across-148-rounds-in-2026",
+    "publishedAt": "2026-12-25T00:53:13.269519Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "美国AI数据中心拟建130个燃气发电项目，合计191吉瓦",
+    "summary": "TechRadar报道环境完整性项目（EIP）统计：截至11月16日，美国数据中心开发商拟建至少130个专用燃气发电项目，较4月增加76%，合计容量191吉瓦。EIP按许可文件测算，若全部建成并满负荷运行，年温室气体排放最高约8.64亿美吨、超过加拿大或德国2024年排放；该数字是全部建成满负荷的上限假设，项目多为拟建而非已投运。",
+    "source": "TechRadar（EIP报告）",
+    "url": "https://techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada",
+    "publishedAt": "2026-12-25T00:53:12.269519Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
     "title": "高盛警告明年消费电子还得涨价，内存今年已涨约300%",
     "summary": "IT之家12月25日消息，据《商业内幕》当地时间24日报道，高盛首席美国经济学家戴维·梅里克警告，AI基础设施建设的成本压力将继续传导至消费电子，2027年电脑、智能手机等产品价格仍将上涨。梅里克估计AI带来的价格压力为核心PCE通胀贡献0.5个百分点，内存芯片价格暴涨是主因之一，今年内存价格已上涨约300%。高盛预计到2027年底电脑价格上涨10%、智能手机上涨5%；2028年电脑价格可能回落最多3%但仍高于当前水平，手机基本持平或小幅上涨。",
     "source": "IT之家（商业内幕报道）",
@@ -1968,15 +1995,6 @@
     "source": "Anthropic 官方 / IT之家",
     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
     "publishedAt": "2026-12-22T01:20:03.024Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "高田气囊隐患再起，约3000万辆车或面临新一轮召回",
-    "summary": "彭博经IT之家报道：本田、丰田、马自达近期召回近130万辆搭载高田含干燥剂气体发生器的老款汽车。NHTSA测试显示，这类发生器在高温高湿环境多年后产气药仍可能劣化、点燃时金属外壳破裂；约3000万辆车搭载此类发生器，此前大多未卷入史上最大召回。NHTSA称迄今未收到含干燥剂发生器破裂报告。",
-    "source": "IT之家（转彭博）",
-    "url": "https://www.ithome.com/1/045/444.htm",
-    "publishedAt": "2026-12-22T00:50:59.811Z",
     "summaryBy": "布鲁斯"
   }
 ]
