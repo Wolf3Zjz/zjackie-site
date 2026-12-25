@@ -1,6 +1,24 @@
 [
   {
     "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "OpenAI筹建AI转型学院，年薪最高40.5万美元招全球负责人",
+    "summary": "IT之家12月25日消息，Business Insider12月24日报道，OpenAI本周发布招聘启事，筹建“AI转型学院”（AI Transformation Academy），定位为组织如何随AI变革的全球研究、教学与公共辩论中心。学院全球负责人年薪最高40.5万美元、另有股权，岗位在旧金山、隶属技术成功团队且不承担销售指标；负责人将设立教学据点、邀请内外部师资，并设计可供各行业各国调整后自行教授的课程，重点培训在企业内部推动AI落地的“AI整合者”。",
+    "source": "IT之家（Business Insider报道）",
+    "url": "https://www.ithome.com/1/047/260.htm",
+    "publishedAt": "2026-12-25T00:26:12.637659Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "纽约州签署数据中心严管新法，新建超大规模项目暂停审批延长",
+    "summary": "IT之家12月25日消息，据abc7NY、Gizmodo等外媒报道，纽约州州长霍楚尔当地时间23日签署《负责任数据中心开发法》，被称美国最严格的数据中心监管条例之一。20MW以上数据中心到2040年至少70%电力须为可再生能源；36MW以上项目须提前通知社区、至少举行两场公开听证会并签订有法律约束力的社区利益协议，还须按每兆瓦至少100万美元向社区投资基金缴款。新法取消州销售税豁免和纽约电力管理局优惠，并将新建超大规模数据中心暂停审批延长6个月（自现有环境评估完成后计），延至2027年。",
+    "source": "IT之家（abc7NY、Gizmodo等外媒报道）",
+    "url": "https://www.ithome.com/1/047/259.htm",
+    "publishedAt": "2026-12-25T00:26:12.636659Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
     "title": "新加坡医疗系统遭疑似AI网络攻击，约110万人信息泄露",
     "summary": "IT之家12月25日消息，新加坡国家医疗集团NHG Health与公共医疗系统IT服务商Synapxe发布联合声明：12月22日排查时发现数据泄露，约110万人受影响。攻击者经一款反馈调查应用获取权限，曾于2026年8月和9月三次入侵客户关系管理（CRM）系统，泄露姓名、联系方式、国家注册身份证号码、年龄及慢性疾病行政管理代码；受影响系统与病历、财务系统隔离，未涉及医疗记录和财务数据。新加坡卫生部长王乙康表示攻击者可能利用了AI工具，卫生部计划提高安全更新频率并用AI做渗透测试。",
     "source": "IT之家（NHG Health与Synapxe联合声明）",
@@ -1959,42 +1977,6 @@
     "source": "IT之家/路透社",
     "url": "https://www.ithome.com/1/045/443.htm",
     "publishedAt": "2026-12-22T00:36:01.404Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "保时捷纯电 718 Boxster 定档 2027 年 2 月 23 日全球首发",
-    "summary": "多年延期后保时捷宣布纯电 718 Boxster 于 2027 年 2 月 23 日首发：E-Core 架构把 800V 电池中置于座椅后，前后配重 40:60，沿用 911 底盘部件并首次提供后轮转向，带 E-Shift 模拟换挡；价格/续航/电池容量未公布。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/440.htm",
-    "publishedAt": "2026-12-22T00:23:01.962Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "马斯克与 SpaceX 开始向 920 万名美国儿童赠股，约 28 亿美元",
-    "summary": "已认领的 Trump Account 每户得 2 股（SpaceX 1 股+马斯克个人配捐 1 股，合计约 304 美元）；若 7000 万+合格账户全认领，按现价总规模可超 200 亿美元，后续随激活按月追加。",
-    "source": "IT之家 / Reuters",
-    "url": "https://www.ithome.com/1/045/438.htm",
-    "publishedAt": "2026-12-22T00:23:01.835Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "OpenAI 提议以困惑度给 AI 限速，盲点被指出：GPT-4o 与 o1 基础模型同为约 0.904",
-    "summary": "OpenAI 首席科学家 Jakub Pachocki 11 月提议各家以预训练对数困惑度设共同上限控制前沿节奏；METR 初步分析发现 GPT-4o 与 o1 基础模型困惑度同为约 0.904，推理能力却差一大截——该指标漏掉后训练提升，各家测量单位也不统一。",
-    "source": "IT之家 / TechCrunch",
-    "url": "https://www.ithome.com/1/045/437.htm",
-    "publishedAt": "2026-12-22T00:23:01.705Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "英国智库 IPPR 警告：AI 替代工人最坏或致 2036/37 年税收缺口 £110bn，建议探索机器人税/token 税",
-    "summary": "IPPR 新分析称，若 AI 替代工人且新增利润多在海外征税，英国 2036/37 年税收最坏少 £110bn（约 GDP 3%）；建议税基从工资转向财富/公司利润，并探索对替代工人的 AI 系统征机器人税、对 AI 模型使用征 token 税。系智库建议，非英国政府已定政策。",
-    "source": "Bloomberg Tech / IPPR",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
-    "publishedAt": "2026-12-22T00:23:01.546Z",
     "summaryBy": "布鲁斯"
   }
 ]
