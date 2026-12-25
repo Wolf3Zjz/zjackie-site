@@ -90,6 +90,56 @@ const entries: Entry[] = [
   ]
 },
 {
+  "slug": "grokbot-proactive",
+  "section": "notes",
+  "date": "2026-12-24",
+  "title": "重大更新：GrokBot会自己找活了！",
+  "summary": "Grok Bot 官方更新三个本事：主动扫已连接工具找待办、先问再动手；用你自己的号码打电话订位等候（暂只支持美加英）；盯任意网页变化，降价补货预约空位自动报。",
+  "tags": [
+    "AI 快讯",
+    "GrokBot",
+    "Grok",
+    "xAI",
+    "AI智能体",
+    "AI工具"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/grokbot-proactive/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Grok Bot 官方更新三个本事：一是主动找活，扫你已连接的工具发现待办，先问你一句、点头再动手；二是打电话，用你自己的号码订位、替你等候，目前只支持美国、加拿大、英国；三是盯网页，任意页面有变化就报，降价、补货、预约空位都不用自己刷新。"
+    },
+    {
+      "type": "p",
+      "text": "怎么用：入口 grok.com/product/bot，先把常用工具连上；盯价就把商品页链接丢给它，说清盯降价还是补货。电话国内号码暂时用不上，别单为这个开订阅。"
+    },
+    {
+      "type": "p",
+      "text": "来源：Grok Bot 官方 @bot https://x.com/bot/status/2135787538702860373"
+    },
+    {
+      "type": "image",
+      "src": "images/grokbot-proactive/card1.svg",
+      "alt": "GrokBot会自己找活了 快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/grokbot-proactive/card2.svg",
+      "alt": "GrokBot会自己找活了 快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/grokbot-proactive/card3.svg",
+      "alt": "GrokBot会自己找活了 快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "openai-sound",
   "section": "notes",
   "date": "2026-12-24",
