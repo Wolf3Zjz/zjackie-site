@@ -1,6 +1,15 @@
 [
   {
     "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "曝黑客用ARTEX智能体攻击或探测51个美国政府机构，入侵国防供应商",
+    "summary": "IT之家12月25日援引CyberScoop报道，SOCRadar12月23日公布研究：使用开源框架（多为ARTEX）的自主AI智能体曾攻击或探测51个美国政府机构，并入侵国防供应商系统。研究源于攻击者遗留在网上的五台服务器日志；截至12月21日，全球103国23755台主机运行ARTEX或类似框架，美国5840台居首。SOCRadar未归属特定组织，称无国家力量主导证据。",
+    "source": "IT之家（CyberScoop/SOCRadar）",
+    "url": "https://www.ithome.com/1/047/271.htm",
+    "publishedAt": "2026-12-25T01:21:06.083Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
     "title": "曝字节Seed基础研究负责人吴永辉将离职回硅谷，入职不到两年",
     "summary": "IT之家12月25日援引每日经济新闻与贝壳财经报道，知情人士透露，字节跳动Seed基础研究负责人吴永辉因个人和家庭考虑将回美国硅谷工作生活，两周前已卸任字节AI部门负责人；字节暂未公开回应。吴永辉2025年2月从谷歌加入字节，此前在谷歌17年、为Google Fellow与DeepMind研究副总裁。离职属知情人士说法、未经字节确认。",
     "source": "IT之家（每日经济新闻/贝壳财经）",
@@ -1986,24 +1995,6 @@
     "source": "路透社 / IT之家",
     "url": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
     "publishedAt": "2026-12-22T01:24:18.140Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "DeepSeek V4.1 Flash 在 CyberWarBench 攻击榜居首：33.43 分，一次多跳入侵模拟企业网约 0.23 美元",
-    "summary": "Thoughtful Lab 的 CyberWarBench 把智能体放进埋有 73 个合成零日漏洞的模拟企业网攻防。DeepSeek V4.1 Flash 1214 攻击平均分 33.43/100 居首，领先 Qwen4 Max 的 28.22；一次从公开网站经 VPN、源码服务器到部署服务器的入侵约 0.23 美元。限定条件：OpenAI、Anthropic 模型拒绝攻击任务，DeepSeek 是参与攻击者中居首；该基准为 Thoughtful Lab 自有、未经独立复现，防守端闭源模型仍以约 70–75 分领先。",
-    "source": "Thoughtful Lab / IT之家",
-    "url": "https://www.ithome.com/1/045/449.htm",
-    "publishedAt": "2026-12-22T01:20:03.158Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "Anthropic 公布 14 天「限速」试验：新内部模型 Model 8 先只做安全研究，能力研究算力占比估算从约 12% 降至 0.3%",
-    "summary": "Anthropic 官方公布试点结果：12 月 3 日完成训练的内部模型 Model 8 整体能力未明显超 Model 7，但机器学习研究略强、写内核代码明显更强，触发 14 天等待期，期间可做安全研究、禁止做提升下一代能力的研究。官方估算能力研究算力占比 0.3%（上一代首 14 天约 12%）。 Axios亦报道此限速试验，单源未证实。",
-    "source": "Anthropic 官方 / IT之家",
-    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-    "publishedAt": "2026-12-22T01:20:03.024Z",
     "summaryBy": "布鲁斯"
   }
 ]
