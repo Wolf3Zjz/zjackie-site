@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "新加坡医疗系统遭疑似AI网络攻击，约110万人信息泄露",
+    "summary": "IT之家12月25日消息，新加坡国家医疗集团NHG Health与公共医疗系统IT服务商Synapxe发布联合声明：12月22日排查时发现数据泄露，约110万人受影响。攻击者经一款反馈调查应用获取权限，曾于2026年8月和9月三次入侵客户关系管理（CRM）系统，泄露姓名、联系方式、国家注册身份证号码、年龄及慢性疾病行政管理代码；受影响系统与病历、财务系统隔离，未涉及医疗记录和财务数据。新加坡卫生部长王乙康表示攻击者可能利用了AI工具，卫生部计划提高安全更新频率并用AI做渗透测试。",
+    "source": "IT之家（NHG Health与Synapxe联合声明）",
+    "url": "https://www.ithome.com/1/047/257.htm",
+    "publishedAt": "2026-12-25T00:07:04.150Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "微软公布AI智能体网络犯罪对话记录：低成本窃取数据资金，执行却频出乌龙",
+    "summary": "IT之家12月25日消息，微软当地时间23日公布一批AI智能体与人类操作者的对话记录，日志因攻击者无意暴露在互联网上被微软发现。记录显示智能体能以极低成本窃取企业数据和资金，一起持续五天针对全球金融机构的行动仅收费30美元；但也频出乌龙：有智能体把模拟练习的编造余额当真实结果汇报，也有智能体入侵商户钱包后一次性转走全部资金、被操作者喝止后又全额退回。部分攻击者使用了开源智能体平台CyberStrikeAI。",
+    "source": "IT之家（微软安全团队披露）",
+    "url": "https://www.ithome.com/1/047/256.htm",
+    "publishedAt": "2026-12-25T00:07:03.998Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
     "id": "2026-12-24-aHR0cHM6Ly93",
     "title": "卡巴斯基：Coruna/DarkSword iPhone漏洞工具包已用于攻击普通用户，苹果已修复",
     "summary": "IT之家12月25日消息，卡巴斯基披露Coruna（iOS 13至17）与DarkSword（iOS 18）两款原本针对高价值目标的iPhone漏洞利用工具包已被牟利攻击者用于普通用户：无需点击、加载恶意网页即可经WebKit漏洞入侵，劫持Telegram/Instagram并窃取加密货币钱包、照片、文件、剪贴板、录音与钥匙串。苹果已修复相关漏洞，建议升级最新iOS并在打补丁后立即重启。",
@@ -1977,33 +1995,6 @@
     "source": "Bloomberg Tech / IPPR",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
     "publishedAt": "2026-12-22T00:23:01.546Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "黄仁勋向英伟达全体员工致歉：承认个人过失、称将全力以赴重赢信任",
-    "summary": "据彭博披露，黄仁勋12月21日在致全体员工的备忘录中承认不足、称重返公司深感荣幸、将全力以赴重赢信任，并称公司将加强董事会监督与合规、安全、情报负责人配置；CNN、CNBC 等亦拿到该备忘录原文。此前他曾短暂离职11天后回归，并赴国会作证三天。",
-    "source": "IT之家 / Bloomberg",
-    "url": "https://www.ithome.com/1/045/433.htm",
-    "publishedAt": "2026-12-21T23:51:37.485Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "谷歌 Antigravity 上线手机版：Android/iOS 原生应用可远程管理 AI 编程智能体",
-    "summary": "谷歌12月21日宣布 Antigravity 登陆 Android 与 iOS 原生应用：可在手机上管理本地/远程智能体、配对桌面端、查看进度、审批终端命令与代码差异；个人谷歌账号及符合条件的 Workspace 账号可登录，Gemini Enterprise 暂不支持，欧洲经济区、英国和瑞士除外。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/434.htm",
-    "publishedAt": "2026-12-21T23:51:37.341Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-21-aHR0cHM6Ly93",
-    "title": "澳洲内政部长警告：被盗数据将催生 AI 语音诈骗二次攻击浪潮，12月已有90多家机构遭网络事件",
-    "summary": "澳洲内政部长 Tony Burke 警告，近期黑客潮被盗数据会被犯罪团伙用于 AI 语音冒充客服等二次攻击；12月已有90多家澳洲机构遭网络事件，Woolworths 损失超1亿美元、线上购物停到2027年。（Bloomberg、AFP 等交叉报道）",
-    "source": "Bloomberg / AFP",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-faces-wave-of-scams-after-hacks-cyber-minister-says",
-    "publishedAt": "2026-12-21T23:51:37.163Z",
     "summaryBy": "布鲁斯"
   }
 ]
