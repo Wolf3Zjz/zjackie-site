@@ -1,6 +1,15 @@
 [
   {
     "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "曹操出行取得天津立法后首张智能网联汽车道路测试牌照，L4级Robotaxi将在滨海新区开测",
+    "summary": "IT之家12月25日援引曹操出行宣布消息，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动L4级Robotaxi道路测试；其第二代Robotaxi车队规模已超过250辆，业务覆盖杭州、苏州等7座城市。单源报道，牌照与车队数字为曹操出行口径。",
+    "source": "IT之家（曹操出行宣布，单源）",
+    "url": "https://www.ithome.com/1/047/326.htm",
+    "publishedAt": "2026-12-25T03:00:15.335Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
     "title": "比亚迪智能化发布会定档12月27日19时，号称将“超越期待”",
     "summary": "IT之家12月25日援引比亚迪汽车官微消息，比亚迪智能化发布会将于12月27日19时举行，官方称将带来智能化技术的焕新与进化并“超越期待”，但暂未披露具体内容和将登场的技术。单源报道，发布内容以12月27日发布会为准。",
     "source": "IT之家（比亚迪汽车官微，单源）",
@@ -1986,33 +1995,6 @@
     "source": "路透社 / IT之家",
     "url": "https://www.ithome.com/1/045/532.htm",
     "publishedAt": "2026-12-22T03:36:49.956Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "AMD EPYC 9006 SP8 服务器 CPU 投产，128 核旗舰 2027 上半年出货",
-    "summary": "AMD 宣布 EPYC 9006 SP8 服务器 CPU 已投产，128 核首发型号达量产就绪，伙伴平台预计 2027 年上半年出货。Zen 6 架构 8–128 核、130–400W，8 通道 DDR5-8000、最高 128 条 PCIe Gen 6，面向虚拟化、私有云、数据库与 CPU 智能体沙箱。",
-    "source": "AMD",
-    "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html",
-    "publishedAt": "2026-12-22T02:55:10.938Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly9t",
-    "title": "Arc桌面浏览器今日停运，用户需导出数据或迁往Dia",
-    "summary": "The Browser Company提醒Arc用户12月21日前保存数据，12月22日起Windows/macOS版停止工作、安卓版下架，可导出Markdown或导入继任浏览器Dia。",
-    "source": "Android Authority",
-    "url": "https://mobile.androidauthority.com/arc-browser-shutdown-export-data-3748913/",
-    "publishedAt": "2026-12-22T02:50:04.430Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "网信整治短视频虚假人设：清理30.1万条、处置账号6.4万余个",
-    "summary": "中央网信办清朗专项整治假扮弱势、虚构资质、AI仿冒等五类短视频乱象，累计清理违法违规短视频30.1万余条、处置账号6.4万余个。",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/045/482.htm",
-    "publishedAt": "2026-12-22T02:50:04.266Z",
     "summaryBy": "布鲁斯"
   }
 ]
