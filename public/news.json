@@ -1,6 +1,24 @@
 [
   {
     "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "Hugging Face CEO等美国开源AI阵营拟组联盟，制衡前沿巨头",
+    "summary": "IT之家12月25日援引Semafor报道，一批支持开源AI的研究人员、企业和非营利组织尝试在华盛顿组建联盟，为AI政策博弈做准备，参与者包括Hugging Face CEO德朗格、DeFi Education Fund、Open Intelligence Foundation与Mozilla。联盟拟向国会介绍开源AI、反对TRACE Act等监管提案，并制衡Anthropic、OpenAI等前沿公司影响力；目前仍处组建阶段。",
+    "source": "IT之家（Semafor）",
+    "url": "https://www.ithome.com/1/047/275.htm",
+    "publishedAt": "2026-12-25T01:41:13.996Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
+    "title": "马斯克调整Grok 4.8路线：改用1.8T循环模型，圣诞后出测试版",
+    "summary": "IT之家12月25日报道，马斯克在X宣布调整Grok 4.8发布计划：改用1.8万亿参数循环模型（Looped Model），取代原定1.7万亿参数非循环版。该模型原计划以Grok 4.9发布，现提前为4.8，已进入强化学习阶段、性能仍在提升，计划圣诞节后不久至少推出测试版。循环架构让同一组Transformer层重复执行，不加参数、增加有效深度；性能为马斯克自述，暂无公开基准。",
+    "source": "IT之家（马斯克X原帖）",
+    "url": "https://www.ithome.com/1/047/273.htm",
+    "publishedAt": "2026-12-25T01:41:13.873Z",
+    "summaryBy": "布鲁斯"
+  },
+  {
+    "id": "2026-12-25-aHR0cHM6Ly93",
     "title": "曝黑客用ARTEX智能体攻击或探测51个美国政府机构，入侵国防供应商",
     "summary": "IT之家12月25日援引CyberScoop报道，SOCRadar12月23日公布研究：使用开源框架（多为ARTEX）的自主AI智能体曾攻击或探测51个美国政府机构，并入侵国防供应商系统。研究源于攻击者遗留在网上的五台服务器日志；截至12月21日，全球103国23755台主机运行ARTEX或类似框架，美国5840台居首。SOCRadar未归属特定组织，称无国家力量主导证据。",
     "source": "IT之家（CyberScoop/SOCRadar）",
@@ -1986,15 +2004,6 @@
     "source": "Ember / InsideEVs / IT之家",
     "url": "https://insideevs.com/news/819654/ev-sales-record-global-november/",
     "publishedAt": "2026-12-22T02:05:05.181Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-22-aHR0cHM6Ly93",
-    "title": "美国邮政署确认网络安全事件，黑客声称窃取至少 5700 个明文密码（窃取规模未证实）",
-    "summary": "USPS 称已知悉事件并立即调查、遏制与修复，暂无迹象表明遭大规模攻击，系统仍正常运行，未回答是否有数据被窃。勒索组织 The Cabal 声称窃取 PostalOne 业务数据、企业客户识别码、员工通讯录、邮资与支票记录及登录凭据（含至少 5700 个明文密码）；该组织未公布样本，路透社未能独立核实，窃取规模属黑客单方声称。",
-    "source": "路透社 / IT之家",
-    "url": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
-    "publishedAt": "2026-12-22T01:24:18.140Z",
     "summaryBy": "布鲁斯"
   }
 ]
