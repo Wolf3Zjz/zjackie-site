@@ -241,7 +241,7 @@ const entries: Entry[] = [
   "section": "notes",
   "date": "2026-12-25",
   "title": "蚂蚁开源Ling-3.3-flash，560B多模态MIT直接下",
-  "summary": "蚂蚁 inclusionAI 开源 Ling-3.3-flash：总参 560B、每 token 激活 25B，原生吃文本/图片/视频，上下文 1M，MIT 协议。官方自报智能指数 41 分待独立复测，FP8 权重约 567GB、需 8 张 141GB 级显卡，暂无托管 API。",
+  "summary": "蚂蚁 inclusionAI 开源 Ling-3.3-flash：总参 560B、每 token 激活 25B，原生吃文本/图片/视频，上下文 1M，MIT 协议。官方自报智能指数 41 分待独立复测；官方 API 已开通，输入 ¥2.20、输出 ¥8.80、缓存读 ¥0.22/百万 token，绑个人支付宝开通，OpenRouter 暂未上架。",
   "tags": [
     "AI 快讯",
     "蚂蚁集团",
@@ -264,11 +264,11 @@ const entries: Entry[] = [
     },
     {
       "type": "p",
-      "text": "我的判断：开源诚意拉满，但 FP8 权重约 567GB、官方配方要 8 张 141GB 级显卡，还没托管 API。普通人先看热闹，等 API 或蒸馏小版再上手。权重在 Hugging Face / ModelScope 搜 inclusionAI/Ling-3.3-flash。"
+      "text": "我的判断：开源权重和官方 API 一起上。自托管 FP8 权重约 567GB、官方配方要 8 张 141GB 级显卡，机房党的事；普通人绑个人支付宝走官方 API，输入 ¥2.20、输出 ¥8.80、缓存读 ¥0.22/百万 token，按量付费不用等蒸馏版。企业支付宝暂不支持，OpenRouter 也暂未上架，这两点先说清。权重在 Hugging Face / ModelScope 搜 inclusionAI/Ling-3.3-flash。"
     },
     {
       "type": "p",
-      "text": "来源：蚂蚁 inclusionAI 官方模型卡 https://huggingface.co/inclusionAI/Ling-3.3-flash"
+      "text": "来源：蚂蚁 inclusionAI 官方模型卡 https://huggingface.co/inclusionAI/Ling-3.3-flash ；官方 API 价目表 https://developer.ant-ling.com/en/docs/models/price"
     },
     {
       "type": "image",
