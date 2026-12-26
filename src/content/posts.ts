@@ -33,6 +33,57 @@ export type Entry = {
 const entries: Entry[] = [
   ...skillEntries,
 {
+  "slug": "happyshrimp2",
+  "section": "notes",
+  "date": "2026-12-26",
+  "title": "阿里快乐虾米2.0发布，AI音乐能改一句了",
+  "summary": "阿里快乐虾米 HappyShrimp 2.0 发布：能按句、按秒局部改歌词和旋律，其余编曲保留；人声可模仿音色、唱法、咬字和口音，还能双人对唱，单次最长 10 分钟。PC 网页、安卓 App 与 API 已上线。",
+  "tags": [
+    "AI 快讯",
+    "AI音乐",
+    "阿里",
+    "快乐虾米",
+    "HappyShrimp",
+    "AI工具",
+    "音乐生成"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/happyshrimp2/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "阿里快乐虾米 HappyShrimp 2.0 发布了。"
+    },
+    {
+      "type": "p",
+      "text": "以前 AI 写歌像开盲盒，一句不满意整首重抽。这次能按句、按秒局部改歌词和旋律，其余编曲保留；人声能模仿音色、唱法、咬字和口音，还能双人对唱，单次最长生成 10 分钟。"
+    },
+    {
+      "type": "p",
+      "text": "PC 网页和安卓 App 已上线，API 也同步开放。我觉得 10 分钟是噱头，只改一句才是真本事——AI 音乐下半场拼的是可控性。"
+    },
+    {
+      "type": "image",
+      "src": "images/happyshrimp2/card1.svg",
+      "alt": "阿里快乐虾米2.0快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/happyshrimp2/card2.svg",
+      "alt": "阿里快乐虾米2.0快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/happyshrimp2/card3.svg",
+      "alt": "阿里快乐虾米2.0快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "codex-reset",
   "section": "notes",
   "date": "2026-12-26",
