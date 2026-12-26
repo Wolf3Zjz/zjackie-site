@@ -1,5 +1,6 @@
 import { sections, type Section } from './sections'
 import { skillEntries } from './skills'
+import { miniToolEntries } from './miniTools'
 
 export type Block =
   | { type: 'h2' | 'h3' | 'p' | 'quote', text: string }
@@ -21,9 +22,11 @@ export type Entry = {
   minutes: number
   detail?: string
   // 条目形态：缺省跟随板块（观察=快讯三图）；长文单封面标 'article'，走文章样式
-  kind?: 'article' | 'brief' | 'skill'
+  kind?: 'article' | 'brief' | 'skill' | 'tool'
   // Skill 专页：页面顶端 GitHub 卡片数据（一 Skill 一页面，工具箱板块）
   skill?: { repo: string, url: string, version?: string, license: string, source: string, install: string }
+  // 自研小工具专页：页面顶端直达卡片（工具箱板块）
+  tool?: { url: string, label: string, note: string }
   cover?: string
   sample?: boolean
   blocks: Block[]
@@ -31,6 +34,7 @@ export type Entry = {
 
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
+  ...miniToolEntries,
   ...skillEntries,
 {
   "slug": "happyshrimp2",

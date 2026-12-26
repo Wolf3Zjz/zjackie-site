@@ -1,5 +1,5 @@
 import { useState, type CSSProperties } from 'react'
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Copy, ExternalLink, GitFork, List } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Copy, ExternalLink, Gamepad2, GitFork, List } from 'lucide-react'
 import { posts, isBrief, type Post, type Block } from '@/content/posts'
 import { sectionPath } from '@/content/sections'
 import { GlassButton } from './liquid-glass'
@@ -157,6 +157,40 @@ function SkillCard({ post }: { post: Post }) {
   )
 }
 
+// 自研小工具专页顶端卡片：直达游玩链接 + 复制链接，复用 skill-card 样式。
+function ToolCard({ post }: { post: Post }) {
+  const tool = post.tool!
+  const [copied, setCopied] = useState(false)
+  async function copyLink() {
+    try {
+      await navigator.clipboard.writeText(tool.url)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 1600)
+    } catch { /* 剪贴板不可用时链接本身可点选复制 */ }
+  }
+  return (
+    <section className="skill-card skill-card-original" aria-label="小工具直达链接">
+      <div className="skill-card-main">
+        <span className="skill-card-icon" aria-hidden="true"><Gamepad2 size={22} /></span>
+        <div className="skill-card-text">
+          <strong>{post.title}</strong>
+          <a className="skill-card-url" href={tool.url} target="_blank" rel="noreferrer">{tool.url}</a>
+          <span className="skill-card-meta">原创小工具 · ZJackie</span>
+        </div>
+      </div>
+      <div className="skill-card-actions">
+        <a className="skill-card-go" href={tool.url} target="_blank" rel="noreferrer">
+          {tool.label} <ExternalLink size={15} />
+        </a>
+        <button className="skill-card-copy" onClick={copyLink} aria-live="polite">
+          {copied ? <Check size={15} /> : <Copy size={15} />}{copied ? '已复制' : '复制链接'}
+        </button>
+      </div>
+      <p className="skill-card-install">{tool.note}</p>
+    </section>
+  )
+}
+
 export function Article({ post }: { post: Post }) {
   const brief = isBrief(post)
   const blocks = post.blocks.filter((block, i) =>
@@ -173,6 +207,7 @@ export function Article({ post }: { post: Post }) {
         <a href="#/">ZJackie</a> / <a href={sectionPath(post.section)}>{post.section.name}</a>
       </nav>
       {post.skill && <SkillCard post={post} />}
+      {post.tool && <ToolCard post={post} />}
       {!brief && post.cover && <img className="article-cover" src={import.meta.env.BASE_URL + post.cover} alt=""
         style={COVER_EDGES[post.cover] ? { '--cover-left': COVER_EDGES[post.cover][0], '--cover-right': COVER_EDGES[post.cover][1] } as CSSProperties : undefined} />}
       <h1>{post.title}</h1>
