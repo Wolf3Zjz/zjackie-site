@@ -61,7 +61,7 @@ const entries: Entry[] = [
     },
     {
       "type": "video",
-      "src": "https://bruce-node.noip.at/game/media/tianya-2002-ep01.mp4",
+      "src": "https://media.zjackie.com/video-web.mp4",
       "poster": "images/tianya-2002-ep01/cover.svg",
       "caption": "EP.01 纯录屏悬疑短片 · 约 3 分钟"
     },
