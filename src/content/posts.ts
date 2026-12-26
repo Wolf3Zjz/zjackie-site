@@ -33,6 +33,57 @@ export type Entry = {
 const entries: Entry[] = [
   ...skillEntries,
 {
+  "slug": "codex-reset",
+  "section": "notes",
+  "date": "2026-12-26",
+  "title": "Codex 圣诞连送两次重置，第二波明早 8 点前到",
+  "summary": "Codex 圣诞连送两次额度重置：第一波今晨 05:00 前已基本覆盖，第二波北京时间 12 月 27 日 08:00 前落地。不用点、不用领，自动到账；存量重置先别急着兑，覆盖以账号实际到账为准。",
+  "tags": [
+    "AI 快讯",
+    "Codex",
+    "OpenAI",
+    "ChatGPT",
+    "AI编程",
+    "额度重置",
+    "圣诞福利"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/codex-reset/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Codex 圣诞连送两次额度重置。"
+    },
+    {
+      "type": "p",
+      "text": "第一波今晨 05:00 前已基本覆盖，第二波北京时间 12 月 27 日 08:00 前落地。Tibo 原话：Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays."
+    },
+    {
+      "type": "p",
+      "text": "不用点、不用领，自动到账。今天放心用，明早再回满。存量重置先别急着兑，别和全局重置叠着浪费；覆盖范围以账号实际到账为准。"
+    },
+    {
+      "type": "image",
+      "src": "images/codex-reset/card1.svg",
+      "alt": "Codex 圣诞两次重置快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/codex-reset/card2.svg",
+      "alt": "Codex 圣诞两次重置快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/codex-reset/card3.svg",
+      "alt": "Codex 圣诞两次重置快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "tianya-2002-ep01",
   "section": "essays",
   "date": "2026-12-26",
