@@ -947,7 +947,10 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
 }
 @media (width < 48rem) {
   .skill-card { padding: 14px; }
-  .skill-card-actions > * { flex: 1; justify-content: center; }
+  .skill-card-actions > * { flex: 1; justify-content: center; white-space: nowrap; }
+  /* 打开按钮文案较长（打开戳破 AI 幻觉/打开请假生成器），给它更宽份额防折行 */
+  .skill-card-actions .skill-card-go { flex: 1.4; padding: 0 10px; }
+  .skill-card-actions .skill-card-copy { padding: 0 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .skill-card-go { transition: none; }
