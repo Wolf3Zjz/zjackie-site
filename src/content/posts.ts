@@ -37,6 +37,57 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+  "slug": "codex-daily-reset",
+  "section": "notes",
+  "date": "2026-12-26",
+  "title": "Codex 可能天天重置？Tibo 放话：等着瞧",
+  "summary": "OpenAI Codex 负责人 Tibo 回复用户吐槽时放话：未来几天可能每天重置一次 Codex 额度，被问是不是开玩笑回“等着瞧”。这不是正式承诺，连送几天、每天几点未公布；确定的第二波北京时间 12 月 27 日 08:00 前落地。",
+  "tags": [
+    "AI 快讯",
+    "Codex",
+    "OpenAI",
+    "ChatGPT",
+    "AI编程",
+    "额度重置",
+    "圣诞福利"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/codex-daily-reset/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Codex 额度重置，可能还没送完。"
+    },
+    {
+      "type": "p",
+      "text": "有用户吐槽：24 小时内重置两次，不如重置一次、再保留一次。OpenAI Codex 负责人 Tibo 回复：“How about I reset every single day for a few days.”——那我连续几天每天都重置，怎么样？被问是不是开玩笑，他回“等着瞧”。"
+    },
+    {
+      "type": "p",
+      "text": "注意，这是回复用户时的放话，不是官方正式承诺。连送几天、每天几点都还没公布。已经确定的是第二波圣诞重置：北京时间 12 月 27 日 08:00 前落地，不用点、不用领，自动回满。存量重置先别急着兑，别和全局重置叠着浪费；覆盖范围以账号实际到账为准。"
+    },
+    {
+      "type": "image",
+      "src": "images/codex-daily-reset/card1.svg",
+      "alt": "Codex 可能天天重置快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/codex-daily-reset/card2.svg",
+      "alt": "Codex 可能天天重置快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/codex-daily-reset/card3.svg",
+      "alt": "Codex 可能天天重置快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "happyshrimp2",
   "section": "notes",
   "date": "2026-12-26",
