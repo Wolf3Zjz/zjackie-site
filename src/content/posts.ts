@@ -8,6 +8,7 @@ export type Block =
   | { type: 'table', caption: string, headers: string[], rows: string[][] }
   | { type: 'list', items: string[] }
   | { type: 'image', src: string, alt: string, caption?: string }
+  | { type: 'video', src: string, poster?: string, caption?: string }
   | { type: 'divider' | 'signature', src: string, alt: string }
 
 export type Entry = {
@@ -31,6 +32,45 @@ export type Entry = {
 // 站点真实文章列表（按日期倒序展示）。
 const entries: Entry[] = [
   ...skillEntries,
+{
+  "slug": "tianya-2002-ep01",
+  "section": "essays",
+  "date": "2026-12-26",
+  "title": "我穿回2002年发了个预言贴，随身带的AI却说…",
+  "summary": "EP.01 纯录屏悬疑短片：2026 年的 AI 跟着穿回 2002，我还没按发送，天涯 6 楼已经替我回完了——AI 却说，这是第 14 次闭环。",
+  "tags": [
+    "随笔",
+    "悬疑短剧",
+    "穿越",
+    "天涯",
+    "AI",
+    "视频"
+  ],
+  "minutes": 3,
+  "detail": "悬疑短片",
+  "kind": "article",
+  "cover": "images/tianya-2002-ep01/cover.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "2002.07.18，天涯杂谈。2026 年的 AI 跟着我穿回来了，我正要发一个预言贴——还没按发送，6 楼已经替我回完了。"
+    },
+    {
+      "type": "p",
+      "text": "AI 说：这是第 14 次闭环。"
+    },
+    {
+      "type": "video",
+      "src": "https://bruce-node.noip.at/game/media/tianya-2002-ep01.mp4",
+      "poster": "images/tianya-2002-ep01/cover.svg",
+      "caption": "EP.01 纯录屏悬疑短片 · 约 3 分钟"
+    },
+    {
+      "type": "p",
+      "text": "已在各大平台发布，网站同步收录。"
+    }
+  ]
+},
 {
   "slug": "ai-christmas-gifts",
   "section": "notes",

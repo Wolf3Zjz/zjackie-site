@@ -50,6 +50,15 @@ function ArticleBlock({ block, index }: { block: Block, index: number }) {
           {block.caption && <figcaption>{block.caption}</figcaption>}
         </figure>
       )
+    case 'video':
+      return (
+        <figure className="article-video">
+          <video controls playsInline preload="metadata"
+            src={block.src.startsWith('http') ? block.src : import.meta.env.BASE_URL + block.src}
+            poster={block.poster ? import.meta.env.BASE_URL + block.poster : undefined} />
+          {block.caption && <figcaption>{block.caption}</figcaption>}
+        </figure>
+      )
     case 'divider':
     case 'signature':
       return <img className={block.type} src={import.meta.env.BASE_URL + block.src} alt={block.alt} loading="lazy" aria-hidden={block.alt === ''} />

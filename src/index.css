@@ -504,6 +504,10 @@ dialog::backdrop { background: rgb(9 24 39 / .38); backdrop-filter: blur(5px); }
     var(--cover-left, #2e5f87) 30%,
     var(--cover-right, #6fa8cf) 70%,
     color-mix(in srgb, var(--cover-right, #6fa8cf) 85%, white) 100%); }
+/* 文章内嵌视频：16:9 自适应，圆角与封面一致 */
+.article-video { margin: 1.2em 0; }
+.article-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 14px; border: 1px solid var(--line); }
+.article-video figcaption { margin-top: 8px; font-size: 13px; color: var(--muted, #888); text-align: center; }
 /* 快讯详情：三卡并排小图，点开看原图 */
 .brief-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 1.2em 0; }
 .brief-cards a { display: block; }
