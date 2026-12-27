@@ -37,6 +37,57 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+  "slug": "codex-reset-plus",
+  "section": "notes",
+  "date": "2026-12-27",
+  "title": "Codex明天再重置一次",
+  "summary": "OpenAI Plus 档额度重置一度卡住，现已生效；Tibo 预告明天再重置一次庆祝节日，最晚北京时间 12 月 28 日 08:00 落地，连续几天每天重置一次。不用点不用领自动回满，覆盖以实际到账为准。",
+  "tags": [
+    "AI 快讯",
+    "Codex",
+    "OpenAI",
+    "ChatGPT",
+    "AI编程",
+    "免费额度",
+    "额度重置"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/codex-reset-plus/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Plus 档的额度重置一度卡住，现在已经生效了。"
+    },
+    {
+      "type": "p",
+      "text": "Tibo 刚预告：明天还有一个重置，用来庆祝节日，太平洋时间下午 4 点前落地，也就是最晚北京时间 12 月 28 日 08:00。连续几天，每天重置一次。"
+    },
+    {
+      "type": "p",
+      "text": "不用点、不用领，自动回满。今天的先放心用，明天早上再回满，存量重置先别急着兑。覆盖范围以账号实际到账为准，套餐限额本身不变。"
+    },
+    {
+      "type": "image",
+      "src": "images/codex-reset-plus/card1.svg",
+      "alt": "Codex明天再重置快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/codex-reset-plus/card2.svg",
+      "alt": "Codex明天再重置快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/codex-reset-plus/card3.svg",
+      "alt": "Codex明天再重置快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "antigravity-apps",
   "section": "notes",
   "date": "2026-12-27",
