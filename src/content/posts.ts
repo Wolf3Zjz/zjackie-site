@@ -441,6 +441,25 @@ const entries: Entry[] = [
   ]
 },
 {
+  "slug": "grok48-looped",
+  "section": "notes",
+  "date": "2026-12-25",
+  "title": "Grok 4.8临发换底座，改用1.8T循环模型",
+  "summary": "马斯克平安夜改路线图：Grok 4.8 不用原定 1.7T 非循环版，改用 1.8T 循环模型，已进 RL 阶段，圣诞后不久至少出测试版；3.6T 循环模型已开训预计约 20 天。强多少全是自述，无基准无模型卡，等测试版实测。",
+  "tags": ["AI 快讯", "Grok", "马斯克", "xAI", "大模型", "科技资讯"],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/grok48-looped/card1.svg",
+  "blocks": [
+    {"type": "p", "text": "马斯克平安夜在 X 上改了路线图：Grok 4.8 不用原定的 1.7T 非循环版了，改用 1.8T 循环模型，理由是它远胜 1.7T。"},
+    {"type": "p", "text": "1.8T 已经进 RL 阶段、指标还在涨，圣诞后不久至少出一个测试版。循环模型说人话就是同一组层重复算几遍，不加参数、增加有效深度。更大的 3.6T 循环模型也已开训，预计约 20 天完成，1 月中旬见分晓。不过它太大、难直接对外服务，更可能当教师模型带小模型。"},
+    {"type": "p", "text": "我的判断：临发布前换底座很少见，说明 1.8T 确实让他们动心了。但强多少现在全是马斯克自述，没基准、没模型卡、没第三方跑分。先别急着吹，等测试版真上线实测再说。"},
+    {"type": "image", "src": "images/grok48-looped/card1.svg", "alt": "Grok 4.8快讯卡 1", "caption": ""},
+    {"type": "image", "src": "images/grok48-looped/card2.svg", "alt": "Grok 4.8快讯卡 2", "caption": ""},
+    {"type": "image", "src": "images/grok48-looped/card3.svg", "alt": "Grok 4.8快讯卡 3", "caption": ""}
+  ]
+},
+{
   "slug": "ling33-flash",
   "section": "notes",
   "date": "2026-12-25",
