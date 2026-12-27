@@ -37,6 +37,57 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+  "slug": "byd-godseye-c",
+  "section": "notes",
+  "date": "2026-12-27",
+  "title": "比亚迪300万车主免费城市领航",
+  "summary": "比亚迪天神之眼 C 城市领航（视觉版）正式发布：纯视觉加 7B MoE 模型、无激光雷达，今晚起分批 OTA 覆盖 300 万用户、终身免费，全域城市领航不是记忆领航。仍是 L2，C 平台无城市领航兜底保障。",
+  "tags": [
+    "AI 快讯",
+    "比亚迪",
+    "天神之眼",
+    "智能驾驶",
+    "城市领航",
+    "新能源汽车",
+    "OTA"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/byd-godseye-c/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "比亚迪今晚把城市领航，下放到了入门款。"
+    },
+    {
+      "type": "p",
+      "text": "天神之眼 C 城市领航（视觉版）正式发布：没有激光雷达，纯视觉 + 7B MoE 模型，今晚起分批 OTA，覆盖 300 万用户，终身免费。不是原先规划的记忆领航，是全域城市领航：无保护左转、借道绕障、城中村窄路会车都能处理。比亚迪说投入了 500 名路测工程师，在 100 多座城市跑了 350 万公里。"
+    },
+    {
+      "type": "p",
+      "text": "批次：首批今晚起（钛 7、汉、宋 Pro、海豚、海狮 06 等），第二批 2027 年 1 月底，第三批 2 月底。A、B 平台的 30B 大模型，承诺 2027 年二季度起全面升级，还加车位到车位和漫游模式。提醒一句：它仍是 L2 辅助驾驶，手不能离方向盘；C 平台也不享受城市领航兜底保障，暴雨和极暗光照是短板。但 300 万存量车主免费升级城市领航——这波智驾平权，是真金白银。"
+    },
+    {
+      "type": "image",
+      "src": "images/byd-godseye-c/card1.svg",
+      "alt": "比亚迪天神之眼C快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/byd-godseye-c/card2.svg",
+      "alt": "比亚迪天神之眼C快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/byd-godseye-c/card3.svg",
+      "alt": "比亚迪天神之眼C快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "codex-reset-plus",
   "section": "notes",
   "date": "2026-12-27",
