@@ -37,6 +37,57 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+  "slug": "antigravity-apps",
+  "section": "notes",
+  "date": "2026-12-27",
+  "title": "Antigravity免费部署10个应用",
+  "summary": "谷歌 Antigravity 开放云端部署：Remote Agents 里一句话建全栈应用，直接发布到 Google Cloud Run，数据库与谷歌登录自动配好。AI Pro / Ultra 个人账号免绑卡最多免费挂 10 个应用，免费版、Plus 与工作/学校账号用不了。",
+  "tags": [
+    "AI 快讯",
+    "谷歌",
+    "Antigravity",
+    "AI编程",
+    "免费额度",
+    "云部署",
+    "AI工具"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/antigravity-apps/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "谷歌 Antigravity 这次把「写代码」和「上线」接上了。"
+    },
+    {
+      "type": "p",
+      "text": "在 Remote Agents 里一句话说清要做什么，它直接把应用发布到 Google Cloud Run：.cloud.run 地址、Firestore 数据库、谷歌登录，全部自动配好，拿到 HTTPS 链接就能分享，不用自己开云控制台折腾。"
+    },
+    {
+      "type": "p",
+      "text": "重点是免费档：AI Pro / Ultra 个人账号免绑卡，最多能挂 10 个应用。免费档是单区、闲时缩到零，适合小工具、报名页、记账站这类轻应用；不够用了可以原地升级绑卡，不用重新部署。注意：免费版、AI Plus、工作/学校账号用不了，免费档资格还看账号与地区。有 AI Pro 的，先免费挂几个小东西再说。"
+    },
+    {
+      "type": "image",
+      "src": "images/antigravity-apps/card1.svg",
+      "alt": "Antigravity免费部署快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/antigravity-apps/card2.svg",
+      "alt": "Antigravity免费部署快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/antigravity-apps/card3.svg",
+      "alt": "Antigravity免费部署快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "codex-daily-reset",
   "section": "notes",
   "date": "2026-12-26",
