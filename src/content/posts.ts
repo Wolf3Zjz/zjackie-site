@@ -37,6 +37,24 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+  "slug": "devin-free",
+  "section": "notes",
+  "date": "2026-12-28",
+  "title": "Devin 免费送 $200，绑 ChatGPT 就能领",
+  "summary": "Cognition 圣诞活动：连接 ChatGPT 账号免费领 30 天 Devin，含 $200 云端机器/Bots 额度（非模型费），不用绑卡需连 GitHub，模型走自己的 ChatGPT 额度，1 月 3 日前兑换。",
+  "tags": ["AI 快讯", "Devin", "ChatGPT", "编程智能体", "免费额度", "AI工具"],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/devin-free/card1.svg",
+  "blocks": [
+    {"type": "p", "text": "Cognition 官方圣诞活动：连接 ChatGPT 账号，免费领 30 天 Devin，含 $200 云端机器/Bots 额度（不是模型费、不是白送 Max），不用绑卡，需连 GitHub。"},
+    {"type": "p", "text": "模型走你自己的 ChatGPT 额度，云端机器和 Bots 官方包。1 月 3 日前兑换，30 天从兑换日算，每日名额有限。入口：app.devin.ai/chatgpt，来源：Cognition 官方 X @cognition。"},
+    {"type": "image", "src": "images/devin-free/card1.svg", "alt": "Devin免费送200美元快讯卡 1", "caption": ""},
+    {"type": "image", "src": "images/devin-free/card2.svg", "alt": "Devin免费送200美元快讯卡 2", "caption": ""},
+    {"type": "image", "src": "images/devin-free/card3.svg", "alt": "Devin免费送200美元快讯卡 3", "caption": ""}
+  ]
+},
+{
   "slug": "byd-godseye-c",
   "section": "notes",
   "date": "2026-12-27",
