@@ -37,6 +37,55 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "anthropic-device-detection",
+ "section": "notes",
+ "date": "2026-12-28",
+ "title": "Claude 藏了设备检测？官方证实：反滥用测试已关闭",
+ "summary": "Claude Desktop 被拆出隐藏模块 Umber Finch，Anthropic 工程师 Addy Osmani 证实是针对部分账号的反滥用测试、未读聊天、已关闭；153 次查询为离线拆解，真实服务端只请求 26 项，未告知、无开关的争议仍在。",
+ "tags": [
+  "AI 快讯",
+  "Claude",
+  "Anthropic",
+  "隐私",
+  "大模型"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/anthropic-device-detection/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Claude Desktop 被拆出一个隐藏模块 Umber Finch，Anthropic 工程师 Addy Osmani 证实了：这是针对部分账号的反滥用测试，打击账号农场和违规转售，没读聊天记录，测试已经关闭。"
+  },
+  {
+   "type": "p",
+   "text": "离线拆解跑出 153 次查询、136 个字段，查硬件标识、TPM、代理、hosts、监听端口和调试工具，还统计 5 秒内按键鼠标次数（不记内容和坐标）。但口径要说清：153 次是离线测试，真实交互中服务端只请求 26 项，也没发现它读聊天或本地文件。"
+  },
+  {
+   "type": "p",
+   "text": "争议不在反滥用本身，在没提前告知、没手动开关。上报什么、留多久、是否触发过封号，官方还没公开；macOS 版模块文件仍在客户端里。官方说若正式上线会公布原理，那就等它把话说全。"
+  },
+  {
+   "type": "image",
+   "src": "images/anthropic-device-detection/card1.svg",
+   "alt": "Claude 设备检测快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/anthropic-device-detection/card2.svg",
+   "alt": "Claude 设备检测快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/anthropic-device-detection/card3.svg",
+   "alt": "Claude 设备检测快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "perplexity-free-orchestrator",
  "section": "notes",
  "date": "2026-12-28",
