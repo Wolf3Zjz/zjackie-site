@@ -37,6 +37,59 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "antdigital-1000-credit",
+ "section": "notes",
+ "date": "2026-12-28",
+ "title": "蚂蚁数科白送1000分，约2000次对话，20+模型随便切",
+ "summary": "蚂蚁数科大模型服务平台新客免费版 ¥0、限领 1 次，给 1000 Credit，官方估算约 2000 次对话；Ling、Qwen、DeepSeek、Kimi、GLM、MiniMax 等 20+ 模型统一结算，1 个 Key 兼容 OpenAI 接口，点数到期清零。",
+ "tags": [
+  "AI 快讯",
+  "蚂蚁数科",
+  "免费额度",
+  "国产模型",
+  "API"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/antdigital-1000-credit/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "蚂蚁数科大模型服务平台新客免费版 ¥0，限领 1 次，给 1000 Credit。"
+  },
+  {
+   "type": "p",
+   "text": "官方估算约 2000 次对话，或约 48 张高清图、约 10 秒视频。一份额度统一结算，Ling、Qwen、DeepSeek、Kimi、GLM、MiniMax 等 20+ 主流模型随便切，1 个 Key 兼容 OpenAI 接口接 Agent 和编程工具。"
+  },
+  {
+   "type": "p",
+   "text": "我的判断：价值不在 1000 分本身，在于不用逐家注册充值就能横向比国产模型。注意点数到期清零，领了就用，别囤。"
+  },
+  {
+   "type": "p",
+   "text": "入口：maas.antdigital.com 注册登录选免费版，订阅后立即可用。"
+  },
+  {
+   "type": "image",
+   "src": "images/antdigital-1000-credit/card1.svg",
+   "alt": "蚂蚁数科 1000 Credit 快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/antdigital-1000-credit/card2.svg",
+   "alt": "蚂蚁数科 1000 Credit 快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/antdigital-1000-credit/card3.svg",
+   "alt": "蚂蚁数科 1000 Credit 快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "anthropic-device-detection",
  "section": "notes",
  "date": "2026-12-28",
