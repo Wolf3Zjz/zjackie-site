@@ -37,6 +37,59 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "perplexity-free-orchestrator",
+ "section": "notes",
+ "date": "2026-12-28",
+ "title": "Perplexity两模型免费到1月底",
+ "summary": "Perplexity 付费用户在 Mac/Windows 应用或 CLI 选 DeepSeek V4.1 Flash 或亚马逊 Ergo 1.0 作编排器，Token 不收费至 2027 年 1 月 31 日；仅限 Pro/Max/Enterprise，网页版和免费账号不在内。",
+ "tags": [
+  "AI 快讯",
+  "Perplexity",
+  "DeepSeek",
+  "AI 编程",
+  "免费额度"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/perplexity-free-orchestrator/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Perplexity 这次直接免了两个模型的 Token 费。"
+  },
+  {
+   "type": "p",
+   "text": "DeepSeek V4.1 Flash 和亚马逊 Ergo 1.0，只要在 Mac / Windows 应用或 CLI 里选作编排器（总指挥模型），消耗的 Token 就不收费，一直免到 2027 年 1 月 31 日。原价一个是 $0.30 / $1.20、一个是 $1.00 / $3.00（每百万 Token 输入/输出），长时间跑编程智能体，这部分恰恰最烧钱。"
+  },
+  {
+   "type": "p",
+   "text": "注意范围：只限 Pro / Max / Enterprise 付费订阅，网页版和免费账号不在活动内；派给其他模型的活仍正常计费。还能叠加此前的 10 万点节日额度，不过那笔 1 月 2 日就先到期。"
+  },
+  {
+   "type": "p",
+   "text": "已经在付 Perplexity 的，1 月把重活切过去跑，等于白嫖五周。来源：Perplexity 官方 X 帖。"
+  },
+  {
+   "type": "image",
+   "src": "images/perplexity-free-orchestrator/card1.svg",
+   "alt": "Perplexity 快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/perplexity-free-orchestrator/card2.svg",
+   "alt": "Perplexity 快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/perplexity-free-orchestrator/card3.svg",
+   "alt": "Perplexity 快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
   "slug": "unmanned-mining-truck",
   "section": "notes",
   "date": "2026-12-28",
