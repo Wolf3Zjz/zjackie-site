@@ -37,6 +37,60 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+  "slug": "unmanned-mining-truck",
+  "section": "notes",
+  "date": "2026-12-28",
+  "title": "没驾驶室！300辆矿卡零下30多度自己跑",
+  "summary": "内蒙古呼伦贝尔零下30多度，300辆“华能睿驰”无人矿卡在露天矿穿梭：华能、徐工、国家电网、华为联合打造，全国首型取消驾驶室纯电无人矿卡，90吨级、-40℃作业、6分钟换电，效率提升20%，云端可调度1000辆，司机转岗集控员与运维。",
+  "tags": [
+    "AI 快讯",
+    "无人驾驶",
+    "华为",
+    "矿卡",
+    "自动驾驶",
+    "新能源"
+  ],
+  "minutes": 1,
+  "detail": "AI 快讯",
+  "cover": "images/unmanned-mining-truck/card1.svg",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "内蒙古呼伦贝尔，零下 30 多度，露天矿里 300 辆无人矿卡来回穿梭，驾驶室里一个人都没有。"
+    },
+    {
+      "type": "p",
+      "text": "这车叫「华能睿驰」，中国华能、徐工、国家电网、华为联合打造，是全国首型取消驾驶室的纯电无人矿卡——原驾驶室的位置直接变成了电池。车身宽 4.3 米、长 10.4 米、高 4.7 米，一车能装 43 立方米岩土，90 吨级载重，零下 40 度也能连续作业，机器人 6 分钟换电。"
+    },
+    {
+      "type": "p",
+      "text": "感知靠激光雷达 + 毫米波 + 摄像头，360 度看周围。调度靠华为车-云-网协同，效率比有人驾驶提升 20%，云端可同时调度 1000 辆，地图分钟级更新。"
+    },
+    {
+      "type": "p",
+      "text": "司机也没失业：转岗集控员在室内盯调度，或转运维管车队状态。危险、重复的驾驶活交给机器，人退到调度与维护环节。无人驾驶先在矿区这种封闭场景跑通规模，300 辆只是开始，云端上限 1000 辆。来源：央视新闻报道，华为官网新闻稿。"
+    },
+    {
+      "type": "image",
+      "src": "images/unmanned-mining-truck/card1.svg",
+      "alt": "无人矿卡快讯卡 1",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/unmanned-mining-truck/card2.svg",
+      "alt": "无人矿卡快讯卡 2",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "src": "images/unmanned-mining-truck/card3.svg",
+      "alt": "无人矿卡快讯卡 3",
+      "caption": ""
+    }
+  ]
+},
+{
   "slug": "devin-free",
   "section": "notes",
   "date": "2026-12-28",
