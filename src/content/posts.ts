@@ -37,6 +37,26 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "grok48-aa568",
+ "section": "notes",
+ "date": "2026-12-28",
+ "title": "马斯克提前透露：Grok 4.8 56.8分",
+ "summary": "Grok 4.8 还没发布，马斯克 12 月 27 日在 X 提前贴图表：1.8T 循环候选在 Artificial Analysis 智能指数 56.8 分排第 6，现役 4.7 只有 34.4，涨约 65.1%。内部图表、AA 未独立公布条目、尚未独立验证，Beta 未发布普通用户还用不上。",
+ "tags": ["AI 快讯", "Grok", "马斯克", "xAI", "大模型", "科技资讯"],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/grok48-aa568/card1.svg",
+ "blocks": [
+  {"type": "p", "text": "先说清：Grok 4.8 还没发布。马斯克 12 月 27 日在 X 上提前贴了图表，透露 Grok 4.8 的 1.8T 循环候选在 Artificial Analysis 智能指数拿到 56.8 分，图表里排第 6。现役 Grok 4.7 只有 34.4，一代涨 22.4 分，约 +65.1%。"},
+  {"type": "p", "text": "但这是马斯克贴的内部图表，AA 还没独立公布 Grok 4.8 条目，尚未独立验证。他原话是“这是上次 AA 测试，之后又改进了很多”。"},
+  {"type": "p", "text": "普通用户现在还用不上，Beta 未发布，入口和价格都没公布。"},
+  {"type": "p", "text": "我的判断：56.8 是真原帖、真图表，值得记下；但别当成已发布、已验证的实力。等 Beta 能上手、第三方复跑，再看是不是真追上来了。"},
+  {"type": "image", "src": "images/grok48-aa568/card1.svg", "alt": "Grok 4.8 56.8分快讯卡 1", "caption": ""},
+  {"type": "image", "src": "images/grok48-aa568/card2.svg", "alt": "Grok 4.8 56.8分快讯卡 2", "caption": ""},
+  {"type": "image", "src": "images/grok48-aa568/card3.svg", "alt": "Grok 4.8 56.8分快讯卡 3", "caption": ""}
+ ]
+},
+{
  "slug": "antdigital-1000-credit",
  "section": "notes",
  "date": "2026-12-28",
