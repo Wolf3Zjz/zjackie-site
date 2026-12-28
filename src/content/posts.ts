@@ -37,6 +37,64 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "kimi-k32flash-api",
+ "section": "notes",
+ "date": "2026-12-28",
+ "title": "Kimi K3.2 Flash 的 API 上线了：输入 2 元，缓存只要 0.04 元",
+ "summary": "Kimi K3.2 Flash 模型 12 月 22 日已发布，今天新的是 API 正式上线 Kimi 开放平台：每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元，1M 上下文，权重还没开放。",
+ "tags": [
+  "AI 快讯",
+  "Kimi",
+  "月之暗面",
+  "API",
+  "大模型",
+  "科技资讯"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/kimi-k32flash-api/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "先分清时间：Kimi K3.2 Flash 模型是 12 月 22 日发布的，今天 12 月 28 日新的是 API 正式上线 Kimi 开放平台。"
+  },
+  {
+   "type": "p",
+   "text": "价格按每百万 token 算：输入 2 元，输出 8 元，命中缓存的输入只要 0.04 元，只有输入价的 2%。1M 上下文，图片和视频都能吃，推理强度有 low、medium、high、xhigh、max 五档。"
+  },
+  {
+   "type": "p",
+   "text": "官方提醒也实在：max 档容易过度思考，日常建议 medium 或 high，最难的任务再开 xhigh 或 max，不然便宜牌价会被冗长思考吃掉。"
+  },
+  {
+   "type": "p",
+   "text": "入口是 platform.kimi.com，模型 ID 是 kimi-k3.2-flash，按量计费、和会员分开。权重还没开放，别当成已开源。"
+  },
+  {
+   "type": "p",
+   "text": "我的判断：这价适合高频跑量、批量处理和当子 Agent 干活；复杂规划和审查还是交给 Pro 搭档，别指望一个 Flash 全包。"
+  },
+  {
+   "type": "image",
+   "src": "images/kimi-k32flash-api/card1.svg",
+   "alt": "Kimi K3.2 Flash API上线快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/kimi-k32flash-api/card2.svg",
+   "alt": "Kimi K3.2 Flash API上线快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/kimi-k32flash-api/card3.svg",
+   "alt": "Kimi K3.2 Flash API上线快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "grok48-aa568",
  "section": "notes",
  "date": "2026-12-28",

@@ -36,4 +36,5 @@ export const COVER_EDGES: Record<string, [string, string]> = {
   'images/anthropic-device-detection/card1.svg': ['rgb(87 115 142)', 'rgb(103 143 178)'],
   'images/perplexity-free-orchestrator/card1.svg': ['rgb(87 115 142)', 'rgb(103 143 178)'],
   'images/devin-free/card1.svg': ['rgb(87 115 142)', 'rgb(103 143 178)'],
+  'images/kimi-k32flash-api/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
 }
