@@ -37,6 +37,23 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+  "slug": "2009-dont-reject",
+  "section": "essays",
+  "date": "2026-12-28",
+  "title": "2009年深夜，千万别点那个“拒收”",
+  "summary": "竖屏悬疑短片：2009 年深夜，一封本该拒收的东西摆在面前，点下去之后，事情开始不对劲。",
+  "tags": ["随笔", "悬疑短剧", "穿越", "AI", "视频"],
+  "minutes": 3,
+  "detail": "悬疑短片",
+  "kind": "article",
+  "cover": "images/2009-dont-reject/cover.svg",
+  "blocks": [
+    { "type": "p", "text": "2009 年深夜，千万别点那个“拒收”。" },
+    { "type": "video", "src": "https://media.zjackie.com/2009-dont-reject-web.mp4", "poster": "images/2009-dont-reject/cover.svg", "caption": "竖屏悬疑短片 · 约 2 分 36 秒" },
+    { "type": "p", "text": "已在视频号发布，网站同步收录。" }
+  ]
+},
+{
  "slug": "kimi-k32flash-api",
  "section": "notes",
  "date": "2026-12-28",
