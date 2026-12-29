@@ -37,4 +37,5 @@ export const COVER_EDGES: Record<string, [string, string]> = {
   'images/perplexity-free-orchestrator/card1.svg': ['rgb(87 115 142)', 'rgb(103 143 178)'],
   'images/devin-free/card1.svg': ['rgb(87 115 142)', 'rgb(103 143 178)'],
   'images/kimi-k32flash-api/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
+  'images/cong-ling-ai-01/cover.svg': ['rgb(20 39 67)', 'rgb(11 33 61)'],
 }
