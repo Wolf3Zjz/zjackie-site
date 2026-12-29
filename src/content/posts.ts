@@ -37,6 +37,28 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "antigravity-reset-20261229",
+ "section": "notes",
+ "date": "2026-12-29",
+ "title": "Antigravity又重置了！全体Gemini配额回血",
+ "summary": "官方负责人 Varun Mohan 12月29日早上05:11发帖：全体 Antigravity 用户的 Gemini 配额再次重置，每周刷新时间不变，年底用 Neon 和 Helium 最后冲刺。",
+ "tags": ["AI 快讯","Antigravity","Gemini","Google AI","免费额度","科技资讯"],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/antigravity-reset-20261229/card1.svg",
+ "blocks": [
+  {"type":"p","text":"Antigravity 又重置了。"},
+  {"type":"p","text":"官方负责人 Varun Mohan 今早 05:11 发帖宣布：全体 Antigravity 用户的 Gemini 配额再次重置，每周刷新时间不变。"},
+  {"type":"p","text":"原话的意思很直白：年底最后几天，给所有人一次用 Neon 和 Helium 冲刺的机会。"},
+  {"type":"p","text":"先说清口径：这是额外重置，不等于每周刷新时间改了，原帖也没公布具体配额数字。打开 Antigravity 选 Neon 或 Helium 直接用，无需手动领取。"},
+  {"type":"p","text":"我的判断：额度刚回血，年底有活的现在开跑最划算，别等下个周期才想起来用。"},
+  {"type":"p","text":"来源：https://x.com/_mohansolo/status/2137657618319728735"},
+  {"type":"image","src":"images/antigravity-reset-20261229/card1.svg","alt":"Antigravity重置快讯卡 1","caption":""},
+  {"type":"image","src":"images/antigravity-reset-20261229/card2.svg","alt":"Antigravity重置快讯卡 2","caption":""},
+  {"type":"image","src":"images/antigravity-reset-20261229/card3.svg","alt":"Antigravity重置快讯卡 3","caption":""}
+ ]
+},
+{
   "slug": "2009-dont-reject",
   "section": "essays",
   "date": "2026-12-28",
