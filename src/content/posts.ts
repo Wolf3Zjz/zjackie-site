@@ -37,6 +37,56 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "tencent-xiaoyuan",
+ "section": "notes",
+ "date": "2026-12-29",
+ "title": "腾讯小元上架App Store：下载免费，体验要邀请码",
+ "summary": "腾讯元宝团队的个人 AI 助手「小元」12月29日上架苹果中国区 App Store，免费下载、邀请制体验：云电脑代操作替你办事，账号与元宝互通继承记忆，与小豆、小美、Today 同台打擂台。",
+ "tags": [
+  "AI 快讯",
+  "腾讯小元",
+  "腾讯元宝",
+  "AI 助手",
+  "个人智能体",
+  "科技资讯"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/tencent-xiaoyuan/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "腾讯元宝团队的个人AI助手「小元」12月29日上架苹果中国区App Store，免费下载，但目前邀请制体验：有邀请码直接输入开始，没码在App内申请排队等候，公开码多已失效，别买码。"
+  },
+  {
+   "type": "p",
+   "text": "它和元宝问答不同，主打替你办事：云电脑代操作开网页填表下单，账号与元宝互通、继承记忆。这下个人AI同台打擂台了：字节小豆靠豆包生态、能授权代打电话，美团小美守本地生活外卖订餐，Today走主动简报路线——拼的不是会聊天，是谁真能替你把事办完。安卓版上线时间未公布，涉及支付务必二次确认。"
+  },
+  {
+   "type": "p",
+   "text": "来源：App Store 中国区 https://apps.apple.com/cn/app/id6826061699"
+  },
+  {
+   "type": "image",
+   "src": "images/tencent-xiaoyuan/card1.svg",
+   "alt": "腾讯小元快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/tencent-xiaoyuan/card2.svg",
+   "alt": "腾讯小元快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/tencent-xiaoyuan/card3.svg",
+   "alt": "腾讯小元快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "moore-threads-mdc2026",
  "section": "notes",
  "date": "2026-12-29",
