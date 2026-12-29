@@ -37,6 +37,134 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "moore-threads-mdc2026",
+ "section": "notes",
+ "date": "2026-12-29",
+ "title": "摩尔线程 十余款新品：国产 GPU 集群升级，全冲 AI 算力",
+ "summary": "摩尔线程在北京 MDC 2026 发布十余款新品：训练旗舰 MTT S6000、256 颗全互联液冷超节点 C256、夸娥十万卡集群、推理 T1000 与个人 AI 显卡 S180 96GB，整套冲 AI 算力。",
+ "tags": [
+  "AI 快讯",
+  "摩尔线程",
+  "国产 GPU",
+  "AI 算力",
+  "大模型训练",
+  "科技资讯"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/moore-threads-mdc2026/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "12 月 29 日，摩尔线程在北京 MDC 2026 发布十余款新品，这波主线就一条：AI 算力。"
+  },
+  {
+   "type": "p",
+   "text": "AI 训练：旗舰 MTT S6000，144GB 显存，AI 算力是上一代 S5000 的 3 倍，FP4–FP64 全精度。256 颗 S6000 全互联的液冷 AI 超节点 C256，算力 610 PFLOPS、37TB 统一显存；基于它的夸娥十万卡级集群，总算力 240 EFLOPS，面向十万亿参数大模型训练。"
+  },
+  {
+   "type": "p",
+   "text": "AI 推理：192GB 显存的 MTT T1000 和 32 卡超节点 C32，跑大模型推理与生成。具身智能有全栈平台 MT LambdaX，个人 AI 有 96GB 显存的 MTT S180。"
+  },
+  {
+   "type": "p",
+   "text": "国产化一侧，「庐山」工程公开首片国产晶圆，设计、制造、封测到集群全链条本土化；MUSA 开发者超 100 万，MUSA 6 支持 Windows / WSL。"
+  },
+  {
+   "type": "p",
+   "text": "边界说清：C256 训练吞吐达国际旗舰 106% 等性能数字为厂商口径，未独立验证；S180 等价格与上市时间现场未公布。"
+  },
+  {
+   "type": "p",
+   "text": "我的看法：这不是发一张显卡，是把 AI 训练、推理、超节点、十万卡集群整套端上桌。能不能打，等实测和交付说话。"
+  },
+  {
+   "type": "p",
+   "text": "来源：澎湃新闻 https://thepaper.cn/newsDetail_forward_34806615 ；IT之家现场 https://ithome.com/1/048/933.htm"
+  },
+  {
+   "type": "image",
+   "src": "images/moore-threads-mdc2026/card1.svg",
+   "alt": "摩尔线程快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/moore-threads-mdc2026/card2.svg",
+   "alt": "摩尔线程快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/moore-threads-mdc2026/card3.svg",
+   "alt": "摩尔线程快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "codex-ios-preview",
+ "section": "notes",
+ "date": "2026-12-29",
+ "title": "Codex 手机上能做 iOS App 了：不用 Mac 先实时预览试玩，真装机仍需 Mac",
+ "summary": "OpenAI 给 Codex Cloud 加了 iPhone / iPad App 实时预览：在 ChatGPT 手机版描述 App，预览出现在对话旁可点按试玩边改边看；预览跑 SwiftUI 子集，真机安装仍需 Mac + Xcode。",
+ "tags": [
+  "AI 快讯",
+  "Codex",
+  "OpenAI",
+  "iOS App",
+  "ChatGPT",
+  "科技资讯"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/codex-ios-preview/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "OpenAI 给 Codex Cloud 加了 iPhone / iPad App 实时预览，12 月 28 日上线。"
+  },
+  {
+   "type": "p",
+   "text": "在 ChatGPT 手机版里描述你想要的 App，预览直接出现在对话旁边，能点、能试。按钮位置不顺手，说一声让它改，改完立刻再试一遍，全程不用碰 Mac。"
+  },
+  {
+   "type": "p",
+   "text": "入口：ChatGPT 手机版 → Codex → 选云端环境 → 描述 App 并让它给出预览。可以从 GitHub 仓库开始，也可以从零开始。Plus / Pro / Business 档、已有 Codex Cloud 权限的用户可用。"
+  },
+  {
+   "type": "p",
+   "text": "边界也说清：预览是在浏览器里跑 SwiftUI 子集，链接不会把 App 装进手机。构建、签名、真机安装，仍然需要 Mac 上的 Xcode。"
+  },
+  {
+   "type": "p",
+   "text": "我的看法：原型验证这一步不用 Mac 了，先在手机上把想法跑通，上架前的最后一公里再找 Mac。对没有 Mac 的人，这是实打实的门槛下降。"
+  },
+  {
+   "type": "p",
+   "text": "来源：OpenAI 官方 @OpenAIDevs https://x.com/OpenAIDevs/status/2137619269257191865"
+  },
+  {
+   "type": "image",
+   "src": "images/codex-ios-preview/card1.svg",
+   "alt": "Codex iOS 预览快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/codex-ios-preview/card2.svg",
+   "alt": "Codex iOS 预览快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/codex-ios-preview/card3.svg",
+   "alt": "Codex iOS 预览快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "antigravity-reset-20261229",
  "section": "notes",
  "date": "2026-12-29",
