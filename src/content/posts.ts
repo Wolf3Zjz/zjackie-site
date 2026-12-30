@@ -91,7 +91,8 @@ const entries: Entry[] = [
  "section": "notes",
  "date": "2026-12-29",
  "title": "AI是怎么训练的？",
- "summary": "公众号 2026-12-29 21:26 已发表，网站占位登记，素材待补。",
+ "summary": "手机相册没写文件名，搜一个“猫”字怎么就翻出来了？以监督学习为例，讲清 AI 靠海量刷题、特征打分认照片。",
+ "cover": "images/cong-ling-ai-01/cover.svg",
  "tags": [
   "AI 快讯"
  ],
@@ -100,7 +101,9 @@ const entries: Entry[] = [
  "blocks": [
   {
    "type": "p",
-   "text": "原文首发于公众号 ZJackie，2026-12-29 21:26 发表。本地暂无三卡/文案素材，网站先占位登记，素材补齐后更新。"
+   "text": "下面以最常见的监督学习为例：先给它看很多很多标好答案的猫照片，再靠刷题打分一点点变准。完整长文见本站《从零走近 AI 第一期：AI 是怎么训练的？》。"
+  },
+  {"type":"image","src":"images/cong-ling-ai-01/cover.svg","alt":"AI是怎么训练的封面","caption":""}
   }
  ]
 },
@@ -571,7 +574,8 @@ const entries: Entry[] = [
  "section": "notes",
  "date": "2026-12-29",
  "title": "千问邀好友最高送10亿Token！",
- "summary": "公众号 2026-12-29 09:45 已发表，网站占位登记，素材待补。",
+ "summary": "千问邀好友最高送10亿Token：每邀1位新用户双方各得1亿，是App积分不是API额度，有效期到2027年1月18日。",
+ "cover": "images/qianwen-invite-1b-token/card1.svg",
  "tags": [
   "AI 快讯",
   "千问"
@@ -581,7 +585,11 @@ const entries: Entry[] = [
  "blocks": [
   {
    "type": "p",
-   "text": "原文首发于公众号 ZJackie，2026-12-29 09:45 发表。本地暂无三卡/文案素材，网站先占位登记，素材补齐后更新。"
+   "text": "千问搞了个「千问Go！年终加油季」，每成功邀请1位新用户，你和好友各得1亿Token加量卡，最多邀10人、最高10亿。这是千问App内的积分额度，不是现金，也不是API额度，有效期到2027年1月18日。平时就用千问的顺手邀很划算，不用的别硬装。"
+  },
+  {"type":"image","src":"images/qianwen-invite-1b-token/card1.svg","alt":"千问邀好友快讯卡 1","caption":""},
+  {"type":"image","src":"images/qianwen-invite-1b-token/card2.svg","alt":"千问邀好友快讯卡 2","caption":""},
+  {"type":"image","src":"images/qianwen-invite-1b-token/card3.svg","alt":"千问邀好友快讯卡 3","caption":""}
   }
  ]
 },
