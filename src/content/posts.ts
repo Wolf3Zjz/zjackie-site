@@ -37,6 +37,74 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "gemini4-code-stolen",
+ "section": "notes",
+ "date": "2026-12-30",
+ "title": "官方确认：谷歌Gemini4代码被盗！",
+ "summary": "圣诞夜攻击者利用员工凭据漏洞闯入谷歌独立云端测试环境，复制 Gemini 4 Hydrogen 与 Carbon 两版已发布模型代码；谷歌官方披露未发现用户数据被访问，未发布模型未被碰，是否含权重官方没说。",
+ "tags": [
+  "AI 快讯",
+  "Gemini",
+  "谷歌",
+  "AI",
+  "网络安全",
+  "大模型"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/gemini4-code-stolen/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "圣诞夜，攻击者利用员工凭据漏洞闯入谷歌独立云端测试环境，复制了 Gemini 4 Hydrogen 与 Carbon 两版已发布模型代码。谷歌 12 月 29 日官方披露：已封堵访问、配合执法调查，产品正常运行，未发现客户、用户或训练数据被访问，未发布模型未被碰。是否含权重，官方没说。"
+  },
+  {
+   "type": "p",
+   "text": "主打网络安全的谷歌，这次栽在员工凭据上。丢的是已发布版代码，不是你的数据。真正要盯的，是权重到底丢没丢。"
+  },
+  {
+   "type": "p",
+   "text": "来源：Google 官方博客 https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ ；原文首发于公众号 ZJackie：https://mp.weixin.qq.com/s/zj1y_9O3zMf1iZfD0B_9oA"
+  },
+  {
+   "type": "image",
+   "src": "images/gemini4-code-stolen/card1.svg",
+   "alt": "Gemini 4 代码被盗快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/gemini4-code-stolen/card2.svg",
+   "alt": "Gemini 4 代码被盗快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/gemini4-code-stolen/card3.svg",
+   "alt": "Gemini 4 代码被盗快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "ai-how-trained-20261229",
+ "section": "notes",
+ "date": "2026-12-29",
+ "title": "AI是怎么训练的？",
+ "summary": "公众号 2026-12-29 21:26 已发表，网站占位登记，素材待补。",
+ "tags": [
+  "AI 快讯"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "原文首发于公众号 ZJackie，2026-12-29 21:26 发表。本地暂无三卡/文案素材，网站先占位登记，素材补齐后更新。"
+  }
+ ]
+},
+{
  "slug": "cong-ling-ai-01",
  "section": "notes",
  "date": "2026-12-29",
@@ -496,6 +564,25 @@ const entries: Entry[] = [
   {"type":"image","src":"images/antigravity-reset-20261229/card1.svg","alt":"Antigravity重置快讯卡 1","caption":""},
   {"type":"image","src":"images/antigravity-reset-20261229/card2.svg","alt":"Antigravity重置快讯卡 2","caption":""},
   {"type":"image","src":"images/antigravity-reset-20261229/card3.svg","alt":"Antigravity重置快讯卡 3","caption":""}
+ ]
+},
+{
+ "slug": "qianwen-invite-1b-token",
+ "section": "notes",
+ "date": "2026-12-29",
+ "title": "千问邀好友最高送10亿Token！",
+ "summary": "公众号 2026-12-29 09:45 已发表，网站占位登记，素材待补。",
+ "tags": [
+  "AI 快讯",
+  "千问"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "原文首发于公众号 ZJackie，2026-12-29 09:45 发表。本地暂无三卡/文案素材，网站先占位登记，素材补齐后更新。"
+  }
  ]
 },
 {
