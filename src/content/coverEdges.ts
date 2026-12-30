@@ -38,4 +38,8 @@ export const COVER_EDGES: Record<string, [string, string]> = {
   'images/devin-free/card1.svg': ['rgb(87 115 142)', 'rgb(103 143 178)'],
   'images/kimi-k32flash-api/card1.svg': ['rgb(87 114 141)', 'rgb(102 143 178)'],
   'images/cong-ling-ai-01/cover.svg': ['rgb(20 39 67)', 'rgb(11 33 61)'],
+  'images/qwen-audio-4/card1.svg': ['rgb(103 131 156)', 'rgb(111 152 186)'],
+  'images/kimi-life-science/card1.svg': ['rgb(103 131 156)', 'rgb(111 152 186)'],
+  'images/magi-25/card1.svg': ['rgb(103 131 156)', 'rgb(111 152 185)'],
+  'images/codex-reset-final/card1.svg': ['rgb(103 131 156)', 'rgb(111 152 186)'],
 }

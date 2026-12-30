@@ -37,6 +37,206 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "qwen-audio-4",
+ "section": "notes",
+ "date": "2026-12-30",
+ "title": "阿里 Qwen-Audio-4 三连发，语音合成登顶全球第一",
+ "summary": "阿里 12 月 30 日发布 Qwen-Audio-4 系列三款：实时交互 Live 原生全双工边听边说边聊边办，TTS 在 Artificial Analysis 语音合成与声音复刻登顶全球第一，ASR 识别 153 种语言并实时分离多说话人；三款已通过千问 AI 平台提供 API，Live 每分钟低至 0.18 元。",
+ "tags": [
+  "AI 快讯",
+  "Qwen",
+  "阿里",
+  "语音模型",
+  "千问",
+  "AI"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/qwen-audio-4/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "阿里 12 月 30 日发布新一代语音模型 Qwen-Audio-4 系列，一口气三款：实时交互 Live、语音合成 TTS、语音识别 ASR。"
+  },
+  {
+   "type": "p",
+   "text": "Live 是原生全双工，能边听边说、边聊边办，在连续对话里执行复杂任务，语音编程可以边说边改、随时取消；TTS 在 Artificial Analysis 语音模型榜拿下语音合成、声音复刻全球第一；ASR 可识别 153 种语言，能实时分离多说话人角色。"
+  },
+  {
+   "type": "p",
+   "text": "三款都已通过千问 AI 平台提供 API，Live 每分钟低至 0.18 元；想先体验合成效果，也可以通过 CosyVoice 直接试。"
+  },
+  {
+   "type": "p",
+   "text": "来源：阿里官方发布（人民财讯、凤凰网科技、IT之家报道）"
+  },
+  {
+   "type": "image",
+   "src": "images/qwen-audio-4/card1.svg",
+   "alt": "阿里 Qwen-Audio-4 三连发，语音合成登顶全球第一快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/qwen-audio-4/card2.svg",
+   "alt": "阿里 Qwen-Audio-4 三连发，语音合成登顶全球第一快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/qwen-audio-4/card3.svg",
+   "alt": "阿里 Qwen-Audio-4 三连发，语音合成登顶全球第一快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "kimi-life-science",
+ "section": "notes",
+ "date": "2026-12-30",
+ "title": "Kimi 生命科学套件上线，20 个科研技能打包",
+ "summary": "月之暗面 12 月 30 日推出「Kimi 生命科学」套件，在 Kimi Work 与 Kimi.com 同步上线：20 个专业科研 Skills、连接 10 余个生物医学数据库，支持药物靶点评估、组学分析、蛋白质设计、科研绘图和论文撰写，不用自己训练模型。",
+ "tags": [
+  "AI 快讯",
+  "Kimi",
+  "月之暗面",
+  "生命科学",
+  "科研工具",
+  "AI"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/kimi-life-science/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "月之暗面 12 月 30 日推出「Kimi 生命科学」套件，在 Kimi Work 与 Kimi.com 同步上线。安装后可启用 20 个专业科研 Skills，连接 10 余个生物医学数据库，支持药物靶点评估、组学分析、蛋白质设计、科研绘图和论文撰写，不用自己训练模型。"
+  },
+  {
+   "type": "p",
+   "text": "这不是又发一个模型，是把技能、数据库和科研流程打包。做生命科学的可以直接试。"
+  },
+  {
+   "type": "p",
+   "text": "来源：月之暗面官方宣布（第一财经、新浪财经报道）"
+  },
+  {
+   "type": "image",
+   "src": "images/kimi-life-science/card1.svg",
+   "alt": "Kimi 生命科学套件上线，20 个科研技能打包快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/kimi-life-science/card2.svg",
+   "alt": "Kimi 生命科学套件上线，20 个科研技能打包快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/kimi-life-science/card3.svg",
+   "alt": "Kimi 生命科学套件上线，20 个科研技能打包快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "magi-25",
+ "section": "notes",
+ "date": "2026-12-30",
+ "title": "MAGI-2.5 发布，京东云灵境同步首发",
+ "summary": "Sand.ai 新一代视频生成模型 MAGI-2.5 于 12 月 30 日凌晨发布，京东云灵境 AIGC 同步首发、API Day0 接入，海外在 Higgsfield 独家上线；官方称动作更稳、皮肤更自然、音频更丰富沉浸、人物表演更细腻。",
+ "tags": [
+  "AI 快讯",
+  "MAGI",
+  "AI视频",
+  "视频生成",
+  "京东云",
+  "AI"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/magi-25/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Sand.ai 新一代视频生成模型 MAGI-2.5 于 12 月 30 日凌晨发布，京东云灵境 AIGC 同步首发上线，京东云提供国产算力推理并完成 API Day0 接入。官方称新版动作更稳、皮肤更自然，音频更丰富沉浸，人物表演更细腻；海外在 Higgsfield 独家上线。"
+  },
+  {
+   "type": "p",
+   "text": "昨天刚开源 MAGI-2 基座，今天 2.5 就上线。有入口、有 API，不是期货，效果实测说话。"
+  },
+  {
+   "type": "p",
+   "text": "来源：Sand.ai 官方原帖、京东云消息（界面新闻报道）"
+  },
+  {
+   "type": "image",
+   "src": "images/magi-25/card1.svg",
+   "alt": "MAGI-2.5 发布，京东云灵境同步首发快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/magi-25/card2.svg",
+   "alt": "MAGI-2.5 发布，京东云灵境同步首发快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/magi-25/card3.svg",
+   "alt": "MAGI-2.5 发布，京东云灵境同步首发快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "codex-reset-final",
+ "section": "notes",
+ "date": "2026-12-30",
+ "title": "Codex 额度连重置五天，今天收官！",
+ "summary": "OpenAI 12 月 30 日触发 Codex 第五轮额度重置，北京时间 10 点前推送完，官方明说这是近期最后一次——连送五天到此收官；不同账号生效有先后，到账以用量页为准。",
+ "tags": [
+  "AI 快讯",
+  "Codex",
+  "OpenAI",
+  "AI编程",
+  "额度重置",
+  "AI工具"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/codex-reset-final/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "OpenAI 12 月 30 日触发 Codex 第五轮额度重置，北京时间 10 点前推送完。官方明说这是近期最后一次——连送五天到此收官，这一轮额度用好它。不同账号生效有先后，到账以用量页为准。"
+  },
+  {
+   "type": "p",
+   "text": "来源：OpenAI Codex 负责人 Tibo 官方 X 帖（北京时间 12 月 30 日 09:37），Gate/BlockBeats 转述互证 https://gate.com/en-us/news/detail/openai-resets-codex-quota-for-5th-straight-day-says-this-is-last-reset-this-17971660"
+  },
+  {
+   "type": "image",
+   "src": "images/codex-reset-final/card1.svg",
+   "alt": "Codex 额度连重置五天，今天收官！快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/codex-reset-final/card2.svg",
+   "alt": "Codex 额度连重置五天，今天收官！快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/codex-reset-final/card3.svg",
+   "alt": "Codex 额度连重置五天，今天收官！快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "gemini4-code-stolen",
  "section": "notes",
  "date": "2026-12-30",
