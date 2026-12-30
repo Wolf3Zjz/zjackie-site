@@ -104,7 +104,6 @@ const entries: Entry[] = [
    "text": "下面以最常见的监督学习为例：先给它看很多很多标好答案的猫照片，再靠刷题打分一点点变准。完整长文见本站《从零走近 AI 第一期：AI 是怎么训练的？》。"
   },
   {"type":"image","src":"images/cong-ling-ai-01/cover.svg","alt":"AI是怎么训练的封面","caption":""}
-  }
  ]
 },
 {
@@ -590,7 +589,6 @@ const entries: Entry[] = [
   {"type":"image","src":"images/qianwen-invite-1b-token/card1.svg","alt":"千问邀好友快讯卡 1","caption":""},
   {"type":"image","src":"images/qianwen-invite-1b-token/card2.svg","alt":"千问邀好友快讯卡 2","caption":""},
   {"type":"image","src":"images/qianwen-invite-1b-token/card3.svg","alt":"千问邀好友快讯卡 3","caption":""}
-  }
  ]
 },
 {
