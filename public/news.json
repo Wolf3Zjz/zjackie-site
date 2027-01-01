@@ -1,5 +1,93 @@
 [
   {
+    "title": "Codex 关了分析仍上传 Git diff，OpenAI 已回应",
+    "summary": "Codex 关闭分析仍上传 Git diff，OpenAI 已回应。",
+    "url": "https://aihot.news/en/daily/2027-01-01",
+    "source": "AIHot",
+    "category": "AI",
+    "publishedAt": "2027-01-01T00:21:03.643879+00:00"
+  },
+  {
+    "title": "OpenAI 把 Work 并入 ChatGPT 主体验",
+    "summary": "OpenAI 把 Work 并入 ChatGPT 主体验。",
+    "url": "https://sflood.com/zh/daily/ai-2027-01-01",
+    "source": "SFlood",
+    "category": "AI",
+    "publishedAt": "2027-01-01T00:21:03.643879+00:00"
+  },
+  {
+    "title": "Codex 重置时间有新说法（单源未证实）",
+    "summary": "Codex 重置时间有新说法，单源未证实。",
+    "url": "https://x.com/gadi_neelesh/status/2138760034750443896",
+    "source": "X",
+    "category": "AI",
+    "publishedAt": "2027-01-01T00:21:03.643879+00:00"
+  },
+  {
+    "title": "法国国家安全证件局官网遭入侵，服务全面暂停",
+    "summary": "法国国家安全证件局官网遭入侵，服务全面暂停。",
+    "url": "https://www.ithome.com/1/050/677.htm",
+    "source": "IT之家",
+    "category": "科技",
+    "publishedAt": "2026-12-31T23:50:45.492234+00:00"
+  },
+  {
+    "title": "黑客开发 iPhone 漏洞利用工具，约 3.5 亿部设备面临威胁",
+    "summary": "黑客开发 iPhone 漏洞利用工具，约 3.5 亿部设备面临威胁。",
+    "url": "https://www.ithome.com/1/050/674.htm",
+    "source": "IT之家",
+    "category": "科技",
+    "publishedAt": "2026-12-31T23:50:45.492234+00:00"
+  },
+  {
+    "title": "美国立法禁中国汽车至至少 2042 年，精炼铜将加税",
+    "summary": "美国立法禁中国汽车及相关技术至少 15 年，精炼铜将加税。",
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-bans-chinese-cars-and-related-tech-for-next-15-years-china-calls-it-violation-of-market-economy-and-vows-to/articleshow/137201064.cms",
+    "source": "Times of India",
+    "category": "科技",
+    "publishedAt": "2026-12-31T23:30:15.622937+00:00"
+  },
+  {
+    "title": "月之暗面 Tier0 限流上调（单源未证实）",
+    "summary": "月之暗面 Tier0 限流上调，单源未证实。",
+    "url": "https://modelwool.com/en/daily/2027-01-01",
+    "source": "ModelWool",
+    "category": "AI",
+    "publishedAt": "2026-12-31T23:21:20.439050+00:00"
+  },
+  {
+    "title": "River-1-Base 开源权重发布（单源未证实）",
+    "summary": "River-1-Base 开源权重发布，单源未证实。",
+    "url": "https://localmodelwatch.tsuchitsuchi.com/en/2027/01-01/river-1-base-released",
+    "source": "LocalModelWatch",
+    "category": "AI",
+    "publishedAt": "2026-12-31T23:21:20.439050+00:00"
+  },
+  {
+    "title": "国内手机出货量 11 月同比暴跌 30.7%",
+    "summary": "国内手机出货量 11 月同比暴跌 30.7%。",
+    "url": "https://www.ithome.com/1/050/670.htm",
+    "source": "IT之家",
+    "category": "科技",
+    "publishedAt": "2026-12-31T23:21:04.913269+00:00"
+  },
+  {
+    "title": "弗吉尼亚州因网络攻击宣布进入紧急状态",
+    "summary": "弗吉尼亚州因网络攻击宣布进入紧急状态，是第五个因网络攻击宣布紧急状态的州。",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+    "source": "Bloomberg",
+    "category": "科技",
+    "publishedAt": "2026-12-31T21:50:50.152569+00:00"
+  },
+  {
+    "title": "特斯拉 Optimus Gen 3 正式亮相",
+    "summary": "特斯拉 Optimus Gen 3 正式亮相。",
+    "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+    "source": "Teslarati",
+    "category": "科技",
+    "publishedAt": "2026-12-31T18:22:11.969988+00:00"
+  },
+  {
     "title": "华为昇腾 Atlas 650E 适配 DeepSeek-V4.1-Flash",
     "summary": "华为昇腾 Atlas 650E 适配 DeepSeek-V4.1-Flash。",
     "url": "https://www.ithome.com/1/050/668.htm",
@@ -384,10 +472,10 @@
     "publishedAt": "2026-12-31T02:20:50.869659Z"
   },
   {
-    "title": "单源：马斯克称下代模型定名 Grok 5 开放特定用户 beta",
-    "summary": "单源未证实，不做图。（IT之家）",
-    "url": "https://www.ithome.com/1/050/104.htm",
-    "source": "IT之家",
+    "title": "SpaceXSI 发布 Grok 5 测试版（官方确认）",
+    "summary": "SpaceXSI 官方发布 Grok 5 测试版。",
+    "url": "https://spacexsi.com/news/grok-5",
+    "source": "SpaceXSI",
     "category": "AI",
     "publishedAt": "2026-12-31T02:20:50.869659Z"
   },
@@ -1545,77 +1633,5 @@
     "url": "https://www.ithome.com/1/048/840.htm",
     "publishedAt": "2026-12-29T01:09:00.000Z",
     "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-29-france-dgfip-cadastre-breach",
-    "title": "法国财政部地籍查询系统遭入侵，地块房屋业主及用户账户数据被盗",
-    "summary": "IT之家12月29日引法新社及《世界报》报道，Next引法新社经《世界报》转述互证：法国经济和财政部12月28日披露，公共财政总局（DGFiP）的地籍图查询系统于12月23日晚至24日凌晨遭入侵、数据被盗，24日下午已暂停cadastre.gouv.fr对外访问以阻止继续外泄。初步调查显示，被盗数据涉及地籍网站用户账户，以及地籍档案中的地块、房屋和业主信息；受影响纳税人数尚未公布。个人和企业在impots.gouv.fr的公共财政账户及账户内信息不受影响。部门提醒诈骗分子可能利用泄露信息实施更可信的网络钓鱼或电话诈骗，称将依法通知用户，事件已通报法国国家信息系统安全局（ANSSI）并将报案。此前法国税务部门8月曾披露两度入侵致近70万个人及企业用户、约20万地籍档案账户受影响，12月10日法国国家信息与自由委员会（CNIL）已责令其六个月内整改。",
-    "source": "IT之家（引法新社、《世界报》）；Next（引法新社经《世界报》转述）互证",
-    "url": "https://www.ithome.com/1/048/821.htm",
-    "publishedAt": "2026-12-29T00:06:00.000Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-29-sequence-baldwin-ai-holding-company",
-    "title": "WSJ：AI控股公司进军私募地盘，成立约一年的Sequence以77亿美元拿下Baldwin私有化",
-    "summary": "《华尔街日报》12月28日报道，Sequence、Thrive Holdings等AI控股公司正进入私募股权地盘：以长期资本买下传统企业，再用AI改造运营。典型案例是成立约一年的Sequence Holdings说服戴尔家族办公室DFO Management承诺46亿美元，击败数十名竞购者，于9月达成以约77亿美元企业价值将保险分销商Baldwin Group私有化的交易；股东每股获32.50美元现金，交易预计2027年一季度完成，仍待股东与监管批准。77亿美元为9月已公布交易、并非12月新签，12月新意在WSJ将其作为AI控股公司挑战私募模式的代表案例。Sequence计划每年至少收购一家公司。",
-    "source": "Dealroom（转WSJ报道）",
-    "url": "https://dealroom.co/news/x-2137827658545184945-ai-holding-companies-such-as-sequence-and-thrive-holdings-are-moving-ont/",
-    "publishedAt": "2026-12-29T00:00:00.000Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-29-openai-codex-cloud-iphone-preview",
-    "publishedAt": "2026-12-28T23:31:00.000Z",
-    "source": "IT之家（引OpenAI开发者团队X平台宣布）",
-    "summary": "IT之家12月29日报道，OpenAI开发者团队在X平台宣布，AI编程工具Codex Cloud新增iPhone和iPad应用程序实时预览：用户可直接在iPhone上用自然语言开发iOS应用、无需配置Xcode，预览窗口显示在聊天界面旁，AI改完即可上手试玩，现已向ChatGPT Plus、Pro和Business订阅用户开放。官方演示中，用户让Codex为iOS滑板游戏添加后空翻动作，AI修改Tricks.swift加入按钮后即可在预览里体验。需注意：预览在浏览器运行、仅支持SwiftUI框架的部分功能，打开聊天中的私密链接不会把应用安装到iPhone；完成原生应用构建、签名和安装仍需要一台运行Xcode的Mac。",
-    "summaryBy": "布鲁斯",
-    "title": "OpenAI为Codex Cloud新增iPhone/iPad应用实时预览：手机上边聊边做App并试玩",
-    "url": "https://www.ithome.com/1/048/818.htm"
-  },
-  {
-    "id": "2026-12-28-nextdc-rejects-goodman-digital-realty",
-    "publishedAt": "2026-12-28T22:00:00.000Z",
-    "source": "Bloomberg（与NEXTDC ASX官方公告、Reuters一致）",
-    "summary": "Bloomberg 12月28日报道，内容与NEXTDC的ASX官方公告及Reuters报道一致：澳大利亚数据中心运营商NEXTDC董事会一致拒绝Goodman Group与Digital Realty通过合资载体Ackland提出的方案。该方案拟让两家竞争对手的首席执行官进入NEXTDC董事会，并将Digital Realty在澳大利亚和新西兰的托管数据中心资产注入NEXTDC以换取新股，Goodman也可能注入其悉尼SYD01开发项目，同时把NEXTDC业务收窄至澳大利亚和新西兰。NEXTDC董事会认为，这相当于在不向全体股东支付控制权溢价的情况下取得实际控制权，且两名直接竞争对手高管入董事会造成无法调和的利益冲突；Ackland目前持有NEXTDC约19.9%相关权益。",
-    "summaryBy": "布鲁斯",
-    "title": "NEXTDC拒绝Goodman与Digital Realty的董事会席位及资产注入方案",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats"
-  },
-  {
-    "id": "2026-12-28-seven-ai-researchers-sworn-declarations-reuters",
-    "title": "路透：七名OpenAI/Anthropic等AI研究员宣誓声明指安全标准被降低，公司方否认赶工",
-    "summary": "路透12月28日报道，美国罗德岛、肯塔基、新罕布什尔、新墨西哥四州总检察长本月公开提交七名AI研究员的宣誓声明（伪证罚则下作出），随附12月对OpenAI、Anthropic、Meta等公司的诉讼，指控其违反公共滋扰法、从事超危险活动，要求在独立流程确立安全性前禁止开发或发布更先进模型。声明称公司曾豁免安全审查、防间谍保障不足、悄悄弱化承诺；其中前Anthropic员工引述CEO Dario Amodei内部文件称某安全标准靠发卡和胶带撑着，前OpenAI员工称有研究员曾内部称GPT-5.6 Sol为OpenAI发布过最不对齐的模型后晋升受阻。OpenAI与Anthropic大体否认赶工发布或无视内部批评，Meta未置评；路透称无法独立核实声明准确性，也无法确定研究员如何被选中。以上为诉讼一方提交的指控，非法院认定事实。",
-    "source": "Reuters（法庭文件；OpenAI/Anthropic回应，Meta未置评）",
-    "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
-    "publishedAt": "2026-12-28T17:16:00.000Z",
-    "summaryBy": "布鲁斯"
-  },
-  {
-    "id": "2026-12-28-weilan-pre-ipo",
-    "publishedAt": "2026-12-28T15:35:00.000Z",
-    "source": "IT之家（单源待互证）",
-    "summary": "IT之家12月28日报道（单源，待卫蓝新能源官方或其他媒体互证）：北京卫蓝新能源科技股份有限公司12月26日宣布完成Pre-IPO轮融资，合计募集资金约20亿元，并已完成工商变更，注册资本增至45176.0185万元。投资方包括中国石油昆仑资本、工银资本、陕西金控、甘肃公航旅基金、锡创投、惠山国资、恒健资产、同新汇金、国科智投、正悦投资、粤财创投、昭德投资、陕投基金、万石资本、锡高投、善达投资、西部优势资本、广花基金、凯得创新投资等国家级、省级产业引导基金及专业股权投资机构。卫蓝称募集资金将重点用于技术研发、产线建设与业务拓展。公司2016年成立，聚焦混合固液电解质锂电池与全固态锂电池；2025年12月向北京证监局提交创业板IPO辅导备案，辅导机构为中信建投证券。单源，不做图。",
-    "summaryBy": "布鲁斯",
-    "title": "卫蓝新能源完成约20亿元Pre-IPO轮融资【单源】",
-    "url": "https://www.ithome.com/1/048/809.htm"
-  },
-  {
-    "id": "2026-12-28-tencent-hunyuan-hypa",
-    "publishedAt": "2026-12-28T15:01:19.000Z",
-    "source": "IT之家（引腾讯混元公布，单源待互证）",
-    "summary": "IT之家12月28日引腾讯混元公布（单源，待官方原文或其他媒体互证）：腾讯混元发布物理世界智能体Hypa（Hunyuan Physical Agent），基于Hy4基座混合30万条通用智能体轨迹与10万条机器人操作轨迹训练Hy4-Hypa，复用Claude Code、Codex等编程智能体框架，经/spec、/status、/observe、/act、/finish五个接口操控机器人，不提供仿真器物体精确位置等特权信息；并构建AutoRoboTask自动合成仿真场景与任务。腾讯测试称，RoboDojo与RoboTwin 2.0双臂桌面仿真平均任务成功率由Hy4的34.0%升至64.7%，Token消耗减少约66%、单任务成本降约59%至0.52美元；未针对训练的RoboCasa365移动单臂厨房任务成功率由23%升至46%。团队称希望向社区开源统一机器人操作智能体运行框架，下一步推进真实机器人验证与大规模强化学习。单源厂商自测，不做图。",
-    "summaryBy": "布鲁斯",
-    "title": "腾讯混元发布物理世界智能体Hypa：Hy4-Hypa仿真成功率64.7%【单源厂商自测】",
-    "url": "https://www.ithome.com/1/048/787.htm"
-  },
-  {
-    "id": "2026-12-28-proofpoint-varonis-acquisition",
-    "publishedAt": "2026-12-28T14:16:00.000Z",
-    "source": "Yahoo Finance/Proofpoint官方",
-    "summary": "Proofpoint 12月28日宣布完成对数据与AI安全公司Varonis的全现金收购，交易估值约63亿美元。合并整合Proofpoint保护人与AI智能体如何与数据交互的能力，以及Varonis发现、治理和保护各处数据的能力，服务超过1.6万家企业。Ontario Teachers' Pension Plan与阿布扎比投资机构Lunate作为交易一部分取得Proofpoint少数股权；Varonis普通股已停止在纳斯达克交易并转为私有公司。",
-    "summaryBy": "布鲁斯",
-    "title": "Proofpoint完成约63亿美元收购Varonis，Varonis退市私有化",
-    "url": "https://finance.yahoo.com/technology/ai/articles/proofpoint-completes-acquisition-varonis-141600587.html"
   }
 ]
