@@ -37,6 +37,567 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "xiaoyuan-tietu-20261231",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "腾讯小元实测贴图",
+ "summary": "拿到邀请码实测腾讯小元：连接器、云电脑、Skill 与通话共享屏幕读屏执行，生态接入范围才是制胜点。",
+ "tags": [
+  "AI 快讯",
+  "腾讯小元",
+  "PersonalAgent",
+  "腾讯"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/xiaoyuan-tietu-20261231/cover.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "机缘巧合之下拿到了腾讯小元的邀请码，顺手体验了一波。完整实测见本站《腾讯小元实测》。"
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/cover.svg",
+   "alt": "腾讯小元实测贴图快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/01.svg",
+   "alt": "腾讯小元实测贴图快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/02.svg",
+   "alt": "腾讯小元实测贴图快讯卡 3",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/03.svg",
+   "alt": "腾讯小元实测贴图快讯卡 4",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/04.svg",
+   "alt": "腾讯小元实测贴图快讯卡 5",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/05.svg",
+   "alt": "腾讯小元实测贴图快讯卡 6",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/06.svg",
+   "alt": "腾讯小元实测贴图快讯卡 7",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/07.svg",
+   "alt": "腾讯小元实测贴图快讯卡 8",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/08.svg",
+   "alt": "腾讯小元实测贴图快讯卡 9",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/09.svg",
+   "alt": "腾讯小元实测贴图快讯卡 10",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/10.svg",
+   "alt": "腾讯小元实测贴图快讯卡 11",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/11.svg",
+   "alt": "腾讯小元实测贴图快讯卡 12",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/12.svg",
+   "alt": "腾讯小元实测贴图快讯卡 13",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/13.svg",
+   "alt": "腾讯小元实测贴图快讯卡 14",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/14.svg",
+   "alt": "腾讯小元实测贴图快讯卡 15",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/15.svg",
+   "alt": "腾讯小元实测贴图快讯卡 16",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/16.svg",
+   "alt": "腾讯小元实测贴图快讯卡 17",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/17.svg",
+   "alt": "腾讯小元实测贴图快讯卡 18",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/18.svg",
+   "alt": "腾讯小元实测贴图快讯卡 19",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/19.svg",
+   "alt": "腾讯小元实测贴图快讯卡 20",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20261231/20.svg",
+   "alt": "腾讯小元实测贴图快讯卡 21",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "xiaoyuan-shice",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "腾讯小元实测",
+ "summary": "拿到邀请码实测腾讯小元：连接器尚少、云电脑非 24 小时运转、能装 Skill，通话共享屏幕读屏执行最创新，生态接入范围才是制胜点。",
+ "tags": [
+  "腾讯小元",
+  "PersonalAgent",
+  "腾讯",
+  "AI 助手",
+  "实测"
+ ],
+ "minutes": 5,
+ "detail": "实测",
+ "kind": "article",
+ "cover": "images/xiaoyuan-shice/cover.svg",
+ "blocks": [
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-shice/cover.svg",
+   "alt": "腾讯小元实测封面",
+   "caption": ""
+  },
+  {
+   "type": "p",
+   "text": "机缘巧合之下拿到了腾讯小元的邀请码，顺手体验了一波。"
+  },
+  {
+   "type": "p",
+   "text": "在整体 UI 风格上小元与目前国内外主流的 PersonalAgent 并没有什么不同，虚拟形象在屏幕上方正中央，有着自己的动效。"
+  },
+  {
+   "type": "p",
+   "text": "小编问了一下小元背后用的是什么模型，和众多 PersonalAgent 一样，依旧神秘感拉满，我猜测可能用的是 Hy4.1 Flash？"
+  },
+  {
+   "type": "p",
+   "text": "打开侧边栏可以看到灵感、我的计划、资料库、应用连接等板块，其中值得关注的是我的订单板块，估计小元可以记录并追踪通过他所进行的支付，只不过小编并没有体验这一功能，大家可以等后续放开体验以及扩大使用范围之后进行尝试。"
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-shice/body5.svg",
+   "alt": "腾讯小元实测配图",
+   "caption": ""
+  },
+  {
+   "type": "p",
+   "text": "首先，打开应用连接，可以看到小元还是支持连接不少软件或平台的，与小豆、Today 等并没有什么太大的不同，唯一显眼的可能就是腾讯系的平台，小元默认连接小程序，这一点小元就体现了微信庞大生态的优势，与之作对比的就是小豆能够连接抖音这一功能，二者都是基于自家生态来打通个人 Agent 到主流平台的最后一公里。"
+  },
+  {
+   "type": "p",
+   "text": "令人意外的是，小元竟然也能支持连接抖音，小编在看到这个连接器的时候是跟震惊的，但是经过实操下来发现，小元连接抖音是通过云电脑登录抖音来进行操作的，也可以理解，毕竟小元的出身就决定了他不可能像小豆那样丝滑读取你的抖音账号信息，反之亦然。"
+  },
+  {
+   "type": "p",
+   "text": "有意思的是，小元会主动问你要不要导入其他 AI 的记忆，在得到你的肯定之后会发给你一串提示词，你只需要把提示词发给其他你常用的 AI 即可，这点还是比较方便的，将平时普通 Agent 设置里的功能主动搬到了台前，省去了用户重新培养记忆的过程。"
+  },
+  {
+   "type": "p",
+   "text": "接下来就是最常规的检查云电脑配置，小元的云电脑配置如下图，不过要注意一点，小元的这个云电脑并不像 Muse 的那样能够 24 小时始终在线运行，只能按需唤醒，这一点和小豆以及 GrokBot 等个人 Agent 一样，小编个人感觉，拥有 24 小时全天候在线的云电脑才是 PersonalAgent 的版本答案，这一特点也决定了 Muse 在短期内无可替代的位置。不过鉴于网络环境的问题，这一优势目前无法形成有效的对比，因为国内的这些个人 Agent 云电脑都是按需唤醒的。"
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-shice/body10.svg",
+   "alt": "腾讯小元实测配图",
+   "caption": ""
+  },
+  {
+   "type": "p",
+   "text": "在实测之前，小编得到了不少关于小元无法安装 Skill 的反馈，当时还颇为震惊，不过实测之后小编发现，小元是可以搜索并安装 Skill 的，甚至执行的速度也比较快，这个功能可能是刚刚更新的？"
+  },
+  {
+   "type": "p",
+   "text": "接下来要讲的是我觉得小元目前最有创新也最有竞争力的地方：在给小元打电话时会出现一个共享屏幕的弹窗，是不是似曾相识？没错，小元将 Skydive 搬到了手机上，他可以实时共享你的屏幕根据你的语音指令来完成工作，由于时间原因，小编并没有来得及测试小元的执行能力，有读者好奇的话小编可以在下一期详细测试一下这个功能。"
+  },
+  {
+   "type": "p",
+   "text": "在值得肯定的同时，大家也要意识到一个问题，读取屏幕并语音实时操作并没有很严格的技术壁垒，其他个人 Agent 也会迅速跟进这一功能。所以小编认为，真正决定了国产 PersonalAgent 天花板的，还是聚合国内各大生态各大平台的能力，这一点在短期内显然很难实现。Muse 为什么这么火？就因为他能够连接很多平台很多生态，在这一方面 Muse 并没有遇到特别明显的壁垒（网上购物平台除外）。"
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-shice/body15.svg",
+   "alt": "腾讯小元实测配图",
+   "caption": ""
+  },
+  {
+   "type": "p",
+   "text": "所以，模型和架构只能决定个人 Agent 的操作能力，接入用户日常生活的范围才是个人 Agent 这个赛道真正的制胜点。"
+  },
+  {
+   "type": "p",
+   "text": "最后，对于咱们用户而言，在 PersonalAgent 赛道竞争如此火热的情况下，多多体验，多多白嫖，个人 Agent 的用法还有很多很多，可以用多个个人 Agent 搭配轮询脚本组建自己的工作流，获得近乎于无限 Token 的体验，具体教程可以去看一下我前几天发的 搭建 PersonalAgent 工作流那一篇文章。"
+  },
+  {
+   "type": "p",
+   "text": "祝大家新年快乐！"
+  }
+ ]
+},
+{
+ "slug": "baidu-wenxin-shutdown",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "百度文心智能体平台12月31日零点已停运",
+ "summary": "百度文心智能体平台已于 2026 年 12 月 31 日 0 点停止运营，用户创建的智能体、插件、工作流、知识库等服务无法使用。",
+ "tags": [
+  "AI 快讯",
+  "百度",
+  "文心",
+  "智能体"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/baidu-wenxin-shutdown/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "百度文心智能体平台已于2026年12月31日0点停止运营。公告写明，届时用户创建的智能体、插件、工作流、知识库及其他相关服务都无法使用。其实早在8月31日，平台就已关闭智能体创建、做同款与工作流创建入口。"
+  },
+  {
+   "type": "p",
+   "text": "在上面搭过东西的人先救资产：盘点自己建过的智能体、知识库与工作流，能导出的设定与资料尽快备份迁移；平台上有收益的，去百度交易平台提现。"
+  },
+  {
+   "type": "p",
+   "text": "这是百度智能体生态的一次收缩，新项目别再往里搭了。你在上面搭过智能体吗？"
+  },
+  {
+   "type": "image",
+   "src": "images/baidu-wenxin-shutdown/card1.svg",
+   "alt": "百度文心智能体平台12月31日零点已停运快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/baidu-wenxin-shutdown/card2.svg",
+   "alt": "百度文心智能体平台12月31日零点已停运快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/baidu-wenxin-shutdown/card3.svg",
+   "alt": "百度文心智能体平台12月31日零点已停运快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "antigravity-update-20261231",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "Antigravity 四项更新：远程智能体扩到免费档",
+ "summary": "Google Antigravity 更新会话分叉、交互式 MCP Apps、插件双向同步，远程智能体扩到全部个人计划包括免费档。",
+ "tags": [
+  "AI 快讯",
+  "Antigravity",
+  "Google",
+  "智能体"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/antigravity-update-20261231/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Google Antigravity 本轮更新四项：会话分叉、交互式 MCP Apps、插件在桌面端与远程智能体之间双向同步，远程智能体扩到全部个人计划，包括免费档。"
+  },
+  {
+   "type": "p",
+   "text": "对普通用户最实在的是最后一条：以前远程智能体是付费档的事，现在免费账号也能用；插件装一次，桌面和远程自动同步，不用两边各装一遍。"
+  },
+  {
+   "type": "p",
+   "text": "用法：更新 Antigravity 到最新版（新版逐步推送，可能要等几天），免费档登录个人账号即可开远程智能体。你会用它跑长任务吗？"
+  },
+  {
+   "type": "image",
+   "src": "images/antigravity-update-20261231/card1.svg",
+   "alt": "Antigravity 四项更新：远程智能体扩到免费档快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/antigravity-update-20261231/card2.svg",
+   "alt": "Antigravity 四项更新：远程智能体扩到免费档快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/antigravity-update-20261231/card3.svg",
+   "alt": "Antigravity 四项更新：远程智能体扩到免费档快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "cong-ling-ai-01-video",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "从零走近 AI 第一期：AI 是怎么训练的？（视频号）",
+ "summary": "《从零走近 AI》第一期配套视频已在视频号发布：监督学习靠海量刷题、特征打分认照片。",
+ "tags": [
+  "从零走近AI",
+  "AI科普",
+  "视频号"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/cong-ling-ai-01/cover.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "《从零走近 AI》第一期配套视频已在视频号发布。完整长文见本站《从零走近 AI 第一期：AI 是怎么训练的？》。"
+  },
+  {
+   "type": "image",
+   "src": "images/cong-ling-ai-01/cover.svg",
+   "alt": "从零走近 AI 第一期：AI 是怎么训练的？（视频号）快讯卡 1",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "xing41-flash",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "8192张昇腾练出285B：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+ "summary": "中国电信开源 Xing4.1-Flash：285B 总参数、17B 激活、原生 100 万 Token 上下文，8192 张昇腾 910C 训练，权重上架 Hugging Face。",
+ "tags": [
+  "AI 快讯",
+  "中国电信",
+  "Xing4.1",
+  "开源大模型",
+  "昇腾"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/xing41-flash/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "中国电信星辰 AGI 实验室昨日开源星辰语义大模型 Xing4.1-Flash：总参数 285B、单次激活 17B，原生 100 万 Token 上下文，主打智能体与编程场景。"
+  },
+  {
+   "type": "p",
+   "text": "它用 8192 张昇腾 910C 加国产 MindSpore 框架训练，结构从一开始就围着昇腾的特点设计。官方评测里 AA 智能指数 33 分，超过 DeepSeek-V4.1-Flash-1017 的 31 分。权重已上架 Hugging Face，Apache-2.0 许可，不过 285B 本地跑需要多卡集群，普通用户先看 TeleAI 开放平台。"
+  },
+  {
+   "type": "p",
+   "text": "国产算力训国产大模型，这次把权重也放出来了。你更看重开源，还是能直接用的 API？"
+  },
+  {
+   "type": "image",
+   "src": "images/xing41-flash/card1.svg",
+   "alt": "8192张昇腾练出285B：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xing41-flash/card2.svg",
+   "alt": "8192张昇腾练出285B：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xing41-flash/card3.svg",
+   "alt": "8192张昇腾练出285B：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "workbuddy-limitfree",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "腾讯 WorkBuddy 两款大模型限免：DeepSeek 与 GLM 同步免费到 1 月 14 日",
+ "summary": "腾讯 WorkBuddy 的 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 同步限时免费到 2027 年 1 月 14 日，每日赠送免费额度。",
+ "tags": [
+  "AI 快讯",
+  "腾讯",
+  "WorkBuddy",
+  "DeepSeek",
+  "GLM"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/workbuddy-limitfree/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "腾讯 WorkBuddy 今天宣布，DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 同步开启两周限时免费，到 2027 年 1 月 14 日，每日赠送免费额度，订阅用户配额更高；Hy4.1 flash 的限免则到 1 月 31 日。"
+  },
+  {
+   "type": "p",
+   "text": "个人版和企业旗舰版已全量开放，在客户端模型列表里认准「限时免费」标注切换就能用。两周窗口够把两款都试一遍，你会先切 DeepSeek 还是 GLM？"
+  },
+  {
+   "type": "image",
+   "src": "images/workbuddy-limitfree/card1.svg",
+   "alt": "腾讯 WorkBuddy 两款大模型限免：DeepSeek 与 GLM 同步免费到 1 月 14 日快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/workbuddy-limitfree/card2.svg",
+   "alt": "腾讯 WorkBuddy 两款大模型限免：DeepSeek 与 GLM 同步免费到 1 月 14 日快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/workbuddy-limitfree/card3.svg",
+   "alt": "腾讯 WorkBuddy 两款大模型限免：DeepSeek 与 GLM 同步免费到 1 月 14 日快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "grok5-beta",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "马斯克官宣 Grok 5 测试版开放",
+ "summary": "xAI 新一代模型定名 Grok 5，测试版已向部分特定用户开放收集反馈；基准分数与普通用户入口当时未公布。",
+ "tags": [
+  "AI 快讯",
+  "Grok5",
+  "马斯克",
+  "xAI"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/grok5-beta/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "马斯克今早确认，xAI 新一代模型定名 Grok 5，测试版已向部分特定用户开放收集反馈。他称该模型在特斯拉与 SpaceX 的部分真实工程基准测试中，已超越所有公开发布的前沿模型。"
+  },
+  {
+   "type": "p",
+   "text": "边界先说清：基准名称、分数和对比对象都没公布，「超越」目前只是马斯克本人说法，未经独立验证。入选方式、公开发布日期、价格和 API 也未公布，普通用户暂无入口、无公开报名链接。"
+  },
+  {
+   "type": "p",
+   "text": "先别急着信「最强」，等分数和入口都公开。你会等 Grok 5 吗？"
+  },
+  {
+   "type": "image",
+   "src": "images/grok5-beta/card1.svg",
+   "alt": "马斯克官宣 Grok 5 测试版开放快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/grok5-beta/card2.svg",
+   "alt": "马斯克官宣 Grok 5 测试版开放快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/grok5-beta/card3.svg",
+   "alt": "马斯克官宣 Grok 5 测试版开放快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "grok-claude-distill",
+ "section": "notes",
+ "date": "2026-12-31",
+ "title": "曝 Grok 偷学 Claude，马斯克回怼：量级微不足道",
+ "summary": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，马斯克回怼称样本量级微不足道；一方爆料一方否认，真相未定。",
+ "tags": [
+  "AI 快讯",
+  "Grok",
+  "Claude",
+  "马斯克"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/grok-claude-distill/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "《纽约时报》援引现任与前任员工报道称，SpaceX 工程师一年多来用 Claude 的回答训练 Grok，也就是各家明令禁止的「蒸馏」；原计划收集 100 万条编程样本，实际约 10 万条，账号被封后还改用个人账号和第三方服务绕行。"
+  },
+  {
+   "type": "p",
+   "text": "马斯克在 X 上回怼：Grok 训练量约 130 万亿 token，这点样本微不足道；并称是他先因「数据污染」短暂切断 Anthropic 访问，特斯拉上周已与 Anthropic 签长期使用协议。Anthropic 与 SpaceX 尚未正式回应。"
+  },
+  {
+   "type": "p",
+   "text": "一方爆料、一方否认量级，真相未定。你信哪边？"
+  },
+  {
+   "type": "image",
+   "src": "images/grok-claude-distill/card1.svg",
+   "alt": "曝 Grok 偷学 Claude，马斯克回怼：量级微不足道快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/grok-claude-distill/card2.svg",
+   "alt": "曝 Grok 偷学 Claude，马斯克回怼：量级微不足道快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/grok-claude-distill/card3.svg",
+   "alt": "曝 Grok 偷学 Claude，马斯克回怼：量级微不足道快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "qwen-audio-4",
  "section": "notes",
  "date": "2026-12-30",
