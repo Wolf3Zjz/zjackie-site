@@ -37,6 +37,110 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "codex-reset-landed-20270101",
+ "section": "notes",
+ "date": "2027-01-01",
+ "title": "Codex 新年额度重置已到账！",
+ "summary": "OpenAI Codex 全量用量重置元旦 09:00 落地，负责人 Tibo 发帖确认；打开用量页确认额度回满即可开跑，实际到账以用量页为准。",
+ "tags": [
+  "AI 快讯",
+  "Codex",
+  "OpenAI",
+  "额度重置"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/codex-reset-landed/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "说好的最后一次不算数。OpenAI Codex 负责人 Tibo 今早 09:10 发帖确认全量重置已落地，北京时间元旦 09:00 生效，原话是「用全量重置开启新的一年」。不用再等、不用猜时间，打开 Codex 用量页确认额度回满就能直接开跑；账户实际到账以用量页为准。你新年第一轮额度打算先跑什么？"
+  },
+  {
+   "type": "image",
+   "src": "images/codex-reset-landed/card1.svg",
+   "alt": "Codex 新年额度重置已到账快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/codex-reset-landed/card2.svg",
+   "alt": "Codex 新年额度重置已到账快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/codex-reset-landed/card3.svg",
+   "alt": "Codex 新年额度重置已到账快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "xiaoyuan-tietu-20270101",
+ "section": "notes",
+ "date": "2027-01-01",
+ "title": "腾讯小元实测：通话共享屏幕最创新",
+ "summary": "拿到邀请码体验腾讯小元：连接器还不多、云电脑非 24 小时、能装 Skill，通话共享屏幕读屏执行最创新，生态接入范围才是制胜点。",
+ "tags": [
+  "AI 快讯",
+  "腾讯小元",
+  "PersonalAgent",
+  "腾讯"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/xiaoyuan-tietu-20270101/cover.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "拿到邀请码体验了一波腾讯小元。连接器还不多，默认连小程序是微信生态优势，连抖音靠云电脑登录；云电脑只能按需唤醒、非 24 小时；能搜索安装 Skill。最创新的是通话共享屏幕，实时看屏听语音指令干活。但读屏没严格壁垒，生态接入范围才是制胜点。你会试吗？"
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20270101/cover.svg",
+   "alt": "腾讯小元实测贴图 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20270101/01.svg",
+   "alt": "腾讯小元实测贴图 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20270101/02.svg",
+   "alt": "腾讯小元实测贴图 3",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20270101/03.svg",
+   "alt": "腾讯小元实测贴图 4",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20270101/04.svg",
+   "alt": "腾讯小元实测贴图 5",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20270101/05.svg",
+   "alt": "腾讯小元实测贴图 6",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/xiaoyuan-tietu-20270101/06.svg",
+   "alt": "腾讯小元实测贴图 7",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "xiaoyuan-tietu-20261231",
  "section": "notes",
  "date": "2026-12-31",

@@ -42,4 +42,6 @@ export const COVER_EDGES: Record<string, [string, string]> = {
   'images/kimi-life-science/card1.svg': ['rgb(103 131 156)', 'rgb(111 152 186)'],
   'images/magi-25/card1.svg': ['rgb(103 131 156)', 'rgb(111 152 185)'],
   'images/codex-reset-final/card1.svg': ['rgb(103 131 156)', 'rgb(111 152 186)'],
+  'images/codex-reset-landed/card1.svg': ['rgb(103 130 156)', 'rgb(108 149 183)'],
+  'images/xiaoyuan-tietu-20270101/cover.svg': ['rgb(103 130 156)', 'rgb(108 149 183)'],
 }
