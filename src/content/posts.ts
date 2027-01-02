@@ -37,6 +37,96 @@ const entries: Entry[] = [
   ...miniToolEntries,
   ...skillEntries,
 {
+ "slug": "grok5-expand-10k-20270102",
+ "section": "notes",
+ "date": "2027-01-02",
+ "title": "Grok 5 内测扩到 1 万人",
+ "summary": "Grok 5 Beta 内测一天扩容 10 倍，从 1000 人扩大到 10000 人；Three.js Eval 盲测 2347 分、FrontierRSI 83.44 分登顶，仍是内测非全量开放。",
+ "tags": [
+  "AI 快讯",
+  "Grok 5",
+  "xAI",
+  "大模型",
+  "内测"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/grok5-expand-10k/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Grok 5 Beta 内测一天扩容 10 倍：马斯克北京时间今早宣布，测试规模从 1000 人扩大到 10000 人，团队每天多次修 Bug，本周晚些时候游戏画面和音效还会再升级。"
+  },
+  {
+   "type": "p",
+   "text": "首批成绩也出来了：Three.js Eval 3D 编程盲测 Grok 5 Max 以 2347 分登顶，超过 Opus 5.6 High 的 2274 和 Astra High 的 2251；FrontierRSI 研究工程榜 83.44 分第一。Epic CEO 称它智能与 Opus 5.6、Astra 6.3 相当，速度约为对手 3 倍。"
+  },
+  {
+   "type": "p",
+   "text": "注意：扩容不等于全量开放，仍是 Beta 内测。申请入口不变：spacexsi.com/news/grok-5，已申请的等邀请批次。你申请了吗，还是等正式版？"
+  },
+  {
+   "type": "image",
+   "src": "images/grok5-expand-10k/card1.svg",
+   "alt": "Grok 5 内测扩到 1 万人快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/grok5-expand-10k/card2.svg",
+   "alt": "Grok 5 内测扩到 1 万人快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/grok5-expand-10k/card3.svg",
+   "alt": "Grok 5 内测扩到 1 万人快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
+ "slug": "antigravity-reset-20270102",
+ "section": "notes",
+ "date": "2027-01-02",
+ "title": "Antigravity 额度新年重置了！",
+ "summary": "Antigravity 全部 Gemini 额度新年第三轮重置，负责人 Varun Mohan 北京时间 06:48 发帖确认；周刷新时间与套餐上限不变，打开额度页确认回满即可开跑。",
+ "tags": [
+  "AI 快讯",
+  "Antigravity",
+  "Gemini",
+  "Google",
+  "额度重置"
+ ],
+ "minutes": 1,
+ "detail": "AI 快讯",
+ "cover": "images/antigravity-reset/card1.svg",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "新年开局先重置。Antigravity 负责人 Varun Mohan 北京时间今早 06:48 发帖，以一次 Antigravity 上全部 Gemini 额度的重置开启新年，这是继 12 月 24 日、28 日后的第三轮。周刷新时间不变、套餐上限不变，覆盖计划与实际到账官方没细说，打开额度页确认回满就能直接开跑。你这轮额度打算先跑什么？"
+  },
+  {
+   "type": "image",
+   "src": "images/antigravity-reset/card1.svg",
+   "alt": "Antigravity 额度新年重置了快讯卡 1",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/antigravity-reset/card2.svg",
+   "alt": "Antigravity 额度新年重置了快讯卡 2",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "src": "images/antigravity-reset/card3.svg",
+   "alt": "Antigravity 额度新年重置了快讯卡 3",
+   "caption": ""
+  }
+ ]
+},
+{
  "slug": "codex-reset-landed-20270101",
  "section": "notes",
  "date": "2027-01-01",
